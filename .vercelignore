@@ -1,0 +1,7 @@
+CREDITS.md
+apps-script
+README.md
+.gitignore
+.github
+# fichiers de travail (scripts, sources, brouillons) : tout ce qui commence par _ à la racine, jamais servi (relecture Opus 11/11)
+/_*

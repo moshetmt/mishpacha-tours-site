@@ -1,0 +1,410 @@
+# -*- coding: utf-8 -*-
+"""Textes du formulaire en etapes (14/10) : traductions (fr, es, he) des textes nouveaux.
+   Les textes de la page du 13/10 (relus en 4 langues) sont dans _demande_textes.py (OLD, LAB, JSX)."""
+import re
+from _demande_textes import OLD, LAB, JSX
+
+for _k in list(OLD):
+    _m = re.match(r"\d+\. (.*)", _k)
+    if _m: OLD[_m.group(1)] = tuple(re.sub(r"^\d+\. ", "", x) for x in OLD[_k])
+
+NEW = {
+# 15/10 soir, retours de Mendel (FR ES HE par Claude, a faire relire)
+"Chef, meals, minyan, transfers": ("Chef, repas, minyan, transferts", "Chef, comidas, minyan, traslados", "שף, ארוחות, מניין, הסעות"),
+"Services where we already stay (chef, meals, minyan, transfers)": ("Services là où nous logeons déjà (chef, repas, minyan, transferts)", "Servicios donde ya nos alojamos (chef, comidas, minyan, traslados)", "שירותים במקום שבו אנחנו כבר מתארחים (שף, ארוחות, מניין, הסעות)"),
+"Les Deux Alpes, Grenoble, not sure yet": ("Les Deux Alpes, Grenoble, pas encore décidé", "Les Deux Alpes, Grenoble, aún sin decidir", "לה דז אלפ, גרנובל, עדיין לא בטוחים"),
+"Jacuzzi or hammam": ("Jacuzzi ou hammam", "Jacuzzi o hammam", "ג'קוזי או חמאם"),
+"Swimming pool": ("Piscine", "Piscina", "בריכה"),
+"Meals delivered, ready to heat": ("Repas livrés, prêts à réchauffer", "Comidas entregadas, listas para calentar", "ארוחות במשלוח, מוכנות לחימום"),
+"Delivered meals arrive ready to heat, three times a week: on arrival, midweek and before Shabbat.": ("Les repas livrés arrivent prêts à réchauffer, trois fois par semaine : à l'arrivée, en milieu de semaine et avant Shabbat.", "Las comidas llegan listas para calentar, tres veces por semana: a la llegada, a mitad de semana y antes de Shabat.", "הארוחות מגיעות מוכנות לחימום, שלוש פעמים בשבוע: בהגעה, באמצע השבוע ולפני שבת."),
+"Everything we serve is Chalav Yisrael. Tick what else you keep. We follow it exactly.": ("Tout ce que nous servons est 'Halav Yisrael. Cochez ce que vous suivez en plus. Nous l'appliquons à la lettre.", "Todo lo que servimos es Chalav Yisrael. Marque lo demás que usted sigue. Lo aplicamos al pie de la letra.", "כל מה שאנחנו מגישים הוא חלב ישראל. סמנו מה עוד אתם שומרים. נקפיד על כך."),
+"Taxi rides in the resort": ("Taxis en station", "Taxis en la estación", "מוניות באתר"),
+"A wedding on the slopes": ("Un mariage sur les pistes", "Una boda en las pistas", "חתונה על המסלולים"),
+# 15/10 : un pictogramme par choix, libelles courts, ecran Activites (FR ES HE par Claude, a faire relire)
+"Not chosen yet, minyan first": ("Pas encore choisi, minyan d'abord", "Aún sin elegir, el minyan primero", "עוד לא בחרנו, קודם מניין"),
+"Arrive before Shabbat": ("Arriver avant Shabbat", "Llegar antes de Shabat", "להגיע לפני שבת"),
+"Can shift 1-2 days if cheaper": ("Décalage de 1 à 2 jours si moins cher", "Mover 1-2 días si es más barato", "אפשר להזיז יום-יומיים אם זול יותר"),
+"A private chalet": ("Un chalet privé", "Un chalé privado", "צ'אלה פרטי"),
+"Apartments, same residence": ("Appartements, même résidence", "Apartamentos, misma residencia", "דירות באותו מתחם"),
+"Near the Beth Chabad or shul": ("Près du Beth Habad ou de la shul", "Cerca del Beth Chabad o la sinagoga", "קרוב לבית חב״ד או לבית הכנסת"),
+"Ski-in ski-out or near the slopes": ("À une minute des pistes ou près des pistes", "Acceso directo a pistas o cerca", "ישירות על המסלולים או קרוב אליהם"),
+"Private chef in the chalet": ("Chef privé au chalet", "Chef privado en el chalé", "שף פרטי בצ'אלה"),
+"Breakfast and dinner": ("Petit-déjeuner et dîner", "Desayuno y cena", "ארוחת בוקר וערב"),
+"Groceries ready on arrival": ("Courses faites avant l'arrivée", "Compra hecha antes de llegar", "מצרכים במקרר לפני ההגעה"),
+"We cook, with delivery": ("On cuisine, courses livrées", "Cocinamos, compra a domicilio", "אנחנו מבשלים, מצרכים מגיעים אלינו"),
+"Candles, wine, challot": ("Bougies, vin, challot", "Velas, vino, jalot", "נרות, יין, חלות"),
+"Hot plate and urn": ("Plaque chauffante et bouilloire", "Plancha y termo", "פלטה ודוד מים"),
+"Holiday items (lulav, menorah)": ("Objets de fête (loulav, ménorah)", "Objetos de fiesta (lulav, menorá)", "פריטי חג (לולב, מנורה)"),
+"Fast day or holiday": ("Jeûne ou fête pendant le séjour", "Ayuno o fiesta durante la estancia", "יום צום או חג במהלך השהייה"),
+"Private airport transfer": ("Transfert privé aéroport", "Traslado privado aeropuerto", "הסעה פרטית משדה התעופה"),
+"A van and driver for the stay": ("Un van avec chauffeur", "Una van con conductor", "ואן עם נהג לשהייה"),
+"Rental delivered to the chalet": ("Location livrée au chalet", "Alquiler entregado en el chalé", "ציוד מושכר מגיע לצ'אלה"),
+"Snowmobile": ("Motoneige", "Moto de nieve", "אופנוע שלג"),
+"Snowshoeing": ("Balade en raquettes", "Raquetas de nieve", "הליכה בנעלי שלג"),
+"Dog sledding": ("Chiens de traîneau", "Trineo de perros", "מזחלות כלבים"),
+"Sledging": ("Luge", "Trineo", "גלישה במזחלת"),
+"Ice rink": ("Patinoire", "Pista de hielo", "החלקה על הקרח"),
+"Cross-country skiing": ("Ski de fond", "Esquí de fondo", "סקי שדה"),
+"Guided hike": ("Randonnée guidée", "Excursión guiada", "טיול רגלי מודרך"),
+"Mountain bike or e-bike": ("VTT ou vélo électrique", "Bici de montaña o eléctrica", "אופני הרים או חשמליים"),
+"Via ferrata": ("Via ferrata", "Vía ferrata", "ויה פראטה"),
+"Rafting": ("Rafting", "Rafting", "רפטינג"),
+"Canyoning": ("Canyoning", "Barranquismo", "קניונינג"),
+"Lake swimming": ("Baignade au lac", "Baño en el lago", "שחייה באגם"),
+"Hot-air balloon": ("Montgolfière", "Globo aerostático", "כדור פורח"),
+"Climbing for children": ("Escalade pour enfants", "Escalada para niños", "טיפוס לילדים"),
+"Fishing": ("Pêche", "Pesca", "דיג"),
+"Farm and cheese visit": ("Visite de ferme et fromages", "Visita a granja y quesos", "ביקור בחווה ובגבינות"),
+"A van and driver on call": ("Chauffeur et van à disposition", "Chófer y van a disposición", "ואן ונהג לרשותכם"),
+"Activities": ("Activités", "Actividades", "פעילויות"),
+"Tick what tempts you. We arrange it all on site.": ("Cochez ce qui vous tente. Nous organisons tout sur place.", "Marque lo que le apetezca. Lo organizamos todo allí.", "סמנו מה שמושך אתכם. אנחנו מארגנים הכול במקום."),
+"Jewish Lyon walk (2 h)": ("Balade dans le quartier juif de Lyon (2 h)", "Paseo por el Lyon judío (2 h)", "הליכה בליון היהודית (שעתיים)"),
+"Stopover (3 h) on the way": ("Escale (3 h) en chemin", "Escala (3 h) de camino", "עצירת ביניים (3 שעות) בדרך"),
+"Memory: Montluc, Neveh Shalom": ("Mémoire : Montluc, Neveh Shalom", "Memoria: Montluc, Neveh Shalom", "זיכרון: מונטלוק, נווה שלום"),
+"Day trip to Izieu": ("Excursion à Izieu", "Excursión a Izieu", "יום טיול לאיזייה"),
+"Kosher restaurant tips": ("Restaurants casher conseillés", "Restaurantes kosher recomendados", "מסעדות כשרות מומלצות"),
+"Shabbat with a Chabad family": ("Shabbat chez une famille Habad", "Shabat con una familia Chabad", "שבת אצל משפחת חב״ד"),
+"Booking for someone else": ("Je réserve pour un autre", "Reservo para otra persona", "מזמינים עבור מישהו אחר"),
+"Massage and spa": ("Massage et spa", "Masajes y spa", "עיסוי וספא"),
+"Fireworks": ("Feu d'artifice", "Fuegos artificiales", "זיקוקים"),
+"A simcha to celebrate": ("Une simha à fêter", "Una simjá que celebrar", "שמחה לחגוג"),
+"Photographer or videographer": ("Photographe ou vidéaste", "Fotógrafo o videógrafo", "צלם או צלם וידאו"),
+"DJ or live music": ("DJ ou musique live", "DJ o música en vivo", "די ג'יי או מוזיקה חיה"),
+"Flowers and table decoration": ("Fleurs et décoration de table", "Flores y decoración de mesa", "פרחים ועיצוב שולחן"),
+"Kids' entertainer": ("Animateur pour enfants", "Animador infantil", "מפעיל לילדים"),
+"Helicopter flight": ("Vol en hélicoptère", "Vuelo en helicóptero", "טיסה במסוק"),
+"Paragliding": ("Parapente", "Parapente", "מצנחי רחיפה"),
+"Security escort (quoted)": ("Garde du corps (sur devis)", "Escolta de seguridad (presupuesto)", "מאבטח (בהצעת מחיר)"),
+"Reduced mobility": ("Mobilité réduite", "Movilidad reducida", "ניידות מוגבלת"),
+"Step {n} of {t}": ("Étape {n} sur {t}", "Paso {n} de {t}", "שלב {n} מתוך {t}"),
+"Code": ("Indicatif", "Prefijo", "קידומת"),
+"Progress": ("Progression", "Progreso", "התקדמות"),
+"Back": ("Retour", "Atrás", "חזרה"),
+"Next": ("Suivant", "Siguiente", "הבא"),
+"Edit": ("Modifier", "Modificar", "עריכה"),
+"Fewer": ("Moins", "Menos", "פחות"),
+"More": ("Plus", "Más", "יותר"),
+"Your request so far": ("Votre demande jusqu'ici", "Su solicitud hasta ahora", "הבקשה שלכם עד כה"),
+"Almost done": ("Presque terminé", "Casi listo", "כמעט סיימנו"),
+"Check your answers, then tell us how to reach you.": ("Vérifiez vos réponses, puis dites-nous comment vous joindre.", "Revise sus respuestas y díganos cómo contactarle.", "בדקו את התשובות ואז ספרו לנו איך ליצור קשר."),
+"Nothing filled in yet.": ("Rien n'est encore rempli.", "Todavía no ha completado nada.", "עוד לא מילאתם כלום."),
+"This form needs JavaScript. Write to us on WhatsApp instead.": ("Ce formulaire demande JavaScript. Écrivez-nous plutôt sur WhatsApp.", "Este formulario necesita JavaScript. Escríbanos mejor por WhatsApp.", "הטופס דורש JavaScript. כתבו לנו בוואטסאפ."),
+"Language we should answer in": ("Langue de notre réponse", "Idioma de nuestra respuesta", "שפת התשובה שלנו"),
+"How soon?": ("Dans quel délai ?", "¿En qué plazo?", "תוך כמה זמן?"),
+# intention
+"What can we do for you?": ("Que pouvons-nous faire pour vous ?", "¿Qué podemos hacer por usted?", "במה נוכל לעזור?"),
+"Pick the closest one. The next questions depend on it.": ("Choisissez le plus proche. Les questions suivantes en dépendent.", "Elija la opción más cercana. Las siguientes preguntas dependen de ella.", "בחרו את הקרוב ביותר. השאלות הבאות תלויות בבחירה."),
+"A full stay in the Alps": ("Un séjour complet dans les Alpes", "Una estancia completa en los Alpes", "שהייה מלאה באלפים"),
+"Chalet, chef, Shabbat, minyan and transfers, all organised.": ("Chalet, chef, Shabbat, minyan et transferts, tout organisé.", "Chalé, chef, Shabat, minyan y traslados, todo organizado.", "צ'אלה, שף, שבת, מניין והסעות, הכול מאורגן."),
+"I already have my accommodation": ("J'ai déjà mon logement", "Ya tengo mi alojamiento", "כבר יש לנו לינה"),
+"Minyan, Sefer Torah, Shabbat and meals where you stay.": ("Minyan, Sefer Torah, Shabbat et repas là où vous logez.", "Minyan, Séfer Torá, Shabat y comidas donde se aloja.", "מניין, ספר תורה, שבת וארוחות במקום שבו אתם לנים."),
+"Services where we already stay (minyan, Sefer Torah, meals)": ("Services là où nous logeons déjà (minyan, Sefer Torah, repas)", "Servicios donde ya nos alojamos (minyan, Séfer Torá, comidas)", "שירותים במקום שבו אנחנו כבר לנים (מניין, ספר תורה, ארוחות)"),
+"A van transfer": ("Un transfert en van", "Un traslado en van", "הסעה בוואן"),
+"From point A to point B, with a driver.": ("D'un point A à un point B, avec chauffeur.", "De un punto A a un punto B, con conductor.", "מנקודה א׳ לנקודה ב׳, עם נהג."),
+"A Jewish Lyon tour": ("Une visite du quartier juif de Lyon", "Una visita del Lyon judío", "סיור בעקבות יהדות ליון"),
+"A guided walk in English, French or Spanish.": ("Une visite guidée en anglais, en français ou en espagnol.", "Una visita guiada en inglés, francés o español.", "סיור מודרך באנגלית, בצרפתית או בספרדית."),
+"Pesach or a holiday": ("Pessah ou une fête", "Pésaj o una fiesta", "פסח או חג"),
+"A full programme for the holiday, at the kosher standard you keep.": ("Un programme complet pour la fête, au niveau de cacherout que vous suivez.", "Un programa completo para la fiesta, con el nivel de kashrut que usted sigue.", "תוכנית מלאה לחג, ברמת הכשרות שאתם שומרים."),
+"Holiday programme (Pesach or other)": ("Programme de fête (Pessah ou autre)", "Programa de fiesta (Pésaj u otra)", "תוכנית חג (פסח או אחר)"),
+"Tell us in your own words.": ("Dites-le avec vos mots.", "Cuéntenoslo con sus palabras.", "ספרו לנו במילים שלכם."),
+# sejour complet
+"What kind of stay, and where?": ("Quel type de séjour, et où ?", "¿Qué tipo de estancia y dónde?", "איזו שהייה, ואיפה?"),
+"Tick everything that applies. A region is enough.": ("Cochez tout ce qui convient. Une région suffit.", "Marque todo lo que corresponda. Una región basta.", "סמנו כל מה שמתאים. אזור מספיק."),
+"When do you travel?": ("Quand partez-vous ?", "¿Cuándo viaja?", "מתי אתם נוסעים?"),
+"Who is coming?": ("Qui vient ?", "¿Quiénes viajan?", "מי מגיע?"),
+"Children": ("Enfants", "Niños", "ילדים"),
+"Babies": ("Bébés", "Bebés", "תינוקות"),
+"Ages of the children": ("Âges des enfants", "Edades de los niños", "גילאי הילדים"),
+"9 and 12": ("9 et 12 ans", "9 y 12 años", "9 ו-12"),
+"Ages of the babies": ("Âges des bébés", "Edades de los bebés", "גילאי התינוקות"),
+"10 months": ("10 mois", "10 meses", "10 חודשים"),
+"Pick what suits you. We advise if you are not sure.": ("Choisissez ce qui vous convient. Nous vous conseillons si vous hésitez.", "Elija lo que le convenga. Le aconsejamos si no está seguro.", "בחרו מה שמתאים. נייעץ לכם אם אתם לא בטוחים."),
+"Which meals do you need?": ("De quels repas avez-vous besoin ?", "¿Qué comidas necesita?", "אילו ארוחות אתם צריכים?"),
+"No meals needed": ("Pas besoin de repas", "No necesitamos comidas", "אין צורך בארוחות"),
+"Which days?": ("Quels jours ?", "¿Qué días?", "אילו ימים?"),
+"Shabbat only, or every day from 25 July to 15 August": ("Seulement Shabbat, ou tous les jours du 25 juillet au 15 août", "Solo Shabat, o todos los días del 25 de julio al 15 de agosto", "רק שבת, או כל יום מ-25 ביולי עד 15 באוגוסט"),
+"Your kashrut standard": ("Votre niveau de cacherout", "Su nivel de kashrut", "רמת הכשרות שלכם"),
+"Tick what you keep. We follow it exactly.": ("Cochez ce que vous suivez. Nous l'appliquons à la lettre.", "Marque lo que usted sigue. Lo aplicamos al pie de la letra.", "סמנו מה שאתם שומרים. נקפיד על כך."),
+"A visit in Lyon?": ("Une visite à Lyon ?", "¿Una visita en Lyon?", "ביקור בליון?"),
+"Tick the visits that interest you. Tours are held in English, French or Spanish.": ("Cochez les visites qui vous intéressent. Les visites se font en anglais, en français ou en espagnol.", "Marque las visitas que le interesen. Las visitas se hacen en inglés, francés o español.", "סמנו את הסיורים שמעניינים אתכם. הסיורים מתקיימים באנגלית, בצרפתית או בספרדית."),
+"Language of the visit": ("Langue de la visite", "Idioma de la visita", "שפת הסיור"),
+"Extras and budget": ("Extras et budget", "Extras y presupuesto", "תוספות ותקציב"),
+"Everything here is optional.": ("Tout est facultatif ici.", "Todo es opcional aquí.", "הכול כאן לא חובה."),
+# j'ai deja mon logement
+"Where are you staying?": ("Où logez-vous ?", "¿Dónde se aloja?", "איפה אתם לנים?"),
+"The resort and the address of your chalet, apartment or hotel.": ("La station et l'adresse de votre chalet, appartement ou hôtel.", "La estación y la dirección de su chalé, apartamento u hotel.", "האתר והכתובת של הצ'אלה, הדירה או המלון."),
+"Resort or town": ("Station ou ville", "Estación o ciudad", "אתר או עיר"),
+"Morzine, Châtel, Les Deux Alpes": ("Morzine, Châtel, Les Deux Alpes", "Morzine, Châtel, Les Deux Alpes", "מורזין, שאטל, לה דז אלפ"),
+"Address or name of the accommodation": ("Adresse ou nom du logement", "Dirección o nombre del alojamiento", "כתובת או שם של הלינה"),
+"Chalet Le Sapin, 12 route du Lac": ("Chalet Le Sapin, 12 route du Lac", "Chalet Le Sapin, 12 route du Lac", "Chalet Le Sapin, 12 route du Lac"),
+# fete
+"Which holiday?": ("Quelle fête ?", "¿Qué fiesta?", "איזה חג?"),
+"Tick the holiday or holidays, and the place if you know it.": ("Cochez la ou les fêtes, et le lieu si vous le connaissez.", "Marque la fiesta o las fiestas, y el lugar si lo conoce.", "סמנו את החג או החגים, ואת המקום אם אתם יודעים."),
+"Sukkot": ("Souccot", "Sucot", "סוכות"),
+"Rosh Hashanah and Yom Kippur": ("Roch Hachana et Yom Kippour", "Rosh Hashaná y Yom Kipur", "ראש השנה ויום כיפור"),
+"Purim": ("Pourim", "Purim", "פורים"),
+"Shavuot": ("Chavouot", "Shavuot", "שבועות"),
+"Another holiday": ("Une autre fête", "Otra fiesta", "חג אחר"),
+# van
+"Where from, and where to?": ("D'où, et vers où ?", "¿Desde dónde y hasta dónde?", "מאיפה ולאן?"),
+"Address, airport, station or hotel. A town name is enough.": ("Adresse, aéroport, gare ou hôtel. Un nom de ville suffit.", "Dirección, aeropuerto, estación u hotel. Basta el nombre de la ciudad.", "כתובת, שדה תעופה, תחנה או מלון. שם עיר מספיק."),
+"Pick-up point": ("Point de prise en charge", "Punto de recogida", "נקודת איסוף"),
+"Lyon Saint-Exupéry airport": ("Aéroport de Lyon Saint-Exupéry", "Aeropuerto de Lyon Saint-Exupéry", "שדה התעופה ליון סן-אקזופרי"),
+"Drop-off point": ("Point d'arrivée", "Punto de destino", "נקודת יעד"),
+"Les Deux Alpes, chalet": ("Les Deux Alpes, chalet", "Les Deux Alpes, chalé", "לה דז אלפ, צ'אלה"),
+"When?": ("Quand ?", "¿Cuándo?", "מתי?"),
+"Date and pick-up time. Add the flight if you land.": ("Date et heure de prise en charge. Ajoutez le vol si vous atterrissez.", "Fecha y hora de recogida. Añada el vuelo si aterriza.", "תאריך ושעת איסוף. הוסיפו את הטיסה אם אתם נוחתים."),
+"Date": ("Date", "Fecha", "תאריך"),
+"Pick-up time": ("Heure de prise en charge", "Hora de recogida", "שעת איסוף"),
+"Luggage and equipment": ("Bagages et équipement", "Equipaje y material", "מטען וציוד"),
+"Skis and baby seats change the vehicle we send.": ("Les skis et les sièges bébé changent le véhicule envoyé.", "Los esquís y las sillas para bebé cambian el vehículo que enviamos.", "מגלשי סקי וכיסאות תינוק משנים את הרכב שנשלח."),
+"Large suitcases": ("Grandes valises", "Maletas grandes", "מזוודות גדולות"),
+"Cabin bags only": ("Bagages cabine seulement", "Solo equipaje de mano", "רק תיקי יד"),
+"Skis or snowboards": ("Skis ou snowboards", "Esquís o snowboards", "מגלשי סקי או סנובורד"),
+"Baby seats or boosters": ("Sièges bébé ou rehausseurs", "Sillas para bebé o elevadores", "כיסאות תינוק או מושבי הגבהה"),
+"Wheelchair or walker": ("Fauteuil roulant ou déambulateur", "Silla de ruedas o andador", "כיסא גלגלים או הליכון"),
+# message
+"Anything else we should know?": ("Autre chose à nous dire ?", "¿Algo más que debamos saber?", "עוד משהו שכדאי שנדע?"),
+"Anything that helps: a baby, a late arrival, a special diet.": ("Tout ce qui aide : un bébé, une arrivée tardive, un régime particulier.", "Cualquier detalle útil: un bebé, una llegada tardía, una dieta especial.", "כל דבר שעוזר: תינוק, הגעה מאוחרת, תזונה מיוחדת."),
+"Tell us what you have in mind": ("Dites-nous ce que vous avez en tête", "Cuéntenos qué tiene en mente", "ספרו לנו מה יש לכם בראש"),
+"Write it the way you would say it. We take it from there.": ("Écrivez-le comme vous le diriez. Nous prenons le relais.", "Escríbalo como lo diría. Nosotros seguimos desde ahí.", "כתבו את זה כמו שהייתם אומרים. אנחנו נמשיך משם."),
+"A bar mitzvah weekend in the Alps for 30 guests": ("Un week-end de bar mitsva dans les Alpes pour 30 invités", "Un fin de semana de bar mitzvá en los Alpes para 30 invitados", "סוף שבוע בר מצווה באלפים ל-30 אורחים"),
+}
+
+# cles de recapitulatif ajoutees : (EN, FR, ES, HE)
+LAB_NEW = {
+"ski": ("Activities", "Activités", "Actividades", "פעילויות"),
+"adresse": ("Accommodation address", "Adresse du logement", "Dirección del alojamiento", "כתובת הלינה"),
+"van_depart": ("Pick-up", "Prise en charge", "Recogida", "איסוף"),
+"van_arrivee": ("Drop-off", "Destination", "Destino", "יעד"),
+"heure": ("Time", "Heure", "Hora", "שעה"),
+"bagages": ("Luggage", "Bagages", "Equipaje", "מטען"),
+"repas_jours": ("Meal days", "Jours de repas", "Días de comidas", "ימי ארוחות"),
+# 15/10 : budget, priorites et questions ajoutees
+"priorites": ("Priorities", "Priorités", "Prioridades", "סדרי עדיפויות"),
+"budget_vols": ("Flights and budget", "Vols et budget", "Vuelos y presupuesto", "טיסות ותקציב"),
+"bebe_materiel": ("Baby equipment", "Matériel bébé", "Material para bebé", "ציוד לתינוקות"),
+"minyan_niveau": ("Minyan level", "Importance du minyan", "Importancia del minyan", "חשיבות המניין"),
+"vol_ville": ("Flying from", "Départ de", "Sale desde", "יוצאים מ"),
+"vols_pris": ("Flights booked", "Vols réservés", "Vuelos reservados", "טיסות שהוזמנו"),
+"allergies": ("Allergies and diets", "Allergies et régimes", "Alergias y dietas", "אלרגיות ותזונה"),
+"lieu_pas_choisi": ("Resort choice", "Choix de la station", "Elección de la estación", "בחירת האתר"),
+"creneau": ("Time of day", "Moment de la journée", "Momento del día", "שעות היום"),
+"pour_qui": ("Booking for", "Réservation pour", "Reserva para", "ההזמנה עבור"),
+}
+
+NEW.update({
+"What matters most, and what budget feels right?": ("Qu'est-ce qui compte le plus, et quel budget vous semble juste ?", "¿Qué es lo más importante y qué presupuesto le parece adecuado?", "מה הכי חשוב לכם, ואיזה תקציב נראה לכם נכון?"),
+"We are advisers: we build the best programme within your budget, never above it.": ("Nous sommes conseillers : nous construisons le meilleur programme dans votre budget, jamais au-dessus.", "Somos asesores: construimos el mejor programa dentro de su presupuesto, nunca por encima.", "אנחנו יועצים: אנחנו בונים את התוכנית הטובה ביותר בתוך התקציב שלכם, אף פעם לא מעליו."),
+"Staying within budget": ("Rester dans le budget", "Ajustarnos al presupuesto", "להישאר בתקציב"),
+"Close to the shul or Beth Chabad": ("Près de la synagogue ou du Beth Chabad", "Cerca de la sinagoga o del Beit Jabad", "קרוב לבית הכנסת או לבית חב״ד"),
+"A guaranteed minyan": ("Un minyan garanti", "Un minyan garantizado", "מניין מובטח"),
+"A beautiful, well-known resort": ("Une belle station réputée", "Una estación bonita y conocida", "אתר יפה ומוכר"),
+"Great skiing": ("Du très bon ski", "Muy buen esquí", "סקי מעולה"),
+"A private chef": ("Un chef privé", "Un chef privado", "שף פרטי"),
+"Comfort and space": ("Confort et espace", "Comodidad y espacio", "נוחות ומרחב"),
+"Calm for small children": ("Du calme pour les petits enfants", "Tranquilidad para los niños pequeños", "שקט לילדים קטנים"),
+"Three at most": ("Trois au maximum", "Tres como máximo", "שלושה לכל היותר"),
+"Budget": ("Budget", "Presupuesto", "תקציב"),
+"Under 10 000 €": ("Moins de 10 000 €", "Menos de 10 000 €", "מתחת ל-10,000 €"),
+"10 000 to 25 000 €": ("10 000 à 25 000 €", "10 000 a 25 000 €", "10,000 עד 25,000 €"),
+"25 000 to 50 000 €": ("25 000 à 50 000 €", "25 000 a 50 000 €", "25,000 עד 50,000 €"),
+"50 000 to 100 000 €": ("50 000 à 100 000 €", "50 000 a 100 000 €", "50,000 עד 100,000 €"),
+"Over 100 000 €": ("Plus de 100 000 €", "Más de 100 000 €", "מעל 100,000 €"),
+"Not sure yet, advise us": ("Pas encore sûr, conseillez-nous", "Aún no lo sé, aconséjennos", "עוד לא בטוחים, ייעצו לנו"),
+"Under 3 000 €": ("Moins de 3 000 €", "Menos de 3 000 €", "מתחת ל-3,000 €"),
+"3 000 to 10 000 €": ("3 000 à 10 000 €", "3 000 a 10 000 €", "3,000 עד 10,000 €"),
+"Over 25 000 €": ("Plus de 25 000 €", "Más de 25 000 €", "מעל 25,000 €"),
+"Flights included in this budget": ("Vols inclus dans ce budget", "Vuelos incluidos en este presupuesto", "טיסות כלולות בתקציב הזה"),
+"Flights not included": ("Vols non inclus", "Vuelos no incluidos", "טיסות לא כלולות"),
+"Extras": ("Extras", "Extras", "תוספות"),
+"{n} nights": ("{n} nuits", "{n} noches", "{n} לילות"),
+"1 night": ("1 nuit", "1 noche", "לילה אחד"),
+"The departure is before the arrival.": ("Le départ est avant l'arrivée.", "La salida es anterior a la llegada.", "היציאה מוקדמת מההגעה."),
+"We can shift by a day or two if it costs less": ("Nous pouvons décaler d'un jour ou deux si cela coûte moins cher", "Podemos mover un día o dos si cuesta menos", "אפשר לזוז ביום או יומיים אם זה זול יותר"),
+"Baby cots": ("Lits bébé", "Cunas", "עריסות"),
+"High chairs": ("Chaises hautes", "Tronas", "כיסאות אוכל לתינוקות"),
+"Car seats": ("Sièges auto", "Sillas de coche", "כיסאות בטיחות לרכב"),
+"The minyan is essential": ("Le minyan est essentiel", "El minyan es esencial", "המניין הכרחי"),
+"Nice to have": ("Un plus", "Deseable", "נחמד שיהיה"),
+"Not needed": ("Pas nécessaire", "No es necesario", "לא נחוץ"),
+"A fast day or a holiday falls during our stay": ("Un jeûne ou une fête tombe pendant notre séjour", "Un ayuno o una fiesta cae durante nuestra estancia", "צום או חג חל בזמן השהייה שלנו"),
+"City you fly from": ("Ville de départ du vol", "Ciudad desde la que vuela", "עיר היציאה של הטיסה"),
+"New York, Tel Aviv, London": ("New York, Tel Aviv, Londres", "Nueva York, Tel Aviv, Londres", "ניו יורק, תל אביב, לונדון"),
+"Flights already booked": ("Vols déjà réservés", "Vuelos ya reservados", "הטיסות כבר הוזמנו"),
+"Not booked yet": ("Pas encore réservés", "Aún sin reservar", "עוד לא הוזמנו"),
+"We cook ourselves, groceries delivered": ("Nous cuisinons nous-mêmes, courses livrées", "Cocinamos nosotros, compra a domicilio", "אנחנו מבשלים בעצמנו, מצרכים נשלחים אלינו"),
+"Allergies or special diets": ("Allergies ou régimes particuliers", "Alergias o dietas especiales", "אלרגיות או תזונה מיוחדת"),
+"Nut allergy for one child": ("Allergie aux noix pour un enfant", "Alergia a los frutos secos en un niño", "אלרגיה לאגוזים אצל ילד אחד"),
+"We bring our own skis": ("Nous apportons nos propres skis", "Llevamos nuestros propios esquís", "אנחנו מביאים מגלשיים משלנו"),
+"Not chosen yet: we will pick the resort for the minyan": ("Pas encore choisi : nous prendrons la station pour le minyan", "Aún sin elegir: escogeremos la estación por el minyan", "עוד לא בחרנו: נבחר את האתר לפי המניין"),
+"Resort or resorts you are considering": ("Station ou stations envisagées", "Estación o estaciones que está considerando", "האתר או האתרים שאתם שוקלים"),
+"Which day?": ("Quel jour ?", "¿Qué día?", "באיזה יום?"),
+"Morning": ("Matin", "Mañana", "בוקר"),
+"Afternoon": ("Après-midi", "Tarde", "אחר הצהריים"),
+"Either": ("Les deux me vont", "Cualquiera", "שניהם מתאימים"),
+"To enter the Grande Synagogue, the community's security team will ask for your names and passports once the tour is confirmed.": ("Pour entrer dans la Grande Synagogue, l'équipe de sécurité de la communauté demandera vos noms et passeports une fois la visite confirmée.", "Para entrar en la Gran Sinagoga, el equipo de seguridad de la comunidad pedirá sus nombres y pasaportes una vez confirmada la visita.", "כדי להיכנס לבית הכנסת הגדול, צוות הביטחון של הקהילה יבקש את השמות והדרכונים שלכם לאחר אישור הסיור."),
+"I am booking for someone else (agency, tour leader, family)": ("Je réserve pour quelqu'un d'autre (agence, chef de groupe, famille)", "Reservo para otra persona (agencia, guía del grupo, familia)", "אני מזמין עבור מישהו אחר (סוכנות, מוביל קבוצה, משפחה)"),
+"Someone else decides with me": ("Quelqu'un d'autre décide avec moi", "Otra persona decide conmigo", "מישהו אחר מחליט איתי"),
+"Sending…": ("Envoi…", "Enviando…", "שולחים…"),
+})
+
+# premier ecran (15/10) : hero, pastilles, question 1
+NEW.update({
+"Plan your": ("Préparez votre", "Planifique su", "תכננו"),
+"kosher trip": ("séjour casher", "viaje kosher", "חופשה כשרה"),
+"Answer a few questions. We send you a day-by-day programme with the price.": ("Répondez à quelques questions. Nous vous envoyons un programme jour par jour avec le prix.", "Responda unas pocas preguntas. Le enviamos un programa día por día con el precio.", "ענו על כמה שאלות. אנחנו שולחים לכם תוכנית מפורטת יום אחר יום, עם המחיר."),
+"Free": ("Gratuit", "Gratis", "חינם"),
+"No commitment": ("Sans engagement", "Sin compromiso", "ללא התחייבות"),
+"Reply within one business day": ("Réponse sous un jour ouvré", "Respuesta en un día hábil", "מענה תוך יום עסקים"),
+"A few minutes": ("Quelques minutes", "Unos minutos", "כמה דקות"),
+"Question 1": ("Question 1", "Pregunta 1", "שאלה 1"),
+"Chalet, chef, Shabbat, minyan": ("Chalet, chef, Shabbat, minyan", "Chalé, chef, Shabat, minyan", "צ'אלה, שף, שבת, מניין"),
+"I already have my place": ("J'ai déjà mon logement", "Ya tengo mi alojamiento", "כבר יש לנו לינה"),
+"Minyan, meals, Sefer Torah": ("Minyan, repas, Sefer Torah", "Minyan, comidas, Séfer Torá", "מניין, ארוחות, ספר תורה"),
+"A full holiday programme": ("Un programme complet pour la fête", "Un programa completo para la fiesta", "תוכנית מלאה לחג"),
+"Guided, 2 hours": ("Visite guidée, 2 h", "Visita guiada, 2 horas", "סיור מודרך, שעתיים"),
+"From A to B, with a driver": ("De A à B, avec chauffeur", "De A a B, con conductor", "מנקודה א׳ לנקודה ב׳, עם נהג"),
+"Tell us in your words": ("Dites-le avec vos mots", "Cuéntenos con sus palabras", "ספרו לנו במילים שלכם"),
+"Prefer to talk?": ("Vous préférez parler ?", "¿Prefiere hablar?", "מעדיפים לדבר?"),
+"Message us on WhatsApp": ("Écrivez-nous sur WhatsApp", "Escríbanos por WhatsApp", "כתבו לנו בוואטסאפ"),
+})
+
+# 15/10 (demande Jonah Bibi, 4 familles saisies comme une seule) : le groupe entier, un seul mode de repas, activites en deux groupes
+NEW.update({
+"Count the whole group, all families together.": ("Comptez tout le groupe, toutes les familles ensemble.", "Cuente a todo el grupo, todas las familias juntas.", "ספרו את כל הקבוצה, כל המשפחות יחד."),
+"Families or households": ("Familles ou foyers", "Familias u hogares", "משפחות או משקי בית"),
+"Pick the one closest to what you want. We adjust the details with you.": ("Choisissez la formule la plus proche. Nous ajustons les détails avec vous.", "Elija la fórmula más cercana. Ajustamos los detalles con usted.", "בחרו את האפשרות הקרובה ביותר. את הפרטים נסגור יחד."),
+"Total budget for the whole group": ("Budget total pour tout le groupe", "Presupuesto total para todo el grupo", "תקציב כולל לכל הקבוצה"),
+"On the slopes": ("Sur les pistes", "En las pistas", "על המסלולים"),
+"Fun and extras": ("Loisirs et extras", "Ocio y extras", "בילויים ותוספות"),
+})
+LAB_NEW["familles"] = ("Families", "Familles", "Familias", "משפחות")
+# 15/10 : le budget en chiffres, par personne ou par famille (plus de tranches)
+NEW.update({
+"Your maximum budget": ("Votre budget maximum", "Su presupuesto máximo", "התקציב המקסימלי שלכם"),
+"We organise the best possible trip within it and send you a ready-made programme. Flights aside.": ("Nous organisons le meilleur voyage possible dans ce budget et vous envoyons un programme tout fait. Vols à part.", "Organizamos el mejor viaje posible dentro de ese presupuesto y le enviamos un programa listo. Vuelos aparte.", "אנחנו מארגנים את הטיול הטוב ביותר בתוך התקציב הזה ושולחים לכם תוכנית מוכנה. בלי הטיסות."),
+"Fill in the one that speaks to you, or both.": ("Remplissez celui qui vous parle, ou les deux.", "Rellene el que le resulte natural, o los dos.", "מלאו את מה שמדבר אליכם, או את שניהם."),
+"Total budget for the whole stay": ("Budget total pour tout le séjour", "Presupuesto total para toda la estancia", "תקציב כולל לכל השהות"),
+"Optional, but it helps us aim right. One figure for the whole group and the whole stay, flights aside.": ("Facultatif, mais il nous aide à viser juste. Un seul chiffre pour tout le groupe et tout le séjour, hors vols.", "Opcional, pero nos ayuda a acertar. Una sola cifra para todo el grupo y toda la estancia, sin vuelos.", "לא חובה, אבל זה עוזר לנו לכוון נכון. סכום אחד לכל הקבוצה ולכל השהות, בלי טיסות."),
+"What matters most?": ("Qu'est-ce qui compte le plus ?", "¿Qué es lo más importante?", "מה הכי חשוב לכם?"),
+"€": ("€", "€", "€"),
+})
+# 19/10 : Mendel, un seul budget total du séjour (le « par personne » laissait le doute par personne / par jour)
+LAB_NEW["budget_total"] = ("Total budget", "Budget total", "Presupuesto total", "תקציב כולל")
+
+LANGS = ("en", "fr", "es", "he")
+
+# 15/10 : libelles raccourcis pour tenir sur deux lignes a 390 px (None = traduction existante gardee)
+SHORT = {
+'Groceries ready on arrival': ("Courses faites avant l'arrivée", 'Compra hecha antes de llegar', 'מצרכים במקרר לפני ההגעה'),
+'We cook, with delivery': ('On cuisine, avec livraison', 'Cocinamos, con entrega', 'מבשלים בעצמנו, עם משלוח'),
+'Fast day or holiday': ('Jeûne ou fête', 'Ayuno o fiesta', 'יום צום או חג'),
+'Not chosen yet, minyan first': ("À choisir, minyan d'abord", 'Por elegir, el minyan primero', 'עוד לא בחרנו, קודם מניין'),
+'Can shift 1-2 days if cheaper': ('Décalable si moins cher', 'Mover 1-2 días si es más barato', 'אפשר להזיז יום-יומיים אם זול יותר'),
+'Near the Beth Chabad or shul': ('Proche Beth Habad ou shul', 'Cerca de Beth Chabad o shul', None),
+'Hot plate and urn': ('Plaque et bouilloire', 'Plancha y termo', 'פלטה ודוד מים'),
+'Eruv or carrying advice': ("Érouv, port d'objets", 'Eruv, llevar objetos', None),
+'Memory: Montluc, Neveh Shalom': ('Montluc, Neveh Shalom', 'Montluc, Neveh Shalom', None),
+'Flowers and table decoration': ('Fleurs et décoration', 'Flores y decoración', 'פרחים ועיצוב שולחן'),
+'Close to the shul or Beth Chabad': ('Proche de la synagogue', 'Cerca de la sinagoga', None),
+'Within a week please': ('Sous une semaine', 'En menos de una semana', None),
+'Meals delivered every day': (None, 'Comidas a domicilio', None),
+'Rental delivered to the chalet': ('Location livrée au chalet', 'Alquiler en el chalé', "ציוד מושכר מגיע לצ'אלה"),
+'We bring our own skis': (None, 'Traemos nuestros esquís', None),
+'Non-skiers in the group': (None, 'Algunos no esquían', None),
+'Kosher restaurant tips': ('Restaurants casher conseillés', 'Restaurantes kosher', None),
+'Security escort (quoted)': (None, 'Escolta (presupuesto)', None),
+'Calm for small children': (None, 'Calma para los pequeños', None),
+'Flights included in this budget': (None, 'Vuelos incluidos', None),
+'Ski-in ski-out or near the slopes': ('À une minute des pistes ou près des pistes', 'Acceso directo a pistas o cerca', 'צמוד למסלולים'),
+'Jewish Lyon walk (2 h)': ('Balade dans le quartier juif de Lyon (2 h)', 'Paseo por el Lyon judío (2 h)', 'סיור בליון (שעתיים)'),
+}
+for _k, _v in SHORT.items():
+    _old = NEW.get(_k) or OLD.get(_k) or (None, None, None)
+    NEW[_k] = tuple(_n if _n is not None else _o for _n, _o in zip(_v, _old))
+
+# 19/10 : formulaire en 7 ecrans (audit 06-reports/2026-10-19-ux-audit-formulaire.md), van aller-retour, prenom et nom separes.
+for _k, _v in {
+    "Where and when?": ("Où et quand ?", "¿Dónde y cuándo?", "איפה ומתי?"),
+    "A resort or a region is enough. Approximate dates are fine.": ("Une station ou une région suffit. Des dates approximatives conviennent.", "Basta con una estación o una región. Las fechas aproximadas sirven.", "מספיק אתר או אזור. תאריכים משוערים בסדר."),
+    "Resort or region": ("Station ou région", "Estación o región", "אתר או אזור"),
+    "Start typing, or write “not sure yet”": ("Commencez à taper, ou écrivez « pas encore choisi »", "Empiece a escribir, o escriba «aún no lo sé»", "התחילו להקליד, או כתבו ”עוד לא החלטנו“"),
+    "Shabbat during your stay:": ("Shabbat pendant le séjour :", "Shabbat durante la estancia:", "שבת במהלך השהות:"),
+    "Meals, Shabbat and prayer": ("Repas, Shabbat et prière", "Comidas, Shabbat y rezo", "ארוחות, שבת ותפילה"),
+    "Pick one meal option. Everything we serve is Chalav Yisrael.": ("Choisissez une formule de repas. Tout ce que nous servons est 'Halav Yisrael.", "Elija una opción de comidas. Todo lo que servimos es Jalav Yisrael.", "בחרו אפשרות ארוחות אחת. כל מה שאנחנו מגישים חלב ישראל."),
+    "Kashrut": ("Cacherout", "Kashrut", "כשרות"),
+    "Minyan": ("Minyan", "Minyan", "מניין"),
+    "Other needs": ("Autres besoins", "Otras necesidades", "צרכים נוספים"),
+    "Getting there and on site": ("Le voyage et sur place", "El viaje y en el lugar", "ההגעה ובמקום"),
+    "Everything here is optional. Tick what tempts you.": ("Tout est facultatif ici. Cochez ce qui vous tente.", "Todo es opcional aquí. Marque lo que le apetezca.", "הכול כאן אופציונלי. סמנו מה שמעניין אתכם."),
+    "Your flights": ("Vos vols", "Sus vuelos", "הטיסות שלכם"),
+    "Ski and activities": ("Ski et activités", "Esquí y actividades", "סקי ופעילויות"),
+    "Visits in Lyon": ("Visites à Lyon", "Visitas en Lyon", "סיורים בליון"),
+    "Last step": ("Dernière étape", "Último paso", "שלב אחרון"),
+    "How do we answer you? Then your budget, and you are done.": ("Comment vous répondre ? Puis votre budget, et c'est terminé.", "¿Cómo le respondemos? Luego su presupuesto, y listo.", "איך לחזור אליכם? אחר כך התקציב, וסיימתם."),
+    "Your budget": ("Votre budget", "Su presupuesto", "התקציב שלכם"),
+    "Optional, but it helps us aim right. Flights aside.": ("Facultatif, mais il nous aide à viser juste. Hors vols.", "Opcional, pero nos ayuda a acertar. Sin vuelos.", "לא חובה, אבל זה עוזר לנו לכוון נכון. בלי טיסות."),
+    "Review my answers": ("Relire mes réponses", "Revisar mis respuestas", "לעבור על התשובות"),
+    "First name": ("Prénom", "Nombre", "שם פרטי"),
+    "Last name": ("Nom", "Apellido", "שם משפחה"),
+    "Bedrooms": ("Chambres", "Dormitorios", "חדרי שינה"),
+    "Bathrooms": ("Salles de bain", "Baños", "חדרי רחצה"),
+    "Where from, and is there a return?": ("D'où, vers où, et y a-t-il un retour ?", "¿Desde dónde, hacia dónde y hay regreso?", "מאיפה, לאן, והאם יש חזרה?"),
+    "One way": ("Aller simple", "Solo ida", "כיוון אחד"),
+    "Return trip": ("Aller-retour", "Ida y vuelta", "הלוך ושוב"),
+    "Date and time of each trip. Add the flight if you land or take off.": ("Date et heure de chaque trajet. Ajoutez le vol si vous atterrissez ou décollez.", "Fecha y hora de cada trayecto. Añada el vuelo si aterriza o despega.", "תאריך ושעה לכל נסיעה. הוסיפו את הטיסה אם אתם נוחתים או ממריאים."),
+    "Outbound": ("Aller", "Ida", "הלוך"),
+    "Return": ("Retour", "Vuelta", "חזור"),
+    "Return date": ("Date du retour", "Fecha de vuelta", "תאריך החזרה"),
+    "Return pick-up time": ("Heure de prise en charge au retour", "Hora de recogida a la vuelta", "שעת איסוף בחזרה"),
+    "Who is coming, and with what?": ("Qui vient, et avec quoi ?", "¿Quién viene y con qué?", "מי מגיע, ועם מה?"),
+    "Which visit, and when?": ("Quelle visite, et quand ?", "¿Qué visita y cuándo?", "איזה סיור, ומתי?"),
+    "Tours are held in English, French or Spanish.": ("Les visites se font en anglais, en français ou en espagnol.", "Las visitas son en inglés, francés o español.", "הסיורים באנגלית, בצרפתית או בספרדית."),
+    "Which day?": ("Quel jour ?", "¿Qué día?", "באיזה יום?"),
+}.items():
+    NEW.setdefault(_k, _v)   # jamais par-dessus un texte deja relu
+LAB_NEW["prenom"] = ("First name", "Prénom", "Nombre", "שם פרטי")
+LAB_NEW["sdb"] = ("Bathrooms", "Salles de bain", "Baños", "חדרי רחצה")
+LAB_NEW["aller_retour"] = ("Trip type", "Type de trajet", "Tipo de trayecto", "סוג הנסיעה")
+LAB_NEW["retour_date"] = ("Return date", "Date du retour", "Fecha de vuelta", "תאריך החזרה")
+LAB_NEW["retour_heure"] = ("Return time", "Heure du retour", "Hora de vuelta", "שעת החזרה")
+
+# 20/10 : pastilles de suggestions sous les champs libres (facultatives, non exhaustives).
+for _k, _v in {
+    "Not sure yet": ("Pas encore choisi", "Aún no lo sé", "עוד לא החלטנו"),
+    "Every day": ("Tous les jours", "Todos los días", "כל יום"),
+    "Weekdays only": ("En semaine seulement", "Solo entre semana", "רק בימי חול"),
+    "Shabbat and one weekday dinner": ("Shabbat et un dîner en semaine", "Shabbat y una cena entre semana", "שבת וארוחת ערב אחת בשבוע"),
+    "Nut allergy": ("Allergie aux fruits à coque", "Alergia a los frutos secos", "אלרגיה לאגוזים"),
+    "Gluten-free": ("Sans gluten", "Sin gluten", "ללא גלוטן"),
+    "Vegetarian": ("Végétarien", "Vegetariano", "צמחוני"),
+    "Diabetic": ("Diabétique", "Diabético", "סוכרתי"),
+    "Beginners": ("Débutants", "Principiantes", "מתחילים"),
+    "Intermediate": ("Intermédiaires", "Intermedios", "בינוניים"),
+    "Good skiers": ("Bons skieurs", "Buenos esquiadores", "גולשים טובים"),
+    "Children in ski school": ("Enfants en école de ski", "Niños en escuela de esquí", "ילדים בבית ספר לסקי"),
+    "Geneva airport": ("Aéroport de Genève", "Aeropuerto de Ginebra", "נמל התעופה ז'נבה"),
+    "Lyon airport": ("Aéroport de Lyon", "Aeropuerto de Lyon", "נמל התעופה ליון"),
+    "Lyon Part-Dieu station": ("Gare de Lyon Part-Dieu", "Estación Lyon Part-Dieu", "תחנת ליון פאר-דייה"),
+    "Our chalet": ("Notre chalet", "Nuestro chalet", "הצ'אלה שלנו"),
+}.items():
+    NEW.setdefault(_k, _v)
+
+for _k, _v in {
+    "3 months": ("3 mois", "3 meses", "3 חודשים"), "6 months": ("6 mois", "6 meses", "6 חודשים"), "1 year": ("1 an", "1 año", "שנה"),
+    "18 months": ("18 mois", "18 meses", "18 חודשים"), "2 years": ("2 ans", "2 años", "שנתיים"),
+}.items():
+    NEW.setdefault(_k, _v)
+
+for _k, _v in {
+    "{n} selected": ("{n} choisis", "{n} elegidos", "{n} נבחרו"),
+}.items():
+    NEW.setdefault(_k, _v)
+
+def t(en, lang):
+    if lang == "en": return en
+    i = LANGS.index(lang) - 1
+    src = NEW.get(en) or OLD.get(en)
+    if src is None: raise KeyError("texte non traduit : " + en)
+    return src[i]
