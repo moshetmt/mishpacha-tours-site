@@ -50,9 +50,9 @@ Estrictamente kosher, todo lo que se sirve es Jalav Yisrael. Los detalles de la 
    Nuestro equipo confirma la villa para sus fechas, y después el chef, los traslados y el minyan.
 3. **3**
 
-   ### Recibe un programa
+   ### Recibe una propuesta
 
-   Un programa día a día y un presupuesto por escrito para toda la estancia, antes de comprometerse.
+   Una sola propuesta con precio por WhatsApp para toda la estancia, antes de comprometerse.
 
 [Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABVilla%20kosher%20en%20Saint-Tropez%20con%20playa%20privada%C2%BB.%20Nos%20gustar%C3%ADa%20la%20villa%20kosher%20en%20Saint-Tropez.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)[Pedir presupuesto](#book)
 
@@ -90,7 +90,7 @@ Sí. Pésaj y las semanas de verano son posibles. Indíquenos sus fechas con ant
 
 ## Saint-Tropez: su semana, *organizada*.
 
-Díganos sus fechas. Enviamos un programa día a día el mismo día.
+Díganos sus fechas. Enviamos una propuesta con precio por WhatsApp el mismo día.
 
 ## Siga *leyendo*
 

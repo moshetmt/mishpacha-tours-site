@@ -70,9 +70,9 @@ Notre équipe dans les Alpes confirme le chalet pour vos dates, puis le chef, le
 
 Ensemble
 
-### Vous recevez un seul programme
+### Vous recevez une seule proposition
 
-Un programme jour par jour et un devis écrit pour tout le séjour, avant tout engagement.
+Une seule proposition chiffrée sur WhatsApp pour tout le séjour, avant tout engagement.
 
 ## Comment venir
 
@@ -95,7 +95,7 @@ Un programme jour par jour et un devis écrit pour tout le séjour, avant tout e
 
 ## Courchevel 1850 : votre semaine, *organisée*.
 
-Donnez-nous vos dates. Nous envoyons un programme jour par jour le jour même.
+Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le jour même.
 
 ## Pour aller plus loin
 

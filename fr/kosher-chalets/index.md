@@ -181,9 +181,9 @@ Pour Pessah, nous préparons aussi le chalet : [Pessah dans les Alpes, chalet pr
    Notre équipe dans les Alpes vérifie le chalet pour vos dates, puis le chef, les transferts et le minyan.
 3. **3**
 
-   ### Vous recevez un seul programme
+   ### Vous recevez une seule proposition
 
-   Un programme jour par jour et un devis écrit, avant tout engagement.
+   Une seule proposition chiffrée sur WhatsApp, avant tout engagement.
 
 [Demander sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Chalets%20casher%20dans%20les%20Alpes%20%C2%BB.%20Nous%20cherchons%20un%20chalet%20casher.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Les%20Deux%20Alpes%2C%20Courchevel%2C%20Meg%C3%A8ve%20ou%20Val%20Thorens%20%3A)[Demander un devis](#book)
 
@@ -211,7 +211,7 @@ Oui, sur demande : nous amenons les ba'hourim et un Sefer Torah au chalet pour C
 
 ## Votre semaine casher dans les Alpes, *organisée*.
 
-Donnez-nous vos dates. Nous envoyons un programme jour par jour le jour même.
+Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le jour même.
 
 ## Pour *aller plus loin*
 

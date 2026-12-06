@@ -29,10 +29,10 @@ def _liste_hiver():
     return set(ns["HIVER"]), ns["PIED_WP_LANG"]
 HIVER_WP, PIED_WP = _liste_hiver()   # PIED_WP : {langue: suffixe}
 BANDEAU = {  # (texte, lien)
-    "alpes": {"en": ("Strictly kosher stays in the Alps, one day-by-day programme. ", "Describe your stay."),
-              "fr": ("Séjours strictement casher dans les Alpes, un programme jour par jour. ", "Décrivez votre séjour."),
-              "es": ("Estancias estrictamente kosher en los Alpes, un programa día a día. ", "Describa su estancia."),
-              "he": ("חופשות כשרות באלפים, תוכנית מפורטת יום אחר יום. ", "ספרו לנו על החופשה.")},
+    "alpes": {"en": ("Strictly kosher stays in the Alps, one priced proposal on WhatsApp. ", "Describe your stay."),
+              "fr": ("Séjours strictement casher dans les Alpes, une proposition chiffrée sur WhatsApp. ", "Décrivez votre séjour."),
+              "es": ("Estancias estrictamente kosher en los Alpes, una propuesta con precio por WhatsApp. ", "Describa su estancia."),
+              "he": ("חופשות כשרות באלפים, הצעת מחיר בוואטסאפ. ", "ספרו לנו על החופשה.")},
     "general": {"en": ("Strictly kosher holidays in the Alps and Lyon, shomer shabbat. ", "Describe your stay."),
                 "fr": ("Séjours strictement casher dans les Alpes et à Lyon, shomer shabbat. ", "Décrivez votre séjour."),
                 "es": ("Vacaciones estrictamente kosher en los Alpes y Lyon, shomer Shabat. ", "Describa su estancia."),

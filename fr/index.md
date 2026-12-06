@@ -1,4 +1,4 @@
-> Vacances au ski et chalets casher avec chef privé dans les Alpes, Shabbat et minyan en station, transferts, et le patrimoine juif de Lyon sur la route. Une demande sur WhatsApp, un programme jour par jour en retour.
+> Vacances au ski et chalets casher avec chef privé dans les Alpes, Shabbat et minyan en station, transferts, et le patrimoine juif de Lyon sur la route. Une demande sur WhatsApp, une proposition chiffrée en retour.
 
 Source: https://mishpachatours.com/fr/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
@@ -204,14 +204,14 @@ Un van privé d'un point A à un point B, partout en France et à l'étranger. S
 
 ## Comment ça *marche*
 
-Vous venez chercher un conseil. Vous repartez avec un programme complet.
+Vous venez chercher un conseil. Vous repartez avec une proposition chiffrée.
 
 1. **Étape 1**Dites-nous votre voyage
 
    Vos dates, le nombre d'adultes, d'enfants et de bébés, et une station si vous en avez une en tête. Nous répondons dans la journée, jamais le Shabbat.
-2. **Étape 2**Recevez votre programme
+2. **Étape 2**Recevez votre proposition
 
-   Jour par jour : arrivée, ski, repas, Shabbat, minyan, sorties et départ, avec des photos. Le prix vient à la fin.
+   Sur WhatsApp : le chalet en photos, ce qui est compris, et le prix pour tout le séjour.
 3. **Étape 3**Nous organisons, vous skiez
 
    Chef, transferts, Shabbat et fêtes sont réglés avant votre atterrissage. Un seul contact sur WhatsApp pendant tout le séjour.

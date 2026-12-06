@@ -181,9 +181,9 @@ Para Pésaj, también preparamos el chalé: [Pésaj en los Alpes, chalé privado
    Nuestro equipo en los Alpes comprueba el chalé para sus fechas, y después el chef, los traslados y el minyan.
 3. **3**
 
-   ### Recibe un programa
+   ### Recibe una propuesta
 
-   Un programa día a día y un presupuesto por escrito, antes de comprometerse.
+   Una sola propuesta con precio por WhatsApp, antes de comprometerse.
 
 [Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABChal%C3%A9s%20kosher%20en%20los%20Alpes%C2%BB.%20Buscamos%20un%20chal%C3%A9%20kosher.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Les%20Deux%20Alpes%2C%20Courchevel%2C%20Meg%C3%A8ve%20o%20Val%20Thorens%3A)[Pedir presupuesto](#book)
 
@@ -211,7 +211,7 @@ Sí, a petición: llevamos los bochurim y un Sefer Torá al chalé para Shabat.
 
 ## Su semana kosher en los Alpes, *organizada*.
 
-Díganos sus fechas. Enviamos un programa día a día el mismo día.
+Díganos sus fechas. Enviamos una propuesta con precio por WhatsApp el mismo día.
 
 ## Siga *leyendo*
 

@@ -35,7 +35,7 @@ PAGE = dict(
     dict(type="steps", h2="How it <i>works</i>", items=[
       ("Tell us", "Your dates, the number of people and what you want. By WhatsApp or with the form at the bottom of this page. Hebrew-speaking guests are welcome."),
       ("We check the villa", "Our team confirms the villa for your dates, then the chef, the transfers and the minyan."),
-      ("You get one programme", "A day-by-day programme and one written quote for the whole stay, before you commit to anything."),
+      ("You get one proposal", "One priced proposal on WhatsApp for the whole stay, before you commit to anything."),
     ]),
     dict(type="beige", h2="Getting <i>there</i>", html="""<ul>
 <li><b>From Nice airport.</b> About 1 h 30 to 2 h by road, depending on the season. Toulon-Hyères airport, about 1 h.</li>

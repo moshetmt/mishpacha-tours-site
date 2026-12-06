@@ -52,7 +52,7 @@ For Pesach, we prepare the chalet too: [Pesach in the Alps, private chalet and k
 
 1. **Tell us** Your dates, the number of guests and what you want. By WhatsApp or with the form at the bottom of this page. Hebrew-speaking guests are welcome.
 2. **We check the chalet** Our team in the Alps confirms the chalet for your dates, then the chef, the transfers and the minyan.
-3. **You get one programme** A day-by-day programme and one written quote for the whole stay, before you commit to anything.
+3. **You get one proposal** One priced proposal on WhatsApp for the whole stay, before you commit to anything.
 
 ## Getting there
 
@@ -77,7 +77,7 @@ For Pesach, we prepare the chalet too: [Pesach in the Alps, private chalet and k
 
 ## Tignes: your week, *organised*.
 
-Tell us your dates. We send a day-by-day programme the same day.
+Tell us your dates. We send a priced proposal on WhatsApp the same day.
 
 ## Keep reading
 

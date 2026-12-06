@@ -16,10 +16,10 @@ T = {"arr": {"en": "Arrival", "fr": "Arrivée", "es": "Llegada", "he": "הגעה
      "pass": {"en": "Passengers", "fr": "Passagers", "es": "Pasajeros", "he": "נוסעים"},
      "enf": {"en": "Children", "fr": "Enfants", "es": "Niños", "he": "ילדים"},
      "btn": {"en": "Continue my request", "fr": "Continuer ma demande", "es": "Continuar mi solicitud", "he": "המשך לתכנון הטיול"},
-     "small": {"en": "Two more minutes on the next page, then a day-by-day programme the same day. Never on Shabbat.",
-               "fr": "Encore deux minutes sur la page suivante, puis un programme jour par jour le jour même. Jamais pendant Chabbat.",
-               "es": "Dos minutos más en la página siguiente y le enviamos un programa día a día el mismo día. Nunca en Shabat.",
-               "he": "עוד שתי דקות בעמוד הבא, ואנחנו שולחים תוכנית יום אחר יום באותו יום. לא בשבת."}}
+     "small": {"en": "Two more minutes on the next page, then a priced proposal on WhatsApp the same day. Never on Shabbat.",
+               "fr": "Encore deux minutes sur la page suivante, puis une proposition chiffrée sur WhatsApp le jour même. Jamais pendant Chabbat.",
+               "es": "Dos minutos más en la página siguiente y le enviamos una propuesta con precio por WhatsApp el mismo día. Nunca en Shabat.",
+               "he": "עוד שתי דקות בעמוד הבא, ואנחנו שולחים הצעת מחיר בוואטסאפ באותו יום. לא בשבת."}}
 
 FORM_RE = re.compile(r'<form class="chercheur lead-form[^"]*"[^>]*>.*?</form>(\s*<script>document\.querySelectorAll\(\'\.lead-form\'\).*?</script>)?', re.S)
 LIEN_RE = re.compile(r'href="(?:/(?:fr|es|he))?/plan-your-trip/\?([^"#]+)"')

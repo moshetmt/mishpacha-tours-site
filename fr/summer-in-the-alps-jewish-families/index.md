@@ -158,7 +158,7 @@ Oui. Atterrissez à Lyon, faites une visite de la ville de 2 h ou l’Escale à
 
 ## Votre semaine casher dans les Alpes, *organisée*.
 
-Donnez-nous vos dates. Nous envoyons un programme jour par jour le jour même.
+Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le jour même.
 
 ## Pour *aller plus loin*
 

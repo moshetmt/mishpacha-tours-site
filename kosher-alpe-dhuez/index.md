@@ -129,7 +129,7 @@ Our team in the Alps cooks under the Chabad network of the Alps. The kitchen is 
 
 ## Alpe d'Huez: your week, *organised*.
 
-Tell us your dates. We send a day-by-day programme the same day.
+Tell us your dates. We send a priced proposal on WhatsApp the same day.
 
 ## Nearby *resorts*
 

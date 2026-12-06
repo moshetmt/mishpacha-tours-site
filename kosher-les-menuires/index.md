@@ -152,7 +152,7 @@ Our kosher chalet in Les Ménuires is the [Chalet Aigle Royal](https://mishpacha
 
 ## Les Ménuires: your week, *organised*.
 
-Tell us your dates. We send a day-by-day programme the same day.
+Tell us your dates. We send a priced proposal on WhatsApp the same day.
 
 ## Nearby *resorts*
 

@@ -48,9 +48,9 @@ Pour Pessah, nous préparons aussi le chalet : [Pessah dans les Alpes, chalet pr
    Notre équipe dans les Alpes confirme le chalet pour vos dates, puis le chef, les transferts et le minyan.
 3. **3**
 
-   ### Vous recevez un seul programme
+   ### Vous recevez une seule proposition
 
-   Un programme jour par jour et un devis écrit pour tout le séjour, avant tout engagement.
+   Une seule proposition chiffrée sur WhatsApp pour tout le séjour, avant tout engagement.
 
 [Demander sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Chalet%20casher%20Loup%20Blanc%2C%20pr%C3%A8s%20de%20Meg%C3%A8ve%20%C2%BB.%20Nous%20souhaitons%20ce%20chalet%20casher.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)[Demander un devis](#book)
 
@@ -94,7 +94,7 @@ Une navette s'arrête au pied du chalet toutes les vingt minutes ; les remontée
 
 ## Megève : votre semaine, *organisée*.
 
-Donnez-nous vos dates. Nous envoyons un programme jour par jour le jour même.
+Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le jour même.
 
 ## Pour *aller plus loin*
 

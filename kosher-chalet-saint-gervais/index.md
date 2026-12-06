@@ -71,9 +71,9 @@ Our team in the Alps confirms the chalet for your dates, then the chef, the tran
 
 Together
 
-### You get one programme
+### You get one proposal
 
-A day-by-day programme and one written quote for the whole stay, before you commit to anything.
+One priced proposal on WhatsApp for the whole stay, before you commit to anything.
 
 ## Getting there
 
@@ -96,7 +96,7 @@ A day-by-day programme and one written quote for the whole stay, before you comm
 
 ## Saint-Gervais Mont-Blanc: your week, *organised*.
 
-Tell us your dates. We send a day-by-day programme the same day.
+Tell us your dates. We send a priced proposal on WhatsApp the same day.
 
 ## Keep reading
 

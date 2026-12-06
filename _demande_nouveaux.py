@@ -253,7 +253,7 @@ NEW.update({
 NEW.update({
 "Plan your": ("Préparez votre", "Planifique su", "תכננו"),
 "kosher trip": ("séjour casher", "viaje kosher", "חופשה כשרה"),
-"Answer a few questions. We send you a day-by-day programme with the price.": ("Répondez à quelques questions. Nous vous envoyons un programme jour par jour avec le prix.", "Responda unas pocas preguntas. Le enviamos un programa día por día con el precio.", "ענו על כמה שאלות. אנחנו שולחים לכם תוכנית מפורטת יום אחר יום, עם המחיר."),
+"Answer a few questions. We send you a priced proposal on WhatsApp.": ("Répondez à quelques questions. Nous vous envoyons une proposition chiffrée sur WhatsApp.", "Responda unas pocas preguntas. Le enviamos una propuesta con precio por WhatsApp.", "ענו על כמה שאלות. אנחנו שולחים לכם הצעת מחיר בוואטסאפ."),
 "Free": ("Gratuit", "Gratis", "חינם"),
 "No commitment": ("Sans engagement", "Sin compromiso", "ללא התחייבות"),
 "Reply within one business day": ("Réponse sous un jour ouvré", "Respuesta en un día hábil", "מענה תוך יום עסקים"),
