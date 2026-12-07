@@ -102,7 +102,7 @@ No. Los vuelos, los traslados y el alojamiento los reserva usted. Las estancias 
 
 ## Su semana kosher en los Alpes, *organizada*.
 
-Díganos sus fechas. Enviamos un programa día a día el mismo día.
+Díganos sus fechas. Enviamos una propuesta con precio por WhatsApp el mismo día.
 
 ## Siga *leyendo*
 

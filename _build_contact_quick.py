@@ -38,7 +38,7 @@ FORM = f'''<main>
 <section class="court" id="court"><div class="court-col">
   <p class="lv-eyebrow">Alps · Lyon</p>
   <h1>Plan your kosher stay</h1>
-  <p class="court-sous">Leave your WhatsApp number. We call you back with ideas and prices.</p>
+  <p class="court-sous">Leave your WhatsApp number. We answer on WhatsApp with ideas and prices.</p>
   <form id="formCourt" novalidate autocomplete="on">
     <div class="piege" aria-hidden="true"><label for="c-societe">Company</label><input type="text" id="c-societe" name="societe" tabindex="-1" autocomplete="off"></div>
     <div class="court-champ"><label for="c-prenom">First name</label><input id="c-prenom" name="prenom" autocomplete="given-name" required></div>
@@ -109,7 +109,7 @@ MERCI = f'''<main>
   <p class="lv-eyebrow">Request received</p>
   <h1 id="m-titre">Thank you</h1>
   <p class="court-sous">We answer you on WhatsApp the same day, never on Shabbat or on a Jewish holiday.</p>
-  <p class="court-sous">Two minutes now help us prepare a precise programme with the price: dates, chalet, meals, minyan.</p>
+  <p class="court-sous">Two minutes now help us prepare a precise priced proposal: dates, chalet, meals, minyan.</p>
   <a class="court-envoyer" id="m-plan" href="/plan-your-trip/">Complete your trip details</a>
   <a class="court-wa" href="https://wa.me/33652092301?text=Hello%2C%20I%20just%20sent%20a%20request%20on%20the%20website." rel="noopener">{SVG_WA}<span>Write to us on WhatsApp</span></a>
   <p class="court-note"><a href="/">Back to the home page</a></p>
@@ -158,7 +158,7 @@ CSS = '''<style>/*CONTACT-QUICK*/
 
 
 coquille("/contact-quick/", "Plan your kosher stay | Mishpacha Tours",
-         "Leave your first name and WhatsApp number. We call you back the same day with ideas and prices, never on Shabbat.",
+         "Leave your first name and WhatsApp number. We answer on WhatsApp the same day with ideas and prices, never on Shabbat.",
          CSS + FORM + JS_FORM)
 coquille("/contact-quick/thanks/", "Thank you | Mishpacha Tours",
          "Your request has been received. We answer on WhatsApp the same day, never on Shabbat.",

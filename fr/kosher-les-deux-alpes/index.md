@@ -166,7 +166,7 @@ Notre équipe dans les Alpes cuisine sous l’autorité du réseau Chabad des Al
 
 ## Les Deux Alpes : votre semaine, *organisée*.
 
-Donnez-nous vos dates. Nous envoyons un programme jour par jour le jour même.
+Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le jour même.
 
 ## Stations *voisines*
 

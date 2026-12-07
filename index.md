@@ -1,4 +1,4 @@
-> Strictly kosher holidays in the Alps: chalet, private chef, Shabbat and minyan in the resort. One WhatsApp request, a day-by-day programme in return.
+> Strictly kosher holidays in the Alps: chalet, private chef, Shabbat and minyan in the resort. One WhatsApp request, a priced proposal in return.
 
 Source: https://mishpachatours.com/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
@@ -153,14 +153,14 @@ A private van from point A to point B, anywhere in France and abroad. Quote on r
 
 ## How it *works*
 
-You come for advice. You leave with a full programme.
+You come for advice. You leave with a priced proposal.
 
 1. **Step 1**Tell us your trip
 
    Your dates, how many adults, children and babies, and a resort if you have one in mind. We answer the same day, never on Shabbat.
-2. **Step 2**Receive your programme
+2. **Step 2**Receive your proposal
 
-   Day by day: arrival, ski, meals, Shabbat, minyan, outings and departure, with photos. The price comes at the end.
+   On WhatsApp: the chalet with photos, what is included, and the price for the whole stay.
 3. **Step 3**We organise, you ski
 
    Chef, transfers, Shabbat and holidays are arranged before you land. One contact on WhatsApp for the whole stay.

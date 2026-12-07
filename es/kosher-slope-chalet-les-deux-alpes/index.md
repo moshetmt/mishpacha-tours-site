@@ -56,9 +56,9 @@ Para Pésaj, también preparamos el chalé: [Pésaj en los Alpes, chalé privado
    Nuestro equipo en los Alpes confirma el chalé para sus fechas, y después el chef, los traslados y el minyan.
 3. **3**
 
-   ### Recibe un programa
+   ### Recibe una propuesta
 
-   Un programa día a día y un presupuesto por escrito para toda la estancia, antes de comprometerse.
+   Una sola propuesta con precio por WhatsApp para toda la estancia, antes de comprometerse.
 
 [Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABChalet%20kosher%20Rochebrune%2C%20Les%20Deux%20Alpes%C2%BB.%20Quisi%C3%A9ramos%20este%20chal%C3%A9%20kosher.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)[Pedir presupuesto](#book)
 
@@ -103,7 +103,7 @@ A cincuenta metros: se calza los esquís en la puerta. El punto de encuentro de 
 
 ## Les Deux Alpes: su semana, *organizada*.
 
-Díganos sus fechas. Enviamos un programa día a día el mismo día.
+Díganos sus fechas. Enviamos una propuesta con precio por WhatsApp el mismo día.
 
 ## Siga *leyendo*
 

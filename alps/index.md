@@ -277,7 +277,7 @@ Yes. A private 3 hour tour of Jewish Lyon with the Grande Synagogue, between the
 
 ## Your kosher week in the Alps, *organised*.
 
-Tell us your dates. We send a day-by-day programme the same day.
+Tell us your dates. We send a priced proposal on WhatsApp the same day.
 
 ## Keep *reading*
 

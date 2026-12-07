@@ -219,7 +219,7 @@ def hero(lang):
     return ('<section class="pf-hero"><div class="wrap">\n'
             f'  <p class="fil">{home} / {cur}</p>\n'
             f'  <h1>{T("Plan your")} {T("kosher trip")}</h1>\n'
-            f'  <p class="pf-promesse">{T("Answer a few questions. We send you a day-by-day programme with the price.")}</p>\n'
+            f'  <p class="pf-promesse">{T("Answer a few questions. We send you a priced proposal on WhatsApp.")}</p>\n'
             '</div></section>')
 
 # ---------------------------------------------------------------- le formulaire, par langue

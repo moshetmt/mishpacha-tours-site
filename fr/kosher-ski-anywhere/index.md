@@ -96,7 +96,7 @@ Notre équipe casher basée dans les Alpes cuisine sous le réseau ’Habad des 
 
 ## Votre semaine casher dans les Alpes, *organisée*.
 
-Donnez-nous vos dates. Nous envoyons un programme jour par jour le jour même.
+Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le jour même.
 
 ## Pour *aller plus loin*
 

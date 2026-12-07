@@ -148,7 +148,7 @@ Oui, sur demande : location de skis, traîneau à chiens, masseur ou pédicure a
 
 ## Les Deux Alpes : votre semaine, *organisée*.
 
-Donnez-nous vos dates. Nous envoyons un programme jour par jour le jour même.
+Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le jour même.
 
 ## Pour *aller plus loin*
 

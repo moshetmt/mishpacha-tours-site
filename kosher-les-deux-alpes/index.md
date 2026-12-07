@@ -166,7 +166,7 @@ Our team in the Alps cooks under the supervision of the Beth Habad Grenoble-Alpe
 
 ## Les Deux Alpes: your week, *organised*.
 
-Tell us your dates. We send a day-by-day programme the same day.
+Tell us your dates. We send a priced proposal on WhatsApp the same day.
 
 ## Nearby *resorts*
 

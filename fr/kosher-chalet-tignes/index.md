@@ -52,7 +52,7 @@ Pour Pessah, nous préparons aussi le chalet : [Pessah dans les Alpes, chalet pr
 
 1. **Dites-nous** Vos dates, le nombre de personnes et ce que vous souhaitez. Par WhatsApp ou avec le formulaire en bas de cette page. Les hébréophones sont les bienvenus.
 2. **Nous vérifions le chalet** Notre équipe dans les Alpes confirme le chalet pour vos dates, puis le chef, les transferts et le minyan.
-3. **Vous recevez un seul programme** Un programme jour par jour et un devis écrit pour tout le séjour, avant tout engagement.
+3. **Vous recevez une seule proposition** Une seule proposition chiffrée sur WhatsApp pour tout le séjour, avant tout engagement.
 
 ## Comment venir
 
@@ -77,7 +77,7 @@ Pour Pessah, nous préparons aussi le chalet : [Pessah dans les Alpes, chalet pr
 
 ## Tignes : votre semaine, *organisée*.
 
-Donnez-nous vos dates. Nous envoyons un programme jour par jour le jour même.
+Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le jour même.
 
 ## Pour aller plus loin
 

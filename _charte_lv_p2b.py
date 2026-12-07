@@ -8,13 +8,13 @@ import re, sys, pathlib
 ICI = pathlib.Path(__file__).resolve().parent
 PHRASES = {
     # Alpes
-    "Strictly kosher stays in the Alps, one day-by-day programme.": "Strictly kosher stays in the Alps.",
+    "Strictly kosher stays in the Alps, one priced proposal on WhatsApp.": "Strictly kosher stays in the Alps.",
     "Strictly kosher holidays in the Alps and Lyon, shomer shabbat.": "Strictly kosher stays in the Alps.",
-    "Séjours strictement casher dans les Alpes, un programme jour par jour.": "Casher strict dans les Alpes.",
+    "Séjours strictement casher dans les Alpes, une proposition chiffrée sur WhatsApp.": "Casher strict dans les Alpes.",
     "Séjours strictement casher dans les Alpes et à Lyon, shomer shabbat.": "Casher strict dans les Alpes.",
-    "Estancias estrictamente kosher en los Alpes, un programa día a día.": "Kosher estricto en los Alpes.",
+    "Estancias estrictamente kosher en los Alpes, una propuesta con precio por WhatsApp.": "Kosher estricto en los Alpes.",
     "Vacaciones estrictamente kosher en los Alpes y Lyon, shomer Shabat.": "Kosher estricto en los Alpes.",
-    "חופשות כשרות באלפים, תוכנית מפורטת יום אחר יום.": "חופשות כשרות באלפים.",
+    "חופשות כשרות באלפים, הצעת מחיר בוואטסאפ.": "חופשות כשרות באלפים.",
     "חופשות כשרות באלפים ובליון. כשר למהדרין · שומר שבת.": "חופשות כשרות באלפים.",
     # Lyon
     "Visites privées, du dimanche au vendredi matin.": "Visites privées, dimanche au vendredi matin.",

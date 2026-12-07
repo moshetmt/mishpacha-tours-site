@@ -50,9 +50,9 @@ Strictement casher, tout ce qui est servi est 'Halav Yisrael. Les détails de la
    Notre équipe confirme la villa pour vos dates, puis le chef, les transferts et le minyan.
 3. **3**
 
-   ### Vous recevez un seul programme
+   ### Vous recevez une seule proposition
 
-   Un programme jour par jour et un devis écrit pour tout le séjour, avant tout engagement.
+   Une seule proposition chiffrée sur WhatsApp pour tout le séjour, avant tout engagement.
 
 [Demander sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Villa%20casher%20%C3%A0%20Saint-Tropez%2C%20plage%20priv%C3%A9e%20%C2%BB.%20Nous%20souhaitons%20la%20villa%20casher%20de%20Saint-Tropez.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)[Demander un devis](#book)
 
@@ -90,7 +90,7 @@ Oui. Pessah comme les semaines d’été sont possibles. Indiquez-nous vos dates
 
 ## Saint-Tropez : votre semaine, *organisée*.
 
-Donnez-nous vos dates. Nous envoyons un programme jour par jour le jour même.
+Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le jour même.
 
 ## Pour *aller plus loin*
 

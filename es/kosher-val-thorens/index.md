@@ -157,7 +157,7 @@ Nuestro equipo en los Alpes cocina bajo la red Chabad de los Alpes. La cocina es
 
 ## Val Thorens: su semana, *organizada*.
 
-Díganos sus fechas. Enviamos un programa día a día el mismo día.
+Díganos sus fechas. Enviamos una propuesta con precio por WhatsApp el mismo día.
 
 ## Estaciones *cercanas*
 

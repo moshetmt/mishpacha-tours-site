@@ -312,7 +312,7 @@ Ni forfaits de ski, ni transport. Les chalets, chefs et repas casher livrés en 
 
 ## Votre semaine casher dans les Alpes, *organisée*.
 
-Donnez-nous vos dates. Nous envoyons un programme jour par jour le jour même.
+Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le jour même.
 
 ## Pour *aller plus loin*
 

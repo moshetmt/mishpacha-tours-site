@@ -277,7 +277,7 @@ Oui. Une visite privée de 3 heures du patrimoine juif de Lyon avec la Grande Sy
 
 ## Votre semaine casher dans les Alpes, *organisée*.
 
-Donnez-nous vos dates. Nous envoyons un programme jour par jour le jour même.
+Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le jour même.
 
 ## Pour *aller plus loin*
 

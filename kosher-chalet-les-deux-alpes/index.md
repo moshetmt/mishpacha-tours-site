@@ -148,7 +148,7 @@ Yes, on request: ski rental, dog sledding, a masseur or pedicure at the chalet, 
 
 ## Les Deux Alpes: your week, *organised*.
 
-Tell us your dates. We send a day-by-day programme the same day.
+Tell us your dates. We send a priced proposal on WhatsApp the same day.
 
 ## Keep *reading*
 

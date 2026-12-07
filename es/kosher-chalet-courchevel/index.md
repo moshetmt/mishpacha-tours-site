@@ -56,9 +56,9 @@ Para Pésaj, también preparamos el chalé: [Pésaj en los Alpes, chalé privado
    Nuestro equipo en los Alpes confirma el chalé para sus fechas, y después el chef, los traslados y el minyan.
 3. **3**
 
-   ### Recibe un programa
+   ### Recibe una propuesta
 
-   Un programa día a día y un presupuesto por escrito para toda la estancia, antes de comprometerse.
+   Una sola propuesta con precio por WhatsApp para toda la estancia, antes de comprometerse.
 
 [Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABChalet%20kosher%20Flocon%20Dor%C3%A9%2C%20Courchevel%C2%BB.%20Nos%20gustar%C3%ADa%20el%20chal%C3%A9%20kosher%20en%20Courchevel.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)[Pedir presupuesto](#book)
 
@@ -121,7 +121,7 @@ A pie en cinco o seis minutos, o con la lanzadera privada de 9 h a 18 h.
 
 ## Courchevel: su semana, *organizada*.
 
-Díganos sus fechas. Enviamos un programa día a día el mismo día.
+Díganos sus fechas. Enviamos una propuesta con precio por WhatsApp el mismo día.
 
 ## Siga *leyendo*
 

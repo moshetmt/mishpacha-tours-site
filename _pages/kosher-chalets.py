@@ -22,7 +22,7 @@ PAGE = dict(
     dict(type="steps", h2="How it <i>works</i>", items=[
       ("Choose a chalet", "Les Deux Alpes, Courchevel, Megève or Val Thorens; two families can take both chalets in Les Deux Alpes. Not sure? Tell us your dates and your group, we advise you."),
       ("We confirm the dates", "Our team in the Alps checks the chalet for your dates, then the chef, the transfers and the minyan."),
-      ("You get one programme", "A day-by-day programme and one written quote, before you commit to anything."),
+      ("You get one proposal", "One priced proposal on WhatsApp, before you commit to anything."),
     ]),
     dict(type="faq", h2="Kosher chalets: <i>questions</i>", items=[
       ("Which chalet should we choose?", "In Les Deux Alpes, Chalet King David has 6 bedrooms plus a nursery, two minutes from the slopes, and Chalet Rochebrune has 6 bedrooms and 13 beds with the skis on at the door; the two are five minutes apart, for four families. Courchevel has 5 en-suite bedrooms, heated pools and a private shuttle, in the 3 Valleys. Val Thorens has 3 en-suite bedrooms for up to 10 guests, with a ski path at the door, also in the 3 Valleys."),

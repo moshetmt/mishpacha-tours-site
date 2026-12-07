@@ -52,7 +52,7 @@ Para Pésaj, también preparamos el chalé: [Pésaj en los Alpes, chalé privado
 
 1. **Cuéntenos** Sus fechas, el número de personas y lo que desea. Por WhatsApp o con el formulario al final de esta página. Los huéspedes de habla hebrea son bienvenidos.
 2. **Comprobamos el chalé** Nuestro equipo en los Alpes confirma el chalé para sus fechas, y después el chef, los traslados y el minyan.
-3. **Recibe un programa** Un programa día a día y un presupuesto por escrito para toda la estancia, antes de comprometerse.
+3. **Recibe una propuesta** Una sola propuesta con precio por WhatsApp para toda la estancia, antes de comprometerse.
 
 ## Cómo llegar
 
@@ -77,7 +77,7 @@ Para Pésaj, también preparamos el chalé: [Pésaj en los Alpes, chalé privado
 
 ## Tignes: su semana, *organizada*.
 
-Díganos sus fechas. Enviamos un programa día a día el mismo día.
+Díganos sus fechas. Enviamos una propuesta con precio por WhatsApp el mismo día.
 
 ## Siga leyendo
 
