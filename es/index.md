@@ -1,4 +1,4 @@
-> Esquí kosher y chalés con chef privado en los Alpes, Shabat y minyan en la estación, traslados y el patrimonio judío de Lyon. Una solicitud, un programa día a día.
+> Esquí kosher y chalés con chef privado en los Alpes, Shabat y minyan en la estación, traslados y el patrimonio judío de Lyon. Una solicitud, una propuesta con precio por WhatsApp.
 
 Source: https://mishpachatours.com/es/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
@@ -204,14 +204,14 @@ Un van privado de un punto A a un punto B, a cualquier punto de Francia y del ex
 
 ## Cómo *funciona*
 
-Usted viene a pedir consejo. Se va con un programa completo.
+Usted viene a pedir consejo. Se va con una propuesta con precio.
 
 1. **Paso 1**Cuéntenos su viaje
 
    Sus fechas, cuántos adultos, niños y bebés, y una estación si ya tiene una en mente. Respondemos el mismo día, nunca en Shabat.
-2. **Paso 2**Reciba su programa
+2. **Paso 2**Reciba su propuesta
 
-   Día a día: llegada, esquí, comidas, Shabat, minyan, salidas y regreso, con fotos. El precio viene al final.
+   Por WhatsApp: el chalé con fotos, lo que está incluido y el precio de toda la estancia.
 3. **Paso 3**Nosotros organizamos, usted esquía
 
    Chef, traslados, Shabat y fiestas quedan resueltos antes de que aterrice. Un solo contacto por WhatsApp durante toda la estancia.

@@ -55,9 +55,9 @@ For Pesach, we prepare the chalet too: [Pesach in the Alps, private chalet and k
    Our team in the Alps confirms the chalet for your dates, then the chef, the transfers and the minyan.
 3. **3**
 
-   ### You get one programme
+   ### You get one proposal
 
-   A day-by-day programme and one written quote for the whole stay, before you commit to anything.
+   One priced proposal on WhatsApp for the whole stay, before you commit to anything.
 
 [Ask on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKosher%20Chalet%20Aurore%20Bor%C3%A9ale%2C%20Courchevel%E2%80%9D.%20We%20would%20like%20the%20kosher%20chalet%20in%20Courchevel.%20Dates%3A%20%2F%20Number%20of%20guests%3A)[Get a quote](#book)
 
@@ -124,7 +124,7 @@ We bring the bochurim and a Sefer Torah to the chalet for Shabbat, on request. T
 
 ## Courchevel: your week, *organised*.
 
-Tell us your dates. We send a day-by-day programme the same day.
+Tell us your dates. We send a priced proposal on WhatsApp the same day.
 
 ## Keep *reading*
 

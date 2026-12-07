@@ -181,9 +181,9 @@ For Pesach, we prepare the chalet too: [Pesach in the Alps, private chalet and k
    Our team in the Alps checks the chalet for your dates, then the chef, the transfers and the minyan.
 3. **3**
 
-   ### You get one programme
+   ### You get one proposal
 
-   A day-by-day programme and one written quote, before you commit to anything.
+   One priced proposal on WhatsApp, before you commit to anything.
 
 [Ask on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKosher%20Chalets%20in%20the%20Alps%E2%80%9D.%20We%20are%20looking%20for%20a%20kosher%20chalet.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Les%20Deux%20Alpes%2C%20Courchevel%2C%20Meg%C3%A8ve%20or%20Val%20Thorens%3A)[Get a quote](#book)
 
@@ -211,7 +211,7 @@ Yes, on request: we bring the bochurim and a Sefer Torah to the chalet for Shabb
 
 ## Your kosher week in the Alps, *organised*.
 
-Tell us your dates. We send a day-by-day programme the same day.
+Tell us your dates. We send a priced proposal on WhatsApp the same day.
 
 ## Keep *reading*
 

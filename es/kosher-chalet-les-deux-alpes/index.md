@@ -148,7 +148,7 @@ Sí, bajo petición: alquiler de esquí, trineo de perros, masajista o pedicura 
 
 ## Les Deux Alpes: su semana, *organizada*.
 
-Díganos sus fechas. Enviamos un programa día a día el mismo día.
+Díganos sus fechas. Enviamos una propuesta con precio por WhatsApp el mismo día.
 
 ## Siga *leyendo*
 

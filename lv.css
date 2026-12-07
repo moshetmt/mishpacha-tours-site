@@ -1489,3 +1489,9 @@ html body.lv:not(#zv1):not(#zv2):not(#zv3):not(#zv4):not(#zv5):not(#zv6):not(#zv
 /* ===ZN-2411j=== étapes des pages de visite Lyon sur téléphone : le filet doré vertical centré (l.1147, fait pour l accueil centré) coupait le titre de l étape 2 alignée à droite ; les filets fins entre étapes suffisent (nuit du 29/11) */
 @media (max-width:899.98px){html body.lv:not(#zw1):not(#zw2):not(#zw3):not(#zw4):not(#zw5):not(#zw6):not(#zw7):not(#zw8):not(#zw9):not(#zw10):not(#zw11):not(#zw12):not(#zw13):not(#zw14):not(#zw15):not(#zw16).valora-visite main>section#how ol li+li::before{content:none !important;display:none !important}}
 /* ===/ZN-2411j=== */
+
+/* CTA-0612 : sur ordinateur, WhatsApp et Plan your trip flottants visibles des l arrivee (ils attendaient un ecran entier de defilement, anim.js bloc 6) ; telephone : la barre du bas remplace, voir anim.js */
+@media (min-width:900px){html.wa-cache :is(.wa-flottant,.pyt-flottant){opacity:1 !important;transform:none !important;visibility:visible !important;pointer-events:auto !important;transition:none !important}
+/* pages Winter Prestige : la regle bottom:12px (plus haut) passait devant celle du bandeau cookies, le bouton restait cache dessous */
+html body.valora.lv.wp-nav:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):has(.cb:not([hidden])) .pyt-flottant{bottom:64px !important}}
+/* /CTA-0612 */

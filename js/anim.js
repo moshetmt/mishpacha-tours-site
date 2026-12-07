@@ -283,5 +283,8 @@ var b=D.createElement('div');b.className='barre-basse';
 var a1=D.createElement('a');a1.className='bb-wa';a1.href=wa.getAttribute('href');a1.rel='noopener';a1.innerHTML=(wa.querySelector('svg')||{outerHTML:''}).outerHTML+'<span>WhatsApp</span>';
 var a2=D.createElement('a');a2.className='bb-plan';a2.href=src.getAttribute('href');a2.textContent=src.textContent.trim();
 b.appendChild(a1);b.appendChild(a2);D.body.appendChild(b);
-var f=function(){D.body.classList.toggle('bb-on',window.scrollY>160)};window.addEventListener('scroll',f,{passive:true});f();})();
+/* CTA-0612 : barre visible des l'arrivee, sauf accueil et fiches chalet qui ont deja leurs boutons dans le premier ecran */
+/* 07/12 : coupe (tot=false). Barre + bandeau cookies recouvraient la fin du texte des bannieres de station et le chercheur de Lyon ; a reprendre gabarit par gabarit */
+var tot=false&&!/^\/(?:(?:fr|es|he)\/)?(?:index\.html)?$/.test(location.pathname)&&!/\/kosher-chalet-/.test(location.pathname)&&!D.querySelector('.lead3-wa');/* 07/12 : pas de barre des l'arrivee quand la banniere porte deja ses boutons (elle recouvrait le lien WhatsApp) */
+var f=function(){D.body.classList.toggle('bb-on',tot||window.scrollY>160)};window.addEventListener('scroll',f,{passive:true});f();})();
 /* ===/LUXE=== */

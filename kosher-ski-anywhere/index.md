@@ -96,7 +96,7 @@ Our kosher team based in the Alps cooks under the Chabad network of the Alps. Th
 
 ## Your kosher week in the Alps, *organised*.
 
-Tell us your dates. We send a day-by-day programme the same day.
+Tell us your dates. We send a priced proposal on WhatsApp the same day.
 
 ## Keep *reading*
 

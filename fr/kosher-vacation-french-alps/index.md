@@ -102,7 +102,7 @@ Non. Vols, transferts et hébergement sont à réserver par vos soins. Les séjo
 
 ## Votre semaine casher dans les Alpes, *organisée*.
 
-Donnez-nous vos dates. Nous envoyons un programme jour par jour le jour même.
+Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le jour même.
 
 ## Pour *aller plus loin*
 

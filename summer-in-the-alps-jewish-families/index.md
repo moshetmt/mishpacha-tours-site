@@ -158,7 +158,7 @@ Yes. Land in Lyon, take a 2-hour city tour or the 3 hour Stopover, and add Izieu
 
 ## Your kosher week in the Alps, *organised*.
 
-Tell us your dates. We send a day-by-day programme the same day.
+Tell us your dates. We send a priced proposal on WhatsApp the same day.
 
 ## Keep *reading*
 

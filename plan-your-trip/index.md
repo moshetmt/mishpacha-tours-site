@@ -1,4 +1,4 @@
-> One form for your whole trip: dates, family, chalet or hotel, chef and meals, Shabbat and minyan, transfers, ski, Lyon tours. You get a day-by-day programme with the price.
+> One form for your whole trip: dates, family, chalet or hotel, chef and meals, Shabbat and minyan, transfers, ski, Lyon tours. You get a priced proposal on WhatsApp.
 
 Source: https://mishpachatours.com/plan-your-trip/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
@@ -6,7 +6,7 @@ Source: https://mishpachatours.com/plan-your-trip/ (HTML version). Every page of
 
 # Plan your kosher trip
 
-Answer a few questions. We send you a day-by-day programme with the price.
+Answer a few questions. We send you a priced proposal on WhatsApp.
 
 ---
 Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

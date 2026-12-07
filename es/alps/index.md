@@ -277,7 +277,7 @@ Sí. Una visita privada de 3 horas por el Lyon judío con la Gran Sinagoga, entr
 
 ## Su semana kosher en los Alpes, *organizada*.
 
-Díganos sus fechas. Enviamos un programa día a día el mismo día.
+Díganos sus fechas. Enviamos una propuesta con precio por WhatsApp el mismo día.
 
 ## Siga *leyendo*
 

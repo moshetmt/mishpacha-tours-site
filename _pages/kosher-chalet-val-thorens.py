@@ -29,7 +29,7 @@ PAGE = dict(
     dict(type="steps", h2="How it <i>works</i>", items=[
       ("Tell us", "Your dates, the number of guests and what you want. By WhatsApp or with the form at the bottom of this page. Hebrew-speaking guests are welcome."),
       ("We check the chalet", "Our team in the Alps confirms the chalet for your dates, then the chef, the transfers and the minyan."),
-      ("You get one programme", "A day-by-day programme and one written quote for the whole stay, before you commit to anything."),
+      ("You get one proposal", "One priced proposal on WhatsApp for the whole stay, before you commit to anything."),
     ]),
     dict(type="beige", h2="Getting <i>there</i>", html="""<ul>
 <li><b>From Geneva airport.</b> About 2 h 45 by road. Lyon-Saint-Exupéry, about 3 h.</li>
