@@ -7,16 +7,27 @@ for p in sorted(glob.glob("**/index.html", recursive=True)):
     d = os.path.dirname(p).replace("\\", "/")
     if not d or d.startswith(("_", "preview")) or "merci" in d.split("/") or d == "espace": continue   # espace/ = Espace Mendel, noindex (30/10)   # preview/ = maquettes noindex (Moshé 25/10)
     h = open(p, encoding="utf-8").read()
-    if 'data-i18n="todo"' in h: continue   # page preparee, pas encore traduite
+    if 'data-i18n="todo"' in h and d != "he/kosher-chalet-megeve": continue   # 06/12 : la fiche Megève HE est traduite et était au sitemap en ligne   # page preparee, pas encore traduite
     if 'name="robots" content="noindex' in h: continue   # 07/11 : page noindex (maquette, contact-quick) jamais dans le sitemap
     urls.append("/" + d + "/")
 today = datetime.date.today().isoformat()
+# 06/12 : date réelle par page = dernier commit git qui a touché son index.html ; fichier modifié ou neuf non committé = aujourd'hui
+import subprocess
+_dates, _d = {}, None
+for l in subprocess.run(["git", "log", "--format=@%cs", "--name-only", "--", "."], capture_output=True, text=True, encoding="utf-8").stdout.splitlines():
+    if l.startswith("@"): _d = l[1:]
+    elif l.endswith("index.html"): _dates.setdefault(l.split("site-v5/")[-1], _d)
+for l in subprocess.run(["git", "status", "--porcelain", "--", "."], capture_output=True, text=True, encoding="utf-8").stdout.splitlines():
+    p = l[3:].strip().strip('"').split("site-v5/")[-1]
+    if p.endswith("/"): _dates.update({k: today for k in [os.path.relpath(x, ".").replace("\\", "/") for x in glob.glob(p + "**/index.html", recursive=True)]})
+    elif p.endswith("index.html"): _dates[p] = today
+def maj(u): return _dates.get((u.strip("/") + "/index.html").lstrip("/"), today)
 def prio(u):
     if u == "/": return "1.0"
     if "/tours/" in u: return "0.9"
     return "0.7"
 xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-xml += [f"  <url><loc>{BASE}{u}</loc><lastmod>{today}</lastmod><priority>{prio(u)}</priority></url>" for u in urls]
+xml += [f"  <url><loc>{BASE}{u}</loc><lastmod>{maj(u)}</lastmod><priority>{prio(u)}</priority></url>" for u in urls]
 xml.append("</urlset>")
 open("sitemap.xml", "w", encoding="utf-8").write("\n".join(xml) + "\n")
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "Bingbot", "CCBot", "meta-externalagent", "Amazonbot", "DuckAssistBot", "YouBot"]
