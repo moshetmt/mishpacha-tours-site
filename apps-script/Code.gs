@@ -23,7 +23,11 @@
 
 var DEST_EMAIL = 'contact@mishpachatours.com, mochetimsit@gmail.com, contact@123digital.fr';   // 123digital : fait sonner le telephone de l'operateur (12/10)
 var CC_EMAIL = 'timsitelis613@gmail.com';   // la guide, en copie de chaque demande (operateur, 11/10)
+var GUIDE_EMAIL = 'timsitelis613@gmail.com';   // 07/12/2026 (operateur) : une demande de VISITE de Lyon part a la guide seule, sans l'operateur
 var TEST_EMAIL = 'mochetimsit@gmail.com';
+// Demande de visite de Lyon = parcours « Jewish Lyon tour » du formulaire (?i=d) : le libelle anglais envoye dans message_en est exactement celui-la.
+// Un sejour Alpes qui ajoute la balade de Lyon (Trip = « A full stay in the Alps ») n'en est pas une.
+function estVisiteLyon_(tour) { return /^Jewish Lyon tour$/i.test(txt(tour)); }
 // Feuille v2 (16/10) : une colonne par information utile, lisible comme un CRM. L'ancienne
 // disposition (ENTETE_V1) est migree automatiquement au premier passage de formater_().
 var ENTETE_V1 = ['Date', 'Tour', 'Dates', 'Nombre de personnes', 'Langue', 'Nom',
@@ -423,10 +427,11 @@ function envoyerMail_(d, quand, test) {
 
   var pdf = null, pdfMendel = null;
   try { pdf = pdf_(f, jour); } catch (err) { corps.push('', 'PDF non genere : ' + err); }
-  try { pdfMendel = pdfMendel_(ficheMendel_(d, quand)); } catch (err) { corps.push('', 'Fiche Mendel non generee : ' + err); }
+  var visite = estVisiteLyon_(f.tour);
+  if (!visite) { try { pdfMendel = pdfMendel_(ficheMendel_(d, quand)); } catch (err) { corps.push('', 'Fiche Mendel non generee : ' + err); } }
 
   var options = { subject: sujet, body: corps.join('\n'), htmlBody: html, name: 'Mishpacha Tours' };
-  if (test) { options.to = TEST_EMAIL; } else { options.to = DEST_EMAIL; options.cc = CC_EMAIL; }
+  if (test) { options.to = TEST_EMAIL; } else if (visite) { options.to = GUIDE_EMAIL; } else { options.to = DEST_EMAIL; options.cc = CC_EMAIL; }
   if (f.mail) options.replyTo = f.mail;
   options.attachments = [pdfMendel, pdf].filter(Boolean);
   MailApp.sendEmail(options);
@@ -574,7 +579,7 @@ function fileMendel_(action, id) {
     return { ok: true, id: id, nom: b.getName(), legende: legendeMendel_(x), pdf: Utilities.base64Encode(b.getBytes()) };
   }
   return { ok: true, attente: lignes.filter(function (x) {
-    return x.v[0] >= ENVOI_DEPUIS && txt(x.v[1]) !== 'Test' && faits.indexOf(x.id) < 0;
+    return x.v[0] >= ENVOI_DEPUIS && txt(x.v[1]) !== 'Test' && faits.indexOf(x.id) < 0 && !estVisiteLyon_(x.v[5]);   // 07/12 : pas de fiche Mendel pour une visite de Lyon (colonne 5 = Trip)
   }).map(function (x) { return { id: x.id, nom: txt(x.v[2]) }; }) };
 }
 

@@ -24,7 +24,7 @@ Language
 
 **from 990 €**quote on requestThe price depends on the vehicle and the number of guests.
 
-[Ask on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CIzieu%20day%20trip%E2%80%9D.%20I%20would%20like%20a%20quote%20for%20the%20Izieu%20day%20trip.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A)
+[Ask on WhatsApp](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CIzieu%20day%20trip%E2%80%9D.%20I%20would%20like%20a%20quote%20for%20the%20Izieu%20day%20trip.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A)
 
 Same-day reply, never on Shabbat. Free cancellation up to 24 hours before the start time.
 
@@ -138,7 +138,7 @@ Three hours in Jewish Lyon while your transfer waits
 
 [Plan your trip](https://mishpachatours.com/plan-your-trip/?i=d)
 
-[Or message us on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CIzieu%20day%20trip%E2%80%9D.%20I%20would%20like%20a%20quote%20for%20the%20Izieu%20day%20trip.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A)
+[Or message us on WhatsApp](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CIzieu%20day%20trip%E2%80%9D.%20I%20would%20like%20a%20quote%20for%20the%20Izieu%20day%20trip.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A)
 
 ## Lyon, booked in *one message*
 
@@ -148,7 +148,7 @@ One request, we organise everything, from the table to the transfer.
 
 A Jewish guide leads the visit in English, French or Spanish, with the inside of the Grande Synagogue. Sunday to Friday midday.
 
-[See the details](https://mishpachatours.com/tours/jewish-lyon/)[Book on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CIzieu%20day%20trip%E2%80%9D.%20I%20would%20like%20to%20book%20the%20guided%20tour%20of%20Jewish%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A)
+[See the details](https://mishpachatours.com/tours/jewish-lyon/)[Book on WhatsApp](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CIzieu%20day%20trip%E2%80%9D.%20I%20would%20like%20to%20book%20the%20guided%20tour%20of%20Jewish%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A)
 
 ### Shabbat table and kosher meals delivered in Lyon
 

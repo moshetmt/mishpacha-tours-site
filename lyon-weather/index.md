@@ -8,7 +8,7 @@ Source: https://mishpachatours.com/lyon-weather/ (HTML version). Every page of t
 
 Lyon has four real seasons. Winter days stay near 7 °C, with frost on about ten nights a month; July days average 28 °C; October is the wettest month. The figures below are Météo-France averages for 1991 to 2020. Further down, a live seven-day forecast tells you what to do this week, and when Shabbat comes in.
 
-[Ask on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CLyon%20weather%20by%20season%20and%20this%20week%27s%20forecast%E2%80%9D.%20I%20am%20planning%20a%20stay%20in%20Lyon%20and%20would%20like%20a%20Jewish%20visit%20and%20Shabbat%20arranged.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A)[Get a quote](#book)
+[Ask on WhatsApp](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CLyon%20weather%20by%20season%20and%20this%20week%27s%20forecast%E2%80%9D.%20I%20am%20planning%20a%20stay%20in%20Lyon%20and%20would%20like%20a%20Jewish%20visit%20and%20Shabbat%20arranged.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A)[Get a quote](#book)
 
 ## Lyon weather *by season*
 
@@ -90,7 +90,7 @@ As early as 16:30 in December and after 21:00 in June. This page shows the exact
 
 ## Want a Lyon visit and Shabbat planned around the weather?
 
-[Ask on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CLyon%20weather%20by%20season%20and%20this%20week%27s%20forecast%E2%80%9D.%20I%20am%20planning%20a%20stay%20in%20Lyon%20and%20would%20like%20a%20Jewish%20visit%20and%20Shabbat%20arranged.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A)
+[Ask on WhatsApp](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CLyon%20weather%20by%20season%20and%20this%20week%27s%20forecast%E2%80%9D.%20I%20am%20planning%20a%20stay%20in%20Lyon%20and%20would%20like%20a%20Jewish%20visit%20and%20Shabbat%20arranged.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A)
 
 Same-day reply, never on Shabbat.
 
@@ -107,7 +107,7 @@ Same-day reply, never on Shabbat.
 
 [Plan your trip](https://mishpachatours.com/plan-your-trip/?i=d)
 
-[Or message us on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CLyon%20weather%20by%20season%20and%20this%20week%27s%20forecast%E2%80%9D.%20I%20would%20like%20to%20book%20a%20private%20Jewish%20tour%20of%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A)
+[Or message us on WhatsApp](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CLyon%20weather%20by%20season%20and%20this%20week%27s%20forecast%E2%80%9D.%20I%20would%20like%20to%20book%20a%20private%20Jewish%20tour%20of%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A)
 
 ## Lyon, booked in *one message*
 
@@ -117,7 +117,7 @@ One request, we organise everything, from the table to the transfer.
 
 A Jewish guide leads the visit in English, French or Spanish, with the inside of the Grande Synagogue. Sunday to Friday midday.
 
-[See the details](https://mishpachatours.com/tours/jewish-lyon/)[Book on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CLyon%20weather%20by%20season%20and%20this%20week%27s%20forecast%E2%80%9D.%20I%20would%20like%20to%20book%20the%20guided%20tour%20of%20Jewish%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A)
+[See the details](https://mishpachatours.com/tours/jewish-lyon/)[Book on WhatsApp](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CLyon%20weather%20by%20season%20and%20this%20week%27s%20forecast%E2%80%9D.%20I%20would%20like%20to%20book%20the%20guided%20tour%20of%20Jewish%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A)
 
 ### Shabbat table and kosher meals delivered in Lyon
 

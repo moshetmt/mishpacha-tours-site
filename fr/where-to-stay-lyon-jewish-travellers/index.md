@@ -87,7 +87,7 @@ Réponse dans la journée, jamais le Shabbat.
 
 [Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/)
 
-[Ou écrivez-nous sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20O%C3%B9%20loger%20%C3%A0%20Lyon%20quand%20on%20est%20voyageur%20juif%20%C2%BB.%20Je%20souhaite%20r%C3%A9server%20une%20visite%20juive%20priv%C3%A9e%20de%20Lyon.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A)
+[Ou écrivez-nous sur WhatsApp](https://wa.me/33767711259?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20O%C3%B9%20loger%20%C3%A0%20Lyon%20quand%20on%20est%20voyageur%20juif%20%C2%BB.%20Je%20souhaite%20r%C3%A9server%20une%20visite%20juive%20priv%C3%A9e%20de%20Lyon.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A)
 
 ## Lyon, réservé en *un message*
 
@@ -97,7 +97,7 @@ Une demande, nous organisons tout, de la table au transfert.
 
 Une guide juive mène la visite en anglais, en français ou en espagnol, avec l'intérieur de la Grande Synagogue. Du dimanche au vendredi midi.
 
-[Voir le détail](https://mishpachatours.com/fr/tours/jewish-lyon/)[Réserver sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20O%C3%B9%20loger%20%C3%A0%20Lyon%20quand%20on%20est%20voyageur%20juif%20%C2%BB.%20Je%20souhaite%20r%C3%A9server%20la%20visite%20guid%C3%A9e%20du%20Lyon%20juif.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
+[Voir le détail](https://mishpachatours.com/fr/tours/jewish-lyon/)[Réserver sur WhatsApp](https://wa.me/33767711259?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20O%C3%B9%20loger%20%C3%A0%20Lyon%20quand%20on%20est%20voyageur%20juif%20%C2%BB.%20Je%20souhaite%20r%C3%A9server%20la%20visite%20guid%C3%A9e%20du%20Lyon%20juif.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 ### Table de Chabbat et repas casher livrés à Lyon
 

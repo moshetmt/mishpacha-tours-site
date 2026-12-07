@@ -6,9 +6,9 @@ Source: https://mishpachatours.com/he/grande-synagogue-lyon/ (HTML version). Eve
 
 # בית הכנסת הגדול של ליון *בתוך המבנה הסגור למבקרים*
 
-[סיור פרטי החל מ-290 € לקבוצה · 1 עד 4 משתתפים](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C%20%D7%A9%D7%9C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9C%D7%99%D7%95%D7%9F%20%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%AA%20%D7%95%D7%A2%D7%9C%20%D7%94%D7%91%D7%99%D7%A7%D7%95%D7%A8%20%D7%91%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)
+[סיור פרטי החל מ-290 € לקבוצה · 1 עד 4 משתתפים](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CGrande%20Synagogue%20of%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Jewish%20Lyon%20tour%20and%20the%20Grande%20Synagogue%20visit.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
-[סיור פרטי החל מ-290 € · 1 עד 4 משתתפים](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C%20%D7%A9%D7%9C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9C%D7%99%D7%95%D7%9F%20%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%AA%20%D7%95%D7%A2%D7%9C%20%D7%94%D7%91%D7%99%D7%A7%D7%95%D7%A8%20%D7%91%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)
+[סיור פרטי החל מ-290 € · 1 עד 4 משתתפים](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CGrande%20Synagogue%20of%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Jewish%20Lyon%20tour%20and%20the%20Grande%20Synagogue%20visit.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
 בית הכנסת הגדול של ליון, ברציף טילסיט 13 (13 quai Tilsitt) על גדת הסון, נחנך ב-1864 ופועל עד היום. הוא סגור למבקרים מחוץ לימי המורשת האירופיים. Mishpacha Tours מחזיקה באישור המיוחד הנדרש לכניסה ומכניסה קבוצות פרטיות פנימה בסיור ליון היהודית של שעתיים, 290 € לקבוצה, בכפוף לשעות הפתיחה ולאבטחה ביום עצמו. ההדרכה באנגלית, בצרפתית או בספרדית, לא בעברית.
 
@@ -16,7 +16,7 @@ Source: https://mishpachatours.com/he/grande-synagogue-lyon/ (HTML version). Eve
 - 13 quai Tilsitt, ליון, רובע 2
 - האדריכל אברהם הירש
 
-[כתבו לנו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C%20%D7%A9%D7%9C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9C%D7%99%D7%95%D7%9F%20%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%AA%20%D7%95%D7%A2%D7%9C%20%D7%94%D7%91%D7%99%D7%A7%D7%95%D7%A8%20%D7%91%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)[בקשו הצעת מחיר](#book)
+[כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CGrande%20Synagogue%20of%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Jewish%20Lyon%20tour%20and%20the%20Grande%20Synagogue%20visit.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)[בקשו הצעת מחיר](#book)
 
 ## היסטוריה *בקצרה*
 
@@ -60,7 +60,7 @@ Source: https://mishpachatours.com/he/grande-synagogue-lyon/ (HTML version). Eve
 
    הסיור מסתיים במקום שבו סיפור המלחמה של יהודי ליון פוגש את ההתנגדות. זהו סיור ליון היהודית, שעתיים.
 
-[כתבו לנו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C%20%D7%A9%D7%9C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9C%D7%99%D7%95%D7%9F%20%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%AA%20%D7%95%D7%A2%D7%9C%20%D7%94%D7%91%D7%99%D7%A7%D7%95%D7%A8%20%D7%91%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)[בקשו הצעת מחיר](#book)
+[כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CGrande%20Synagogue%20of%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Jewish%20Lyon%20tour%20and%20the%20Grande%20Synagogue%20visit.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)[בקשו הצעת מחיר](#book)
 
 ## מה תראו *בפנים*
 
@@ -109,7 +109,7 @@ Source: https://mishpachatours.com/he/grande-synagogue-lyon/ (HTML version). Eve
 
 ## רוצים להיכנס *פנימה* איתנו?
 
-[שאלו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C%20%D7%A9%D7%9C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9C%D7%99%D7%95%D7%9F%20%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%AA%20%D7%95%D7%A2%D7%9C%20%D7%94%D7%91%D7%99%D7%A7%D7%95%D7%A8%20%D7%91%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)
+[שאלו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CGrande%20Synagogue%20of%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Jewish%20Lyon%20tour%20and%20the%20Grande%20Synagogue%20visit.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
 מענה באותו יום, לעולם לא בשבת.
 
@@ -124,7 +124,7 @@ Source: https://mishpachatours.com/he/grande-synagogue-lyon/ (HTML version). Eve
 
 [לתכנן את הטיול](https://mishpachatours.com/he/plan-your-trip/)
 
-[או כתבו לנו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C%20%D7%A9%D7%9C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%99%D7%94%D7%95%D7%93%D7%99%20%D7%A4%D7%A8%D7%98%D7%99%20%D7%91%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)
+[או כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CGrande%20Synagogue%20of%20Lyon%E2%80%9D.%20I%20would%20like%20to%20book%20a%20private%20Jewish%20tour%20of%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
 ## ליון, הכל מסודר *בהודעה אחת*
 
@@ -134,7 +134,7 @@ Source: https://mishpachatours.com/he/grande-synagogue-lyon/ (HTML version). Eve
 
 מדריכה יהודית, ההדרכה באנגלית, בצרפתית או בספרדית, כולל הכניסה לבית הכנסת הגדול. מיום ראשון עד יום שישי בצהריים.
 
-[לפרטים](https://mishpachatours.com/he/tours/jewish-lyon/)[הזמינו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C%20%D7%A9%D7%9C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9E%D7%95%D7%93%D7%A8%D7%9A%20%D7%91%D7%99%D7%94%D7%93%D7%95%D7%AA%20%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A)
+[לפרטים](https://mishpachatours.com/he/tours/jewish-lyon/)[הזמינו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CGrande%20Synagogue%20of%20Lyon%E2%80%9D.%20I%20would%20like%20to%20book%20the%20guided%20tour%20of%20Jewish%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A)
 
 ### שולחן שבת וארוחות כשרות במשלוח בליון
 

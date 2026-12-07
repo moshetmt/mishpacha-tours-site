@@ -56,7 +56,7 @@
 <div class="mt-panneau" id="panneau" hidden>
   <nav aria-label="Menu"><a href="/fr/kosher-chalets/">Chalets<small>Des chalets privés, strictement casher</small></a><a href="/fr/alps/">Stations<small>Vingt stations en France, en Suisse et en Italie</small></a><a href="/fr/kosher-services-french-alps/">Repas casher et chef<small>Chef privé, repas livrés, minyan, transferts</small></a><a href="/fr/kosher-pesach-french-alps/">Pessah dans les Alpes<small>Chalet cachérisé pour Pessah, sedarim et repas</small></a><a href="/fr/summer-in-the-alps-jewish-families/">Été<small>Villa à Saint-Tropez, les lacs, la montagne</small></a><a href="/fr/jewish-lyon-tours/">Visite juive à Lyon<small>La visite guidée et le guide juif de Lyon</small></a></nav>
   <a class="mt-cta mt-panneau-cta" href="/fr/plan-your-trip/">Personnaliser mon séjour</a>
-  <a class="mt-panneau-wa" href="https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20%C3%80%20propos%20de%20Mishpacha%20Tours%2C%20visites%20juives%20de%20Lyon%20%C2%BB.%20Je%20souhaite%20me%20renseigner%20sur%20une%20visite%20juive%20priv%C3%A9e%20de%20Lyon.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp, réponse dans la journée</a>
+  <a class="mt-panneau-wa" href="https://wa.me/33767711259?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20%C3%80%20propos%20de%20Mishpacha%20Tours%2C%20visites%20juives%20de%20Lyon%20%C2%BB.%20Je%20souhaite%20me%20renseigner%20sur%20une%20visite%20juive%20priv%C3%A9e%20de%20Lyon.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp, réponse dans la journée</a>
   <p class="mt-panneau-bas"><a href="mailto:contact@mishpachatours.com">contact@mishpachatours.com</a><span>Réponse le jour même. Jamais pendant Chabbat.</span></p>
 </div>
 <!--/MT-ENTETE-->
@@ -78,7 +78,7 @@
   <div class="ticket">
     <h2><img class="ticket-hassid" src="/img/picto-hassid.svg" alt="" width="68" height="95">Prêts à <i>réserver</i> votre visite ?</h2>
     <p class="ticket-plan"><a class="btn-noir" href="/fr/plan-your-trip/">Personnaliser mon séjour</a></p>
-    <a class="wa" href="https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20%C3%80%20propos%20de%20Mishpacha%20Tours%2C%20visites%20juives%20de%20Lyon%20%C2%BB.%20Je%20souhaite%20r%C3%A9server%20une%20visite%20juive%20priv%C3%A9e%20de%20Lyon.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A" rel="noopener"><svg><use href="#wa"/></svg>Ou écrivez-nous sur WhatsApp</a>
+    <a class="wa" href="https://wa.me/33767711259?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20%C3%80%20propos%20de%20Mishpacha%20Tours%2C%20visites%20juives%20de%20Lyon%20%C2%BB.%20Je%20souhaite%20r%C3%A9server%20une%20visite%20juive%20priv%C3%A9e%20de%20Lyon.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A" rel="noopener"><svg><use href="#wa"/></svg>Ou écrivez-nous sur WhatsApp</a>
   </div>
 </div>
 
@@ -102,7 +102,7 @@
 <script>
 document.querySelectorAll('.filtres button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filtres button').forEach(x=>{x.classList.toggle('actif',x===b);x.setAttribute('aria-pressed',x===b)});const t=b.dataset.type;document.querySelectorAll('.carte').forEach(c=>{c.hidden=t!=='all'&&c.dataset.type!==t});document.querySelector('.rail').scrollTo({left:0,behavior:'smooth'})}));
 if(matchMedia('(min-width:900px)').matches)document.querySelectorAll('.pied details').forEach(d=>d.open=true);
-document.getElementById('chercheur')&&document.getElementById('chercheur').addEventListener('submit',e=>{e.preventDefault();const f=e.target;const t=`Bonjour Mishpacha Tours, je lis « À propos de Mishpacha Tours, visites juives de Lyon ». Je souhaite vérifier les disponibilités pour la visite ${f.tour.value}. Dates : ${f.dates.value||'/'} / Nombre de personnes : ${f.personnes.value||'/'} / Langue souhaitée :`;window.open('https://wa.me/33652092301?text='+encodeURIComponent(t),'_blank','noopener')});
+document.getElementById('chercheur')&&document.getElementById('chercheur').addEventListener('submit',e=>{e.preventDefault();const f=e.target;const t=`Bonjour Mishpacha Tours, je lis « À propos de Mishpacha Tours, visites juives de Lyon ». Je souhaite vérifier les disponibilités pour la visite ${f.tour.value}. Dates : ${f.dates.value||'/'} / Nombre de personnes : ${f.personnes.value||'/'} / Langue souhaitée :`;window.open('https://wa.me/'+(f.tour.selectedIndex===5?'33652092301':'33767711259')+'?text='+encodeURIComponent(t),'_blank','noopener')});
 </script>
 <script src="/config.js"></script>
 <script>

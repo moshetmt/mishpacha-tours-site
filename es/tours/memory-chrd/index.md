@@ -24,7 +24,7 @@ Idioma
 
 **290 €**por grupo, de 1 a 4 personas+35 € por persona adicional, de la 5.ª a la 10.ª. Se reserva por separado de la visita a Montluc y Neveh Shalom.
 
-[Consultar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABVisita%20Memoria%2C%20CHRD%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20la%20visita%20Memoria%2C%20reserva%20del%20CHRD.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[Consultar por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABVisita%20Memoria%2C%20CHRD%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20la%20visita%20Memoria%2C%20reserva%20del%20CHRD.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 Respuesta el mismo día, nunca en Shabat. Cancelación gratuita hasta 24 horas antes de la hora de inicio.
 
@@ -132,7 +132,7 @@ Un día completo en la Maison d'Izieu, a una hora de Lyon
 
 [Planificar mi viaje](https://mishpachatours.com/es/plan-your-trip/?i=d)
 
-[O escríbanos por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABVisita%20Memoria%2C%20CHRD%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20la%20visita%20Memoria%2C%20reserva%20del%20CHRD.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[O escríbanos por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABVisita%20Memoria%2C%20CHRD%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20la%20visita%20Memoria%2C%20reserva%20del%20CHRD.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 ## Lyon, reservado en *un mensaje*
 
@@ -142,7 +142,7 @@ Una solicitud, y lo organizamos todo, de la mesa al traslado.
 
 Una guía judía dirige la visita en inglés, francés o español, con el interior de la Gran Sinagoga. De domingo a viernes a mediodía.
 
-[Ver el detalle](https://mishpachatours.com/es/tours/jewish-lyon/)[Reservar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABVisita%20Memoria%2C%20CHRD%C2%BB.%20Quisiera%20reservar%20la%20visita%20guiada%20del%20Lyon%20jud%C3%ADo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Ver el detalle](https://mishpachatours.com/es/tours/jewish-lyon/)[Reservar por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABVisita%20Memoria%2C%20CHRD%C2%BB.%20Quisiera%20reservar%20la%20visita%20guiada%20del%20Lyon%20jud%C3%ADo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ### Mesa de Shabat y comidas kosher a domicilio en Lyon
 

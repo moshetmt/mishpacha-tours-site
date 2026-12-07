@@ -6,9 +6,9 @@ Source: https://mishpachatours.com/he/montluc-prison-lyon/ (HTML version). Every
 
 # אתר הזיכרון בכלא מונלוק *המקום שבו כלא הגסטאפו יהודים*
 
-[סיור פרטי החל מ-290 € לקבוצה · 1 עד 4 משתתפים](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%90%D7%AA%D7%A8%20%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F%20%D7%91%D7%9B%D7%9C%D7%90%20%D7%9E%D7%95%D7%A0%D7%9C%D7%95%D7%A7%2C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F%2C%20%D7%9E%D7%95%D7%A0%D7%9C%D7%95%D7%A7%20%D7%95%D7%A0%D7%95%D7%95%D7%94%20%D7%A9%D7%9C%D7%95%D7%9D.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)
+[סיור פרטי החל מ-290 € לקבוצה · 1 עד 4 משתתפים](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CMontluc%20Memorial%2C%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Memory%20tour%2C%20Montluc%20and%20Neveh%20Shalom.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
-[סיור פרטי החל מ-290 € · 1 עד 4 משתתפים](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%90%D7%AA%D7%A8%20%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F%20%D7%91%D7%9B%D7%9C%D7%90%20%D7%9E%D7%95%D7%A0%D7%9C%D7%95%D7%A7%2C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F%2C%20%D7%9E%D7%95%D7%A0%D7%9C%D7%95%D7%A7%20%D7%95%D7%A0%D7%95%D7%95%D7%94%20%D7%A9%D7%9C%D7%95%D7%9D.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)
+[סיור פרטי החל מ-290 € · 1 עד 4 משתתפים](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CMontluc%20Memorial%2C%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Memory%20tour%2C%20Montluc%20and%20Neveh%20Shalom.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
 כלא מונלוק הוא אתר זיכרון לאומי ברובע ה-3 של ליון. בין 1943 ל-1944 החזיקו בו הגרמנים לוחמי התנגדות, בני ערובה ויהודים, רבים מהם לפני הגירוש. ילדי איזיה עברו בו ב-6 באפריל 1944. הכניסה חופשית.
 
@@ -16,7 +16,7 @@ Source: https://mishpachatours.com/he/montluc-prison-lyon/ (HTML version). Every
 - כניסה חופשית
 - מטרו D Sans-Souci, חשמלית T4
 
-[כתבו לנו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%90%D7%AA%D7%A8%20%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F%20%D7%91%D7%9B%D7%9C%D7%90%20%D7%9E%D7%95%D7%A0%D7%9C%D7%95%D7%A7%2C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F%2C%20%D7%9E%D7%95%D7%A0%D7%9C%D7%95%D7%A7%20%D7%95%D7%A0%D7%95%D7%95%D7%94%20%D7%A9%D7%9C%D7%95%D7%9D.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)[בקשו הצעת מחיר](#book)
+[כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CMontluc%20Memorial%2C%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Memory%20tour%2C%20Montluc%20and%20Neveh%20Shalom.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)[בקשו הצעת מחיר](#book)
 
 ## ההיסטוריה *בקצרה*
 
@@ -79,7 +79,7 @@ Source: https://mishpachatours.com/he/montluc-prison-lyon/ (HTML version). Every
 
 ## רוצים לבקר במונלוק ובנווה שלום עם מדריכה?
 
-[שאלו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%90%D7%AA%D7%A8%20%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F%20%D7%91%D7%9B%D7%9C%D7%90%20%D7%9E%D7%95%D7%A0%D7%9C%D7%95%D7%A7%2C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F%2C%20%D7%9E%D7%95%D7%A0%D7%9C%D7%95%D7%A7%20%D7%95%D7%A0%D7%95%D7%95%D7%94%20%D7%A9%D7%9C%D7%95%D7%9D.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)
+[שאלו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CMontluc%20Memorial%2C%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Memory%20tour%2C%20Montluc%20and%20Neveh%20Shalom.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
 מענה באותו יום, לעולם לא בשבת.
 
@@ -95,7 +95,7 @@ Source: https://mishpachatours.com/he/montluc-prison-lyon/ (HTML version). Every
 
 [לתכנן את הטיול](https://mishpachatours.com/he/plan-your-trip/)
 
-[או כתבו לנו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%90%D7%AA%D7%A8%20%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F%20%D7%91%D7%9B%D7%9C%D7%90%20%D7%9E%D7%95%D7%A0%D7%9C%D7%95%D7%A7%2C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%99%D7%94%D7%95%D7%93%D7%99%20%D7%A4%D7%A8%D7%98%D7%99%20%D7%91%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)
+[או כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CMontluc%20Memorial%2C%20Lyon%E2%80%9D.%20I%20would%20like%20to%20book%20a%20private%20Jewish%20tour%20of%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
 ## ליון, הכל מסודר *בהודעה אחת*
 
@@ -105,7 +105,7 @@ Source: https://mishpachatours.com/he/montluc-prison-lyon/ (HTML version). Every
 
 מדריכה יהודית, ההדרכה באנגלית, בצרפתית או בספרדית, כולל הכניסה לבית הכנסת הגדול. מיום ראשון עד יום שישי בצהריים.
 
-[לפרטים](https://mishpachatours.com/he/tours/jewish-lyon/)[הזמינו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%90%D7%AA%D7%A8%20%D7%94%D7%96%D7%99%D7%9B%D7%A8%D7%95%D7%9F%20%D7%91%D7%9B%D7%9C%D7%90%20%D7%9E%D7%95%D7%A0%D7%9C%D7%95%D7%A7%2C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9E%D7%95%D7%93%D7%A8%D7%9A%20%D7%91%D7%99%D7%94%D7%93%D7%95%D7%AA%20%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A)
+[לפרטים](https://mishpachatours.com/he/tours/jewish-lyon/)[הזמינו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CMontluc%20Memorial%2C%20Lyon%E2%80%9D.%20I%20would%20like%20to%20book%20the%20guided%20tour%20of%20Jewish%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A)
 
 ### שולחן שבת וארוחות כשרות במשלוח בליון
 

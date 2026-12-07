@@ -24,7 +24,7 @@ Langue
 
 **à partir de 990 €**sur devisLe prix dépend du véhicule et du nombre de personnes.
 
-[Demander sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Excursion%20%C3%A0%20Izieu%20%C2%BB.%20Je%20souhaite%20un%20devis%20pour%20l%27excursion%20d%27une%20journ%C3%A9e%20%C3%A0%20Izieu.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A)
+[Demander sur WhatsApp](https://wa.me/33767711259?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Excursion%20%C3%A0%20Izieu%20%C2%BB.%20Je%20souhaite%20un%20devis%20pour%20l%27excursion%20d%27une%20journ%C3%A9e%20%C3%A0%20Izieu.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A)
 
 Réponse dans la journée, jamais le Shabbat. Annulation gratuite jusqu’à 24 heures avant l’heure de début.
 
@@ -138,7 +138,7 @@ Trois heures dans les lieux juifs de Lyon pendant que votre transfert vous atten
 
 [Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/?i=d)
 
-[Ou écrivez-nous sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Excursion%20%C3%A0%20Izieu%20%C2%BB.%20Je%20souhaite%20un%20devis%20pour%20l%27excursion%20d%27une%20journ%C3%A9e%20%C3%A0%20Izieu.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A)
+[Ou écrivez-nous sur WhatsApp](https://wa.me/33767711259?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Excursion%20%C3%A0%20Izieu%20%C2%BB.%20Je%20souhaite%20un%20devis%20pour%20l%27excursion%20d%27une%20journ%C3%A9e%20%C3%A0%20Izieu.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A)
 
 ## Lyon, réservé en *un message*
 
@@ -148,7 +148,7 @@ Une demande, nous organisons tout, de la table au transfert.
 
 Une guide juive mène la visite en anglais, en français ou en espagnol, avec l'intérieur de la Grande Synagogue. Du dimanche au vendredi midi.
 
-[Voir le détail](https://mishpachatours.com/fr/tours/jewish-lyon/)[Réserver sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Excursion%20%C3%A0%20Izieu%20%C2%BB.%20Je%20souhaite%20r%C3%A9server%20la%20visite%20guid%C3%A9e%20du%20Lyon%20juif.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
+[Voir le détail](https://mishpachatours.com/fr/tours/jewish-lyon/)[Réserver sur WhatsApp](https://wa.me/33767711259?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Excursion%20%C3%A0%20Izieu%20%C2%BB.%20Je%20souhaite%20r%C3%A9server%20la%20visite%20guid%C3%A9e%20du%20Lyon%20juif.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 ### Table de Chabbat et repas casher livrés à Lyon
 

@@ -145,7 +145,7 @@ rendre(x,x.c&&x.h&&t>=new Date(x.c.date)?"pendant":"avant")}).catch(function(){}
 <script>
 document.querySelectorAll('.filtres button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filtres button').forEach(x=>{x.classList.toggle('actif',x===b);x.setAttribute('aria-pressed',x===b)});const t=b.dataset.type;document.querySelectorAll('.carte').forEach(c=>{c.hidden=t!=='all'&&c.dataset.type!==t});document.querySelector('.rail').scrollTo({left:0,behavior:'smooth'})}));
 if(matchMedia('(min-width:900px)').matches)document.querySelectorAll('.pied details').forEach(d=>d.open=true);
-document.getElementById('chercheur')&&document.getElementById('chercheur').addEventListener('submit',e=>{e.preventDefault();const f=e.target;const t=`Bonjour Mishpacha Tours, je lis « Chalet casher aux Ménuires ». Je souhaite vérifier les disponibilités pour la visite ${f.tour.value}. Dates : ${f.dates.value||'/'} / Nombre de personnes : ${f.personnes.value||'/'} / Langue souhaitée :`;window.open('https://wa.me/33652092301?text='+encodeURIComponent(t),'_blank','noopener')});
+document.getElementById('chercheur')&&document.getElementById('chercheur').addEventListener('submit',e=>{e.preventDefault();const f=e.target;const t=`Bonjour Mishpacha Tours, je lis « Chalet casher aux Ménuires ». Je souhaite vérifier les disponibilités pour la visite ${f.tour.value}. Dates : ${f.dates.value||'/'} / Nombre de personnes : ${f.personnes.value||'/'} / Langue souhaitée :`;window.open('https://wa.me/'+(f.tour.selectedIndex===5?'33652092301':'33767711259')+'?text='+encodeURIComponent(t),'_blank','noopener')});
 </script>
 <script src="/config.js"></script>
 <script>

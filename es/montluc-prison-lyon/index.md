@@ -6,7 +6,7 @@ Source: https://mishpachatours.com/es/montluc-prison-lyon/ (HTML version). Every
 
 # Memorial de Montluc *donde la Gestapo retuvo a judíos*
 
-[Visita privada desde 290 € · 1 a 4 personas](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABMemorial%20de%20Montluc%2C%20Lyon%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20la%20visita%20Memoria%3A%20Montluc%20y%20Neveh%20Shalom.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[Visita privada desde 290 € · 1 a 4 personas](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABMemorial%20de%20Montluc%2C%20Lyon%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20la%20visita%20Memoria%3A%20Montluc%20y%20Neveh%20Shalom.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 La prisión de Montluc es un memorial nacional en el 3.er distrito de Lyon. De 1943 a 1944, los alemanes retuvieron aquí a resistentes, rehenes y judíos, muchos de ellos antes de su deportación. Los niños de Izieu pasaron por aquí el 6 de abril de 1944. La entrada es gratuita.
 
@@ -15,7 +15,7 @@ La prisión de Montluc es un memorial nacional en el 3.er distrito de Lyon. De 1
 - Metro D Sans-Souci, tranvía T4
 - Revisado el 7 de octubre de 2026
 
-[Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABMemorial%20de%20Montluc%2C%20Lyon%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20la%20visita%20Memoria%3A%20Montluc%20y%20Neveh%20Shalom.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)[Pedir presupuesto](#book)
+[Escribir por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABMemorial%20de%20Montluc%2C%20Lyon%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20la%20visita%20Memoria%3A%20Montluc%20y%20Neveh%20Shalom.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)[Pedir presupuesto](#book)
 
 ## Historia *en breve*
 
@@ -78,7 +78,7 @@ Metro D hasta Sans-Souci, o tranvía T4 hasta Manufacture-Montluc. Neveh Chalom,
 
 ## ¿Desea visitar Montluc y Neveh Chalom con una guía?
 
-[Consultar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABMemorial%20de%20Montluc%2C%20Lyon%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20la%20visita%20Memoria%3A%20Montluc%20y%20Neveh%20Shalom.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[Consultar por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABMemorial%20de%20Montluc%2C%20Lyon%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20la%20visita%20Memoria%3A%20Montluc%20y%20Neveh%20Shalom.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 Respuesta el mismo día, nunca en Shabat.
 
@@ -94,7 +94,7 @@ Respuesta el mismo día, nunca en Shabat.
 
 [Planificar mi viaje](https://mishpachatours.com/es/plan-your-trip/)
 
-[O escríbanos por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABMemorial%20de%20Montluc%2C%20Lyon%C2%BB.%20Quisiera%20reservar%20una%20visita%20jud%C3%ADa%20privada%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[O escríbanos por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABMemorial%20de%20Montluc%2C%20Lyon%C2%BB.%20Quisiera%20reservar%20una%20visita%20jud%C3%ADa%20privada%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 ## Lyon, reservado en *un mensaje*
 
@@ -104,7 +104,7 @@ Una solicitud, y lo organizamos todo, de la mesa al traslado.
 
 Una guía judía dirige la visita en inglés, francés o español, con el interior de la Gran Sinagoga. De domingo a viernes a mediodía.
 
-[Ver el detalle](https://mishpachatours.com/es/tours/jewish-lyon/)[Reservar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABMemorial%20de%20Montluc%2C%20Lyon%C2%BB.%20Quisiera%20reservar%20la%20visita%20guiada%20del%20Lyon%20jud%C3%ADo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Ver el detalle](https://mishpachatours.com/es/tours/jewish-lyon/)[Reservar por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABMemorial%20de%20Montluc%2C%20Lyon%C2%BB.%20Quisiera%20reservar%20la%20visita%20guiada%20del%20Lyon%20jud%C3%ADo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ### Mesa de Shabat y comidas kosher a domicilio en Lyon
 
