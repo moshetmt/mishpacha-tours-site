@@ -73,3 +73,7 @@ body.wp-nav footer.pied .wp-lock .wp-pw2{text-align:start !important}
 body.wp-nav footer.pied .wp-lock .wp-lock-mot{width:220px !important}
 @media (min-width:900px){body.wp-nav footer.pied .wp-lock .wp-lock-fl{width:96px !important;height:96px !important}body.wp-nav footer.pied .wp-lock .wp-lock-mot{width:280px !important}}
 /* ===/RET-0511-FLOCON=== */
+
+/* ===VIS-0712=== V8 : à 320 px le mot-marque du pied WP (220 px fixes) dépassait de 16 px et faisait glisser la page ; il rétrécit avec l'écran (320 px : 180 px), 76 px de flocon + 16 px d'écart + 2 x 24 px de marge */
+@media (max-width:899.98px){body.wp-nav footer.pied .wp-lock .wp-lock-mot{width:min(220px,calc(100vw - 164px)) !important;max-width:100%}}
+/* ===/VIS-0712=== */
