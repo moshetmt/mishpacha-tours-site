@@ -42,7 +42,7 @@ Same-day reply, never on Shabbat. Free cancellation up to 24 hours before the st
 
    ### At the CHRD or at Montluc
 
-   At the CHRD, the permanent exhibition on the Resistance and the deportation from Lyon, in the former Gestapo headquarters. At Montluc, the prison where the Gestapo held resistance fighters and Jews before deportation, then the walk to Neveh Shalom and the Institut culturel du judaïsme, seen from the outside. The Jewish dimension of this history is told throughout.
+   At the CHRD, the permanent exhibition on the Resistance and the deportation from Lyon, in the former Gestapo headquarters. At Montluc, the prison where the Gestapo held resistance fighters and Jews before deportation, then the walk to Neveh Shalom, where we go inside when the community’s security rules allow, and the Institut culturel du judaïsme. The Jewish dimension of this history is told throughout.
 3. **3**
 
    ### Time to talk

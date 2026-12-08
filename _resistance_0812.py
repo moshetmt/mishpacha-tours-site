@@ -78,7 +78,7 @@ T = {
         h_deroule="How the visit <i>unfolds</i>",
         steps=[("Introduction", "Your guide confirms the meeting point on WhatsApp once you book, then sets the history of Lyon under the Occupation before you go in."),
                ("At the CHRD or at Montluc", "At the CHRD, the permanent exhibition on the Resistance and the deportation from Lyon, in the former Gestapo headquarters. At Montluc, the "
-                "prison where the Gestapo held resistance fighters and Jews before deportation, then the walk to Neveh Shalom and the Institut culturel du judaïsme, seen from the outside. "
+                "prison where the Gestapo held resistance fighters and Jews before deportation, then the walk to Neveh Shalom, where we go inside when the community’s security rules allow, and the Institut culturel du judaïsme. "
                 "The Jewish dimension of this history is told throughout."),
                ("Time to talk", "We close with time for your questions, at the pace your group needs.")],
         h_savoir="Know before you <i>go</i>",
@@ -146,7 +146,7 @@ T = {
         h_deroule="Déroulement de la <i>visite</i>",
         steps=[("Introduction", "Votre guide confirme le point de rendez-vous sur WhatsApp après la réservation, puis pose le cadre de l’histoire de Lyon sous l’Occupation avant l’entrée."),
                ("Au CHRD ou à Montluc", "Au CHRD, l’exposition permanente sur la Résistance et la déportation depuis Lyon, dans l’ancien siège de la Gestapo. À Montluc, "
-                "la prison où la Gestapo détenait résistants et Juifs avant leur déportation, puis la marche jusqu’à Neveh Shalom et l’Institut culturel du judaïsme, vus de l’extérieur. "
+                "la prison où la Gestapo détenait résistants et Juifs avant leur déportation, puis la marche jusqu’à Neveh Shalom, où nous entrons quand la sécurité de la communauté le permet, et l’Institut culturel du judaïsme. "
                 "La dimension juive de cette histoire est racontée tout au long de la visite."),
                ("Un temps d’échange", "Nous terminons par un temps pour vos questions, au rythme de votre groupe.")],
         h_savoir="À savoir avant de <i>partir</i>",

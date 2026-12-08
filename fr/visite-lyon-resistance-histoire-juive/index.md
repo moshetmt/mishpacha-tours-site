@@ -42,7 +42,7 @@ Réponse dans la journée, jamais le Shabbat. Annulation gratuite jusqu’à 24 
 
    ### Au CHRD ou à Montluc
 
-   Au CHRD, l’exposition permanente sur la Résistance et la déportation depuis Lyon, dans l’ancien siège de la Gestapo. À Montluc, la prison où la Gestapo détenait résistants et Juifs avant leur déportation, puis la marche jusqu’à Neveh Shalom et l’Institut culturel du judaïsme, vus de l’extérieur. La dimension juive de cette histoire est racontée tout au long de la visite.
+   Au CHRD, l’exposition permanente sur la Résistance et la déportation depuis Lyon, dans l’ancien siège de la Gestapo. À Montluc, la prison où la Gestapo détenait résistants et Juifs avant leur déportation, puis la marche jusqu’à Neveh Shalom, où nous entrons quand la sécurité de la communauté le permet, et l’Institut culturel du judaïsme. La dimension juive de cette histoire est racontée tout au long de la visite.
 3. **3**
 
    ### Un temps d’échange
