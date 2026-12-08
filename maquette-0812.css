@@ -1,0 +1,54 @@
+/* ===MAQUETTE-0812=== Maquette accueil EN + fiche chalet (étude espacements du 08/12, oui de Moshé du 08/12).
+   Fichier unique, chargé seulement par /index.html et /kosher-chalet-val-thorens/. Aucun changement de texte, de photo ni de structure.
+   Échelle : E1 8, E2 16, E3 32 (40 ordinateur), E4 56 (80), E5 88 (128). Même noms de variables que ESP-0812 (pages station).
+   Règle : un seul propriétaire par section, son padding. Deux sections blanches qui se suivent = E4 au total (E4/2 de chaque côté),
+   sable ou noir = E4 de chaque côté. Les marges verticales des sections sont à 0.
+   html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) = préfixe de spécificité (13 :not(#id)) pour passer devant les 27 couches datées de lv.css sans réécrire lv.css. */
+:root{--e1:8px;--e2:16px;--e3:32px;--e4:56px;--e5:88px;--mq-px:24px}
+@media (min-width:900px){:root{--e3:40px;--e4:80px;--e5:128px;--mq-px:56px}}
+
+/* ---------- ACCUEIL ---------- */
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss{padding-top:calc(var(--e4)/2) !important;padding-bottom:calc(var(--e4)/2) !important;margin-top:0 !important;margin-bottom:0 !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss.etapes{padding-top:var(--e4) !important;padding-bottom:var(--e4) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss.reve{padding-top:var(--e3) !important;padding-bottom:calc(var(--e4)/2) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss.ac-lyon{padding-bottom:calc(var(--e4)/2) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>div.ticket-zone{padding-top:calc(var(--e4)/2) !important;padding-bottom:var(--e4) !important;margin:0 !important}
+/* titre de section vers son contenu = E3 ; éléments d'un groupe = E2 */
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss h2:not(.carte-titre){margin-bottom:0 !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss .kwp-cartes{margin-top:var(--e3) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss .kwp-tous{margin-top:var(--e3) !important;margin-bottom:0 !important;padding-top:0 !important;padding-bottom:0 !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss .lv-lyon-tete{margin-bottom:var(--e3) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss .lv-lyon-cartes{margin-top:0 !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss .lv-lyon-note{margin-top:var(--e2) !important;margin-bottom:0 !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss .hub-grille{margin-top:var(--e3) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss .ac-stations-ligne{margin-top:var(--e3) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss .ac-stations{margin-top:var(--e2) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss.etapes ol{margin-top:var(--e3) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>section.ss .wrap.centre .sous{margin-top:var(--e2) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main>div.ticket-zone .lv-eyebrow{margin-bottom:var(--e2) !important}
+
+/* ---------- FICHE CHALET ---------- */
+/* fil d'Ariane */
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc>.lc-fil{padding-top:var(--e2) !important;padding-bottom:var(--e2) !important}
+/* blocs du bas : E3 entre deux blocs d'une même fiche, E4 avant le formulaire et avant le pied ; jamais de marge cumulée au padding */
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc>.lc-bas>.lc-cach{margin-top:var(--e3) !important;margin-bottom:var(--e4) !important}
+/* charte : aucun cadre hors boutons. Le certificat perd son cadre doré, son ombre et son contour, il garde deux filets */
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc .cach{border:0 !important;border-top:1px solid #E6E6E6 !important;border-bottom:1px solid #E6E6E6 !important;box-shadow:none !important;outline:0 !important;background:none !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc>.lc-bas>.lc-bas-photos{margin-top:0 !important;margin-bottom:0 !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc>.lc-bas>.lc-bas-photos .lc-h2{margin-top:0 !important;margin-bottom:var(--e3) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc>.lc-bas>.lc-accordeons{margin-top:var(--e4) !important;margin-bottom:var(--e4) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc .lc-plis>summary{padding-top:var(--e3) !important;padding-bottom:var(--e1) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc .lc-plis:first-child>summary{padding-top:0 !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc .lc-plis>.lc-corps{padding-bottom:0 !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc>.lc-bas>.lc-bas-autres{margin-top:var(--e4) !important;padding-top:var(--e3) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc>.lc-bas>.lc-bas-autres .lc-h2{margin-top:0 !important;margin-bottom:var(--e2) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc>section.ss.lead-final{padding-top:calc(var(--e4)/2) !important;padding-bottom:calc(var(--e4)/2) !important;margin:0 !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc form.lead-plan{border:0 !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc>div.lc-fleches{margin:0 !important;padding-top:calc(var(--e4)/2) !important;padding-bottom:var(--e4) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc>div.lc-fleches .lc-h2{margin-top:0 !important;margin-bottom:var(--e2) !important}
+/* « How it works » : trois pas au même traitement (un filet gris, plus de filet or ni de trait vertical or) */
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc .l3-cm{margin-top:var(--e3) !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc .l3-cm-c{border:0 !important;border-top:1px solid #E6E6E6 !important;padding:var(--e2) 0 !important;margin:0 !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc .l3-cm-c:last-child{padding-bottom:0 !important}
+html body.valora.lv:not(#m1):not(#m2):not(#m3):not(#m4):not(#m5):not(#m6):not(#m7):not(#m8):not(#m9):not(#m10):not(#m11):not(#m12):not(#m13) main.lc .l3-cm-c p{margin-bottom:0 !important}
+/* =/MAQUETTE-0812= */
