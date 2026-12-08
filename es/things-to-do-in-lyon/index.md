@@ -6,11 +6,11 @@ Source: https://mishpachatours.com/es/things-to-do-in-lyon/ (HTML version). Ever
 
 # Qué hacer en Lyon *para una familia judía que guarda el Shabat*
 
-[Visita privada desde 290 € · 1 a 4 personas](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABQu%C3%A9%20hacer%20en%20Lyon%20como%20viajero%20jud%C3%ADo%C2%BB.%20Preparo%20una%20estancia%20en%20Lyon%20y%20quisiera%20una%20visita%20jud%C3%ADa%20y%20un%20Shabat%20organizados.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[Visita privada desde 290 € · 1 a 4 personas](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABQu%C3%A9%20hacer%20en%20Lyon%20como%20viajero%20jud%C3%ADo%C2%BB.%20Preparo%20una%20estancia%20en%20Lyon%20y%20quisiera%20una%20visita%20jud%C3%ADa%20y%20un%20Shabat%20organizados.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 Dedique a Lyon dos o tres días: primero Vieux Lyon y sus traboules, después el parque de la Tête d’Or con los niños, y un museo para la tarde de lluvia. A continuación, catorce lugares, cada uno con su duración, si conviene a los niños, dónde hay comida kosher cerca y cómo encaja con el Shabat. La Gran Sinagoga es la única visita en la que le llevamos al interior de un edificio cerrado al público.
 
-[Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABQu%C3%A9%20hacer%20en%20Lyon%20como%20viajero%20jud%C3%ADo%C2%BB.%20Preparo%20una%20estancia%20en%20Lyon%20y%20quisiera%20una%20visita%20jud%C3%ADa%20y%20un%20Shabat%20organizados.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)[Pedir presupuesto](#book)
+[Escribir por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABQu%C3%A9%20hacer%20en%20Lyon%20como%20viajero%20jud%C3%ADo%C2%BB.%20Preparo%20una%20estancia%20en%20Lyon%20y%20quisiera%20una%20visita%20jud%C3%ADa%20y%20un%20Shabat%20organizados.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)[Pedir presupuesto](#book)
 
 ## Cómo leer *esta página*
 
@@ -139,7 +139,7 @@ Vaya al CHRD, a las Confluences, a Bellas Artes o al Institut Lumière, o recorr
 
 ## ¿Quiere un Lyon organizado según sus fechas y el Shabat?
 
-[Consultar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABQu%C3%A9%20hacer%20en%20Lyon%20como%20viajero%20jud%C3%ADo%C2%BB.%20Preparo%20una%20estancia%20en%20Lyon%20y%20quisiera%20una%20visita%20jud%C3%ADa%20y%20un%20Shabat%20organizados.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[Consultar por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABQu%C3%A9%20hacer%20en%20Lyon%20como%20viajero%20jud%C3%ADo%C2%BB.%20Preparo%20una%20estancia%20en%20Lyon%20y%20quisiera%20una%20visita%20jud%C3%ADa%20y%20un%20Shabat%20organizados.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 Respuesta el mismo día, nunca en Shabat.
 
@@ -154,7 +154,7 @@ Respuesta el mismo día, nunca en Shabat.
 
 [Planificar mi viaje](https://mishpachatours.com/es/plan-your-trip/?i=d)
 
-[O escríbanos por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABQu%C3%A9%20hacer%20en%20Lyon%20como%20viajero%20jud%C3%ADo%C2%BB.%20Quisiera%20reservar%20una%20visita%20jud%C3%ADa%20privada%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[O escríbanos por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABQu%C3%A9%20hacer%20en%20Lyon%20como%20viajero%20jud%C3%ADo%C2%BB.%20Quisiera%20reservar%20una%20visita%20jud%C3%ADa%20privada%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 ## Lyon, reservado en *un mensaje*
 
@@ -164,7 +164,7 @@ Una solicitud, y lo organizamos todo, de la mesa al traslado.
 
 Una guía judía dirige la visita en inglés, francés o español, con el interior de la Gran Sinagoga. De domingo a viernes a mediodía.
 
-[Ver el detalle](https://mishpachatours.com/es/tours/jewish-lyon/)[Reservar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABQu%C3%A9%20hacer%20en%20Lyon%20como%20viajero%20jud%C3%ADo%C2%BB.%20Quisiera%20reservar%20la%20visita%20guiada%20del%20Lyon%20jud%C3%ADo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Ver el detalle](https://mishpachatours.com/es/tours/jewish-lyon/)[Reservar por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABQu%C3%A9%20hacer%20en%20Lyon%20como%20viajero%20jud%C3%ADo%C2%BB.%20Quisiera%20reservar%20la%20visita%20guiada%20del%20Lyon%20jud%C3%ADo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ### Mesa de Shabat y comidas kosher a domicilio en Lyon
 

@@ -59,7 +59,7 @@
 <div class="mt-panneau" id="panneau" hidden>
   <nav aria-label="Menú"><a href="/es/kosher-chalets/">Chalets<small>Chalets privados, estrictamente kosher</small></a><a href="/es/alps/">Estaciones<small>Veinte estaciones en Francia, Suiza e Italia</small></a><a href="/es/kosher-services-french-alps/">Comidas kosher y chef<small>Chef privado, comidas entregadas, minyán, traslados</small></a><a href="/es/kosher-pesach-french-alps/">Pésaj en los Alpes<small>Chalé kosherizado para Pésaj, Séder y comidas</small></a><a href="/es/summer-in-the-alps-jewish-families/">Verano<small>Villa en Saint-Tropez, los lagos, la montaña</small></a><a href="/es/jewish-lyon-tours/">Lyon judío<small>La visita guiada y la guía del Lyon judío</small></a></nav>
   <a class="mt-cta mt-panneau-cta" href="/es/plan-your-trip/">Planificar mi viaje</a>
-  <a class="mt-panneau-wa" href="https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABAviso%20legal%20y%20editor%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20una%20visita%20jud%C3%ADa%20privada%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp, respuesta el mismo día</a>
+  <a class="mt-panneau-wa" href="https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABAviso%20legal%20y%20editor%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20una%20visita%20jud%C3%ADa%20privada%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp, respuesta el mismo día</a>
   <p class="mt-panneau-bas"><a href="mailto:contact@mishpachatours.com">contact@mishpachatours.com</a><span>Respuesta el mismo día. Nunca en Shabat.</span></p>
 </div>
 <!--/MT-ENTETE-->
@@ -96,7 +96,7 @@
 <script>
 document.querySelectorAll('.filtres button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filtres button').forEach(x=>{x.classList.toggle('actif',x===b);x.setAttribute('aria-pressed',x===b)});const t=b.dataset.type;document.querySelectorAll('.carte').forEach(c=>{c.hidden=t!=='all'&&c.dataset.type!==t});document.querySelector('.rail').scrollTo({left:0,behavior:'smooth'})}));
 if(matchMedia('(min-width:900px)').matches)document.querySelectorAll('.pied details').forEach(d=>d.open=true);
-document.getElementById('chercheur')&&document.getElementById('chercheur').addEventListener('submit',e=>{e.preventDefault();const f=e.target;const t=`Hola Mishpacha Tours, leo «Aviso legal y editor». Quisiera consultar la disponibilidad de la visita ${f.tour.value}. Fechas: ${f.dates.value||'/'} / Número de personas: ${f.personnes.value||'/'} / Idioma preferido:`;window.open('https://wa.me/33652092301?text='+encodeURIComponent(t),'_blank','noopener')});
+document.getElementById('chercheur')&&document.getElementById('chercheur').addEventListener('submit',e=>{e.preventDefault();const f=e.target;const t=`Hola Mishpacha Tours, leo «Aviso legal y editor». Quisiera consultar la disponibilidad de la visita ${f.tour.value}. Fechas: ${f.dates.value||'/'} / Número de personas: ${f.personnes.value||'/'} / Idioma preferido:`;window.open('https://wa.me/'+(f.tour.selectedIndex===5?'33652092301':'33767711259')+'?text='+encodeURIComponent(t),'_blank','noopener')});
 </script>
 <script src="/config.js"></script>
 <script>

@@ -16,7 +16,7 @@ Source: https://mishpachatours.com/he/contact/ (HTML version). Every page of the
 
 ## שלוש דרכים *ליצור קשר*
 
-- **וואטסאפ.** [פתחו שיחה](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%99%D7%A6%D7%99%D7%A8%D7%AA%20%D7%A7%D7%A9%D7%A8%20%D7%A2%D7%9D%20Mishpacha%20Tours%2C%20%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4%20%D7%90%D7%95%20%D7%93%D7%95%D7%90%D7%B4%D7%9C%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%99%D7%94%D7%95%D7%93%D7%99%20%D7%A4%D7%A8%D7%98%D7%99%20%D7%91%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA). הודעות בלבד, בכל שפה. אנו משיבים באנגלית, בצרפתית או בספרדית.
+- **וואטסאפ.** [פתחו שיחה](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CContact%20Mishpacha%20Tours%2C%20WhatsApp%20or%20email%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20a%20private%20Jewish%20tour%20of%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English). הודעות בלבד, בכל שפה. אנו משיבים באנגלית, בצרפתית או בספרדית.
 - **דוא״ל.** [contact@mishpachatours.com](mailto:contact@mishpachatours.com). מתאים במיוחד לקבוצות, לסוכנויות ולמלונות.
 - **הטופס שלמטה.** סיור, תאריכים, מספר משתתפים, שפה ודרך ליצור איתכם קשר. אנו משיבים תוך יום עסקים אחד.
 
@@ -50,7 +50,7 @@ Source: https://mishpachatours.com/he/contact/ (HTML version). Every page of the
 
 [לתכנן את הטיול](https://mishpachatours.com/he/plan-your-trip/)
 
-[או כתבו לנו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%99%D7%A6%D7%99%D7%A8%D7%AA%20%D7%A7%D7%A9%D7%A8%20%D7%A2%D7%9D%20Mishpacha%20Tours%2C%20%D7%95%D7%95%D7%90%D7%98%D7%A1%D7%90%D7%A4%20%D7%90%D7%95%20%D7%93%D7%95%D7%90%D7%B4%D7%9C%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%99%D7%94%D7%95%D7%93%D7%99%20%D7%A4%D7%A8%D7%98%D7%99%20%D7%91%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)
+[או כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CContact%20Mishpacha%20Tours%2C%20WhatsApp%20or%20email%E2%80%9D.%20I%20would%20like%20to%20book%20a%20private%20Jewish%20tour%20of%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
 ---
 Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

@@ -6,7 +6,7 @@ Source: https://mishpachatours.com/es/jewish-history-lyon/ (HTML version). Every
 
 # Historia judía de Lyon *de la Edad Media a hoy*
 
-[Visita privada desde 290 € · 1 a 4 personas](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABHistoria%20jud%C3%ADa%20de%20Lyon%2C%20de%20la%20Edad%20Media%20a%20hoy%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20una%20visita%20de%20historia%20jud%C3%ADa%20de%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[Visita privada desde 290 € · 1 a 4 personas](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABHistoria%20jud%C3%ADa%20de%20Lyon%2C%20de%20la%20Edad%20Media%20a%20hoy%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20una%20visita%20de%20historia%20jud%C3%ADa%20de%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 Hubo judíos en Lyon en la Edad Media, desaparecieron durante tres siglos, volvieron en el siglo XVIII y reconstruyeron una gran comunidad en el siglo XX. Durante la guerra, Lyon fue refugio, centro de la Resistencia y sede de la Gestapo de Klaus Barbie. Esta página sigue esa historia e indica dónde verla.
 
@@ -15,7 +15,7 @@ Hubo judíos en Lyon en la Edad Media, desaparecieron durante tres siglos, volvi
 - Lugares que puede visitar
 - Revisado el 7 de octubre de 2026
 
-[Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABHistoria%20jud%C3%ADa%20de%20Lyon%2C%20de%20la%20Edad%20Media%20a%20hoy%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20una%20visita%20de%20historia%20jud%C3%ADa%20de%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)[Pedir presupuesto](#book)
+[Escribir por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABHistoria%20jud%C3%ADa%20de%20Lyon%2C%20de%20la%20Edad%20Media%20a%20hoy%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20una%20visita%20de%20historia%20jud%C3%ADa%20de%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)[Pedir presupuesto](#book)
 
 ## La Edad Media, *y el final en el siglo XV*
 
@@ -99,7 +99,7 @@ Barbie detuvo también a Jean Moulin, representante del general de Gaulle ante l
 
    El juicio de Barbie en Lyon termina con cadena perpetua.
 
-[Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABHistoria%20jud%C3%ADa%20de%20Lyon%2C%20de%20la%20Edad%20Media%20a%20hoy%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20una%20visita%20de%20historia%20jud%C3%ADa%20de%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)[Pedir presupuesto](#book)
+[Escribir por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABHistoria%20jud%C3%ADa%20de%20Lyon%2C%20de%20la%20Edad%20Media%20a%20hoy%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20una%20visita%20de%20historia%20jud%C3%ADa%20de%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)[Pedir presupuesto](#book)
 
 ## Izieu, *y el juicio*
 
@@ -160,7 +160,7 @@ No existe una cifra oficial y no damos ninguna. La vida judía se reparte entre 
 
 ## ¿Quiere recorrer esta historia *con nosotros?*?
 
-[Consultar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABHistoria%20jud%C3%ADa%20de%20Lyon%2C%20de%20la%20Edad%20Media%20a%20hoy%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20una%20visita%20de%20historia%20jud%C3%ADa%20de%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[Consultar por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABHistoria%20jud%C3%ADa%20de%20Lyon%2C%20de%20la%20Edad%20Media%20a%20hoy%C2%BB.%20Quisiera%20informaci%C3%B3n%20sobre%20una%20visita%20de%20historia%20jud%C3%ADa%20de%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 Respuesta el mismo día, nunca en Shabat.
 
@@ -176,7 +176,7 @@ Respuesta el mismo día, nunca en Shabat.
 
 [Planificar mi viaje](https://mishpachatours.com/es/plan-your-trip/)
 
-[O escríbanos por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABHistoria%20jud%C3%ADa%20de%20Lyon%2C%20de%20la%20Edad%20Media%20a%20hoy%C2%BB.%20Quisiera%20reservar%20una%20visita%20jud%C3%ADa%20privada%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[O escríbanos por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABHistoria%20jud%C3%ADa%20de%20Lyon%2C%20de%20la%20Edad%20Media%20a%20hoy%C2%BB.%20Quisiera%20reservar%20una%20visita%20jud%C3%ADa%20privada%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 ## Lyon, reservado en *un mensaje*
 
@@ -186,7 +186,7 @@ Una solicitud, y lo organizamos todo, de la mesa al traslado.
 
 Una guía judía dirige la visita en inglés, francés o español, con el interior de la Gran Sinagoga. De domingo a viernes a mediodía.
 
-[Ver el detalle](https://mishpachatours.com/es/tours/jewish-lyon/)[Reservar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABHistoria%20jud%C3%ADa%20de%20Lyon%2C%20de%20la%20Edad%20Media%20a%20hoy%C2%BB.%20Quisiera%20reservar%20la%20visita%20guiada%20del%20Lyon%20jud%C3%ADo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Ver el detalle](https://mishpachatours.com/es/tours/jewish-lyon/)[Reservar por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABHistoria%20jud%C3%ADa%20de%20Lyon%2C%20de%20la%20Edad%20Media%20a%20hoy%C2%BB.%20Quisiera%20reservar%20la%20visita%20guiada%20del%20Lyon%20jud%C3%ADo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ### Mesa de Shabat y comidas kosher a domicilio en Lyon
 

@@ -8,7 +8,7 @@ Source: https://mishpachatours.com/he/kosher-ski-holidays-french-alps/ (HTML ver
 
 שבוע סקי כשר בצרפת דורש תכנון.
 
-[לתכנן את הטיול](https://mishpachatours.com/he/plan-your-trip/?i=a&voyage=Ski%20holiday%20with%20a%20chalet)[או כתבו לנו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A1%D7%A7%D7%99%20%D7%9B%D7%A9%D7%A8%20%D7%91%D7%90%D7%9C%D7%A4%D7%99%D7%9D%22.%20%D7%90%D7%A0%D7%97%D7%A0%D7%95%20%D7%A0%D7%95%D7%97%D7%AA%D7%99%D7%9D%20%D7%91%D7%9C%D7%99%D7%95%D7%9F%20%D7%91%D7%93%D7%A8%D7%9A%20%D7%9C%D7%90%D7%9C%D7%A4%D7%99%D7%9D%20%D7%95%D7%A8%D7%95%D7%A6%D7%99%D7%9D%20%D7%90%D7%AA%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%A2%D7%A6%D7%99%D7%A8%D7%AA%20%D7%94%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D.%20%D7%A9%D7%A2%D7%AA%20%D7%94%D7%92%D7%A2%D7%94%3A%20%2F%20%D7%A9%D7%A2%D7%AA%20%D7%94%D7%9E%D7%A9%D7%9A%20%D7%94%D7%A0%D7%A1%D7%99%D7%A2%D7%94%3A%20%2F%20%D7%90%D7%AA%D7%A8%20%D7%A1%D7%A7%D7%99%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A)
+[לתכנן את הטיול](https://mishpachatours.com/he/plan-your-trip/?i=a&voyage=Ski%20holiday%20with%20a%20chalet)[או כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKosher%20Ski%20Holidays%20in%20the%20Alps%E2%80%9D.%20We%20land%20in%20Lyon%20on%20our%20way%20to%20the%20Alps%20and%20would%20like%20the%20Stopover%20tour.%20Arrival%20time%3A%20%2F%20Onward%20departure%20time%3A%20%2F%20Resort%3A%20%2F%20Number%20of%20people%3A)
 
 ביום עושים סקי. בערב חוזרים לשולחן ערוך, למניין ולשבת מוכנה.
 
@@ -259,7 +259,7 @@ Source: https://mishpachatours.com/he/kosher-ski-holidays-french-alps/ (HTML ver
 
    הנהג שלכם לוקח אתכם לאתר. איננו מדריכים לעולם בשבת או בחגים היהודיים.
 
-[כתבו לנו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A1%D7%A7%D7%99%20%D7%9B%D7%A9%D7%A8%20%D7%91%D7%90%D7%9C%D7%A4%D7%99%D7%9D%22.%20%D7%90%D7%A0%D7%97%D7%A0%D7%95%20%D7%A0%D7%95%D7%97%D7%AA%D7%99%D7%9D%20%D7%91%D7%9C%D7%99%D7%95%D7%9F%20%D7%91%D7%93%D7%A8%D7%9A%20%D7%9C%D7%90%D7%9C%D7%A4%D7%99%D7%9D%20%D7%95%D7%A8%D7%95%D7%A6%D7%99%D7%9D%20%D7%90%D7%AA%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%A2%D7%A6%D7%99%D7%A8%D7%AA%20%D7%94%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D.%20%D7%A9%D7%A2%D7%AA%20%D7%94%D7%92%D7%A2%D7%94%3A%20%2F%20%D7%A9%D7%A2%D7%AA%20%D7%94%D7%9E%D7%A9%D7%9A%20%D7%94%D7%A0%D7%A1%D7%99%D7%A2%D7%94%3A%20%2F%20%D7%90%D7%AA%D7%A8%20%D7%A1%D7%A7%D7%99%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A)[בקשו הצעת מחיר](#book)
+[כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKosher%20Ski%20Holidays%20in%20the%20Alps%E2%80%9D.%20We%20land%20in%20Lyon%20on%20our%20way%20to%20the%20Alps%20and%20would%20like%20the%20Stopover%20tour.%20Arrival%20time%3A%20%2F%20Onward%20departure%20time%3A%20%2F%20Resort%3A%20%2F%20Number%20of%20people%3A)[בקשו הצעת מחיר](#book)
 
 ## בטיחות, *ללא בהלה*
 

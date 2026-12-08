@@ -6,9 +6,9 @@ Source: https://mishpachatours.com/he/rue-juiverie-lyon/ (HTML version). Every p
 
 # רחוב ז'ויברי, ליון *הרחוב ששמר על השם*
 
-[סיור פרטי החל מ-290 € לקבוצה · 1 עד 4 משתתפים](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A8%D7%97%D7%95%D7%91%20%D7%96%27%D7%95%D7%99%D7%91%D7%A8%D7%99%2C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9C%D7%99%D7%95%D7%9F%20%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%AA%20%28%D7%A8%D7%97%D7%95%D7%91%20%D7%96%27%D7%95%D7%99%D7%91%D7%A8%D7%99%2C%20%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C%2C%20%D7%A8%D7%97%D7%95%D7%91%20%D7%A1%D7%A0%D7%98-%D7%A7%D7%AA%D7%A8%D7%99%D7%9F%29.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)
+[סיור פרטי החל מ-290 € לקבוצה · 1 עד 4 משתתפים](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CRue%20Juiverie%2C%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Jewish%20Lyon%20tour%20%28rue%20Juiverie%2C%20Grande%20Synagogue%2C%20rue%20Sainte-Catherine%29.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
-[סיור פרטי החל מ-290 € · 1 עד 4 משתתפים](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A8%D7%97%D7%95%D7%91%20%D7%96%27%D7%95%D7%99%D7%91%D7%A8%D7%99%2C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9C%D7%99%D7%95%D7%9F%20%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%AA%20%28%D7%A8%D7%97%D7%95%D7%91%20%D7%96%27%D7%95%D7%99%D7%91%D7%A8%D7%99%2C%20%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C%2C%20%D7%A8%D7%97%D7%95%D7%91%20%D7%A1%D7%A0%D7%98-%D7%A7%D7%AA%D7%A8%D7%99%D7%9F%29.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)
+[סיור פרטי החל מ-290 € · 1 עד 4 משתתפים](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CRue%20Juiverie%2C%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Jewish%20Lyon%20tour%20%28rue%20Juiverie%2C%20Grande%20Synagogue%2C%20rue%20Sainte-Catherine%29.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
 רחוב ז'ויברי (rue Juiverie) עובר בליון העתיקה (Vieux Lyon), ברובע ה-5. שמו בא מהקהילה היהודית שחיה בליון של ימי הביניים. הקהילה נעלמה מזמן. השם נשאר, וכך גם בתי הרנסנס שנבנו אחרי שעזבה. אנו הולכים בו אתכם, ואז ממשיכים לרחוב סנט-קתרין (rue Sainte-Catherine), שם מתחיל סיפור המלחמה.
 
@@ -16,7 +16,7 @@ Source: https://mishpachatours.com/he/rue-juiverie-lyon/ (HTML version). Every p
 - קהילה יהודית של ימי הביניים, מהמאה ה-13 עד המאה ה-15
 - מטרו Vieux-Lyon (קו D)
 
-[כתבו לנו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A8%D7%97%D7%95%D7%91%20%D7%96%27%D7%95%D7%99%D7%91%D7%A8%D7%99%2C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9C%D7%99%D7%95%D7%9F%20%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%AA%20%28%D7%A8%D7%97%D7%95%D7%91%20%D7%96%27%D7%95%D7%99%D7%91%D7%A8%D7%99%2C%20%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C%2C%20%D7%A8%D7%97%D7%95%D7%91%20%D7%A1%D7%A0%D7%98-%D7%A7%D7%AA%D7%A8%D7%99%D7%9F%29.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)[בקשו הצעת מחיר](#book)
+[כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CRue%20Juiverie%2C%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Jewish%20Lyon%20tour%20%28rue%20Juiverie%2C%20Grande%20Synagogue%2C%20rue%20Sainte-Catherine%29.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)[בקשו הצעת מחיר](#book)
 
 ## יהודי ליון *בימי הביניים*
 
@@ -70,7 +70,7 @@ Source: https://mishpachatours.com/he/rue-juiverie-lyon/ (HTML version). Every p
 
    קחו את המטרו ל-Hôtel de Ville או ל-Croix-Paquet והלכו למספר 12. המעבר הוא טראבול: כבדו את התושבים ושמרו על קול נמוך.
 
-[כתבו לנו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A8%D7%97%D7%95%D7%91%20%D7%96%27%D7%95%D7%99%D7%91%D7%A8%D7%99%2C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9C%D7%99%D7%95%D7%9F%20%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%AA%20%28%D7%A8%D7%97%D7%95%D7%91%20%D7%96%27%D7%95%D7%99%D7%91%D7%A8%D7%99%2C%20%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C%2C%20%D7%A8%D7%97%D7%95%D7%91%20%D7%A1%D7%A0%D7%98-%D7%A7%D7%AA%D7%A8%D7%99%D7%9F%29.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)[בקשו הצעת מחיר](#book)
+[כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CRue%20Juiverie%2C%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Jewish%20Lyon%20tour%20%28rue%20Juiverie%2C%20Grande%20Synagogue%2C%20rue%20Sainte-Catherine%29.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)[בקשו הצעת מחיר](#book)
 
 ## למה ללכת בו *עם מדריכה יהודייה*
 
@@ -106,7 +106,7 @@ Source: https://mishpachatours.com/he/rue-juiverie-lyon/ (HTML version). Every p
 
 ## ללכת ברחוב *איתנו*?
 
-[שאלו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A8%D7%97%D7%95%D7%91%20%D7%96%27%D7%95%D7%99%D7%91%D7%A8%D7%99%2C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9C%D7%99%D7%95%D7%9F%20%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99%D7%AA%20%28%D7%A8%D7%97%D7%95%D7%91%20%D7%96%27%D7%95%D7%99%D7%91%D7%A8%D7%99%2C%20%D7%91%D7%99%D7%AA%20%D7%94%D7%9B%D7%A0%D7%A1%D7%AA%20%D7%94%D7%92%D7%93%D7%95%D7%9C%2C%20%D7%A8%D7%97%D7%95%D7%91%20%D7%A1%D7%A0%D7%98-%D7%A7%D7%AA%D7%A8%D7%99%D7%9F%29.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)
+[שאלו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CRue%20Juiverie%2C%20Lyon%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Jewish%20Lyon%20tour%20%28rue%20Juiverie%2C%20Grande%20Synagogue%2C%20rue%20Sainte-Catherine%29.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
 מענה באותו יום, לעולם לא בשבת.
 
@@ -122,7 +122,7 @@ Source: https://mishpachatours.com/he/rue-juiverie-lyon/ (HTML version). Every p
 
 [לתכנן את הטיול](https://mishpachatours.com/he/plan-your-trip/)
 
-[או כתבו לנו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A8%D7%97%D7%95%D7%91%20%D7%96%27%D7%95%D7%99%D7%91%D7%A8%D7%99%2C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%99%D7%94%D7%95%D7%93%D7%99%20%D7%A4%D7%A8%D7%98%D7%99%20%D7%91%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A%20%2F%20%D7%A9%D7%A4%D7%AA%20%D7%94%D7%A1%D7%99%D7%95%D7%A8%20%28%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA%2C%20%D7%A6%D7%A8%D7%A4%D7%AA%D7%99%D7%AA%20%D7%90%D7%95%20%D7%A1%D7%A4%D7%A8%D7%93%D7%99%D7%AA%29%3A%20%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA)
+[או כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CRue%20Juiverie%2C%20Lyon%E2%80%9D.%20I%20would%20like%20to%20book%20a%20private%20Jewish%20tour%20of%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
 ## ליון, הכל מסודר *בהודעה אחת*
 
@@ -132,7 +132,7 @@ Source: https://mishpachatours.com/he/rue-juiverie-lyon/ (HTML version). Every p
 
 מדריכה יהודית, ההדרכה באנגלית, בצרפתית או בספרדית, כולל הכניסה לבית הכנסת הגדול. מיום ראשון עד יום שישי בצהריים.
 
-[לפרטים](https://mishpachatours.com/he/tours/jewish-lyon/)[הזמינו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A8%D7%97%D7%95%D7%91%20%D7%96%27%D7%95%D7%99%D7%91%D7%A8%D7%99%2C%20%D7%9C%D7%99%D7%95%D7%9F%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%A1%D7%99%D7%95%D7%A8%20%D7%9E%D7%95%D7%93%D7%A8%D7%9A%20%D7%91%D7%99%D7%94%D7%93%D7%95%D7%AA%20%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A)
+[לפרטים](https://mishpachatours.com/he/tours/jewish-lyon/)[הזמינו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CRue%20Juiverie%2C%20Lyon%E2%80%9D.%20I%20would%20like%20to%20book%20the%20guided%20tour%20of%20Jewish%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A)
 
 ### שולחן שבת וארוחות כשרות במשלוח בליון
 

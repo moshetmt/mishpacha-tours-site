@@ -24,7 +24,7 @@ Langue
 
 **290 €**par groupe, de 1 à 4 personnes+35 € par personne supplémentaire, de la 5e à la 10e. Réservée séparément de la visite du CHRD.
 
-[Demander sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Visite%20M%C3%A9moire%2C%20Montluc%20et%20Neveh%20Shalom%20%C2%BB.%20Je%20souhaite%20me%20renseigner%20sur%20la%20visite%20M%C3%A9moire%2C%20r%C3%A9servation%20Montluc%20et%20Neveh%20Shalom.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A)
+[Demander sur WhatsApp](https://wa.me/33767711259?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Visite%20M%C3%A9moire%2C%20Montluc%20et%20Neveh%20Shalom%20%C2%BB.%20Je%20souhaite%20me%20renseigner%20sur%20la%20visite%20M%C3%A9moire%2C%20r%C3%A9servation%20Montluc%20et%20Neveh%20Shalom.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A)
 
 Réponse dans la journée, jamais le Shabbat. Annulation gratuite jusqu’à 24 heures avant l’heure de début.
 
@@ -133,7 +133,7 @@ Une journée à la Maison d’Izieu, à une heure de Lyon
 
 [Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/?i=d)
 
-[Ou écrivez-nous sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Visite%20M%C3%A9moire%2C%20Montluc%20et%20Neveh%20Shalom%20%C2%BB.%20Je%20souhaite%20me%20renseigner%20sur%20la%20visite%20M%C3%A9moire%2C%20r%C3%A9servation%20Montluc%20et%20Neveh%20Shalom.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A)
+[Ou écrivez-nous sur WhatsApp](https://wa.me/33767711259?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Visite%20M%C3%A9moire%2C%20Montluc%20et%20Neveh%20Shalom%20%C2%BB.%20Je%20souhaite%20me%20renseigner%20sur%20la%20visite%20M%C3%A9moire%2C%20r%C3%A9servation%20Montluc%20et%20Neveh%20Shalom.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Langue%20souhait%C3%A9e%20%3A)
 
 ## Lyon, réservé en *un message*
 
@@ -143,7 +143,7 @@ Une demande, nous organisons tout, de la table au transfert.
 
 Une guide juive mène la visite en anglais, en français ou en espagnol, avec l'intérieur de la Grande Synagogue. Du dimanche au vendredi midi.
 
-[Voir le détail](https://mishpachatours.com/fr/tours/jewish-lyon/)[Réserver sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Visite%20M%C3%A9moire%2C%20Montluc%20et%20Neveh%20Shalom%20%C2%BB.%20Je%20souhaite%20r%C3%A9server%20la%20visite%20guid%C3%A9e%20du%20Lyon%20juif.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
+[Voir le détail](https://mishpachatours.com/fr/tours/jewish-lyon/)[Réserver sur WhatsApp](https://wa.me/33767711259?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Visite%20M%C3%A9moire%2C%20Montluc%20et%20Neveh%20Shalom%20%C2%BB.%20Je%20souhaite%20r%C3%A9server%20la%20visite%20guid%C3%A9e%20du%20Lyon%20juif.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 ### Table de Chabbat et repas casher livrés à Lyon
 

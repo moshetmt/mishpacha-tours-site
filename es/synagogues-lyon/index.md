@@ -6,7 +6,7 @@ Source: https://mishpachatours.com/es/synagogues-lyon/ (HTML version). Every pag
 
 # Sinagogas en Lyon *Dónde reza la comunidad, el Shabat*
 
-[Visita privada desde 290 € · 1 a 4 personas](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABSinagogas%20en%20Lyon%2C%20horarios%20de%20oraci%C3%B3n%20y%20Shabat%C2%BB.%20Me%20gustar%C3%ADa%20reservar%20la%20visita%20Lyon%20jud%C3%ADo%2C%20la%20que%20entra%20en%20la%20Gran%20Sinagoga.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Visita privada desde 290 € · 1 a 4 personas](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABSinagogas%20en%20Lyon%2C%20horarios%20de%20oraci%C3%B3n%20y%20Shabat%C2%BB.%20Me%20gustar%C3%ADa%20reservar%20la%20visita%20Lyon%20jud%C3%ADo%2C%20la%20que%20entra%20en%20la%20Gran%20Sinagoga.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 Lyon cuenta con ocho casas de Chabad, dos grandes sinagogas históricas y 25 minyanim de barrio, la mayoría en Villeurbanne. Para rezar, una comida de Shabat o cualquier duda sobre el terreno, empiece por una casa de Chabad: reciben a los viajeros todos los días. Los visitantes son bienvenidos al rezo en todas partes: llegue unos minutos antes, lleve su documento de identidad y espere un control de seguridad en la puerta, como en toda sinagoga de Francia hoy. Para un minyan cerca de su hotel, escríbanos.
 
@@ -14,7 +14,7 @@ Lyon cuenta con ocho casas de Chabad, dos grandes sinagogas históricas y 25 min
 - 2 sinagogas históricas
 - 25 minyanim de barrio
 
-[Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABSinagogas%20en%20Lyon%2C%20horarios%20de%20oraci%C3%B3n%20y%20Shabat%C2%BB.%20Me%20gustar%C3%ADa%20reservar%20la%20visita%20Lyon%20jud%C3%ADo%2C%20la%20que%20entra%20en%20la%20Gran%20Sinagoga.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)[Pedir presupuesto](#book)
+[Escribir por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABSinagogas%20en%20Lyon%2C%20horarios%20de%20oraci%C3%B3n%20y%20Shabat%C2%BB.%20Me%20gustar%C3%ADa%20reservar%20la%20visita%20Lyon%20jud%C3%ADo%2C%20la%20que%20entra%20en%20la%20Gran%20Sinagoga.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)[Pedir presupuesto](#book)
 
 ## Empiece por *Chabad*
 
@@ -130,7 +130,7 @@ Solo dirección y teléfono.
 
 ## ¿Quiere ver la Gran Sinagoga por dentro?
 
-[Consultar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABSinagogas%20en%20Lyon%2C%20horarios%20de%20oraci%C3%B3n%20y%20Shabat%C2%BB.%20Me%20gustar%C3%ADa%20reservar%20la%20visita%20Lyon%20jud%C3%ADo%2C%20la%20que%20entra%20en%20la%20Gran%20Sinagoga.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Consultar por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABSinagogas%20en%20Lyon%2C%20horarios%20de%20oraci%C3%B3n%20y%20Shabat%C2%BB.%20Me%20gustar%C3%ADa%20reservar%20la%20visita%20Lyon%20jud%C3%ADo%2C%20la%20que%20entra%20en%20la%20Gran%20Sinagoga.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 Respuesta el mismo día, nunca en Shabat.
 
@@ -138,7 +138,7 @@ Respuesta el mismo día, nunca en Shabat.
 
 [Planificar mi viaje](https://mishpachatours.com/es/plan-your-trip/)
 
-[O escríbanos por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABSinagogas%20en%20Lyon%2C%20horarios%20de%20oraci%C3%B3n%20y%20Shabat%C2%BB.%20Quisiera%20reservar%20una%20visita%20jud%C3%ADa%20privada%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[O escríbanos por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABSinagogas%20en%20Lyon%2C%20horarios%20de%20oraci%C3%B3n%20y%20Shabat%C2%BB.%20Quisiera%20reservar%20una%20visita%20jud%C3%ADa%20privada%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 ## Lyon, reservado en *un mensaje*
 
@@ -148,7 +148,7 @@ Una solicitud, y lo organizamos todo, de la mesa al traslado.
 
 Una guía judía dirige la visita en inglés, francés o español, con el interior de la Gran Sinagoga. De domingo a viernes a mediodía.
 
-[Ver el detalle](https://mishpachatours.com/es/tours/jewish-lyon/)[Reservar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABSinagogas%20en%20Lyon%2C%20horarios%20de%20oraci%C3%B3n%20y%20Shabat%C2%BB.%20Quisiera%20reservar%20la%20visita%20guiada%20del%20Lyon%20jud%C3%ADo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Ver el detalle](https://mishpachatours.com/es/tours/jewish-lyon/)[Reservar por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABSinagogas%20en%20Lyon%2C%20horarios%20de%20oraci%C3%B3n%20y%20Shabat%C2%BB.%20Quisiera%20reservar%20la%20visita%20guiada%20del%20Lyon%20jud%C3%ADo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ### Mesa de Shabat y comidas kosher a domicilio en Lyon
 

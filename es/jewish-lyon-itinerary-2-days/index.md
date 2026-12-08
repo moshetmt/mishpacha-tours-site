@@ -6,7 +6,7 @@ Source: https://mishpachatours.com/es/jewish-lyon-itinerary-2-days/ (HTML versio
 
 # Lyon judío en dos días *comidas kosher y Shabat*
 
-[Visita privada desde 290 € · 1 a 4 personas](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABLyon%20jud%C3%ADo%20en%20dos%20d%C3%ADas%2C%20un%20itinerario%20kosher%C2%BB.%20Quisiera%20un%20itinerario%20jud%C3%ADo%20de%20dos%20d%C3%ADas%20por%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[Visita privada desde 290 € · 1 a 4 personas](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABLyon%20jud%C3%ADo%20en%20dos%20d%C3%ADas%2C%20un%20itinerario%20kosher%C2%BB.%20Quisiera%20un%20itinerario%20jud%C3%ADo%20de%20dos%20d%C3%ADas%20por%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 Dos días bastan para recorrer el Lyon judío: el primero es un paseo de 2 h por la rue Juiverie, el interior de la Gran Sinagoga y la rue Sainte-Catherine; el segundo es una visita de Memoria, el CHRD o Montluc, nunca las dos. Las comidas kosher están en Villeurbanne y en el 6.º distrito. Dos días completos alcanzan para ver el Lyon judío que importa: el barrio medieval y la Gran Sinagoga, y después los lugares de memoria de los años de guerra. Así los organizaríamos, con dónde comer y cuándo parar por el Shabat.
 
@@ -15,7 +15,7 @@ Dos días bastan para recorrer el Lyon judío: el primero es un paseo de 2 h por
 - De domingo a viernes
 - Familias de camino a los Alpes, bienvenidas
 
-[Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABLyon%20jud%C3%ADo%20en%20dos%20d%C3%ADas%2C%20un%20itinerario%20kosher%C2%BB.%20Quisiera%20un%20itinerario%20jud%C3%ADo%20de%20dos%20d%C3%ADas%20por%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)[Pedir presupuesto](#book)
+[Escribir por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABLyon%20jud%C3%ADo%20en%20dos%20d%C3%ADas%2C%20un%20itinerario%20kosher%C2%BB.%20Quisiera%20un%20itinerario%20jud%C3%ADo%20de%20dos%20d%C3%ADas%20por%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)[Pedir presupuesto](#book)
 
 ## Antes de *planificar*
 
@@ -72,7 +72,7 @@ Descanse, rece y coma bien: vea Shabat en Lyon. Empiece el itinerario el domingo
 
 ## ¿Desea este itinerario con sus fechas?
 
-[Consultar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABLyon%20jud%C3%ADo%20en%20dos%20d%C3%ADas%2C%20un%20itinerario%20kosher%C2%BB.%20Quisiera%20un%20itinerario%20jud%C3%ADo%20de%20dos%20d%C3%ADas%20por%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[Consultar por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABLyon%20jud%C3%ADo%20en%20dos%20d%C3%ADas%2C%20un%20itinerario%20kosher%C2%BB.%20Quisiera%20un%20itinerario%20jud%C3%ADo%20de%20dos%20d%C3%ADas%20por%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 Respuesta el mismo día, nunca en Shabat.
 
@@ -86,7 +86,7 @@ Respuesta el mismo día, nunca en Shabat.
 
 [Planificar mi viaje](https://mishpachatours.com/es/plan-your-trip/)
 
-[O escríbanos por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABLyon%20jud%C3%ADo%20en%20dos%20d%C3%ADas%2C%20un%20itinerario%20kosher%C2%BB.%20Quisiera%20reservar%20una%20visita%20jud%C3%ADa%20privada%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
+[O escríbanos por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABLyon%20jud%C3%ADo%20en%20dos%20d%C3%ADas%2C%20un%20itinerario%20kosher%C2%BB.%20Quisiera%20reservar%20una%20visita%20jud%C3%ADa%20privada%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Idioma%20preferido%3A)
 
 ## Lyon, reservado en *un mensaje*
 
@@ -96,7 +96,7 @@ Una solicitud, y lo organizamos todo, de la mesa al traslado.
 
 Una guía judía dirige la visita en inglés, francés o español, con el interior de la Gran Sinagoga. De domingo a viernes a mediodía.
 
-[Ver el detalle](https://mishpachatours.com/es/tours/jewish-lyon/)[Reservar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABLyon%20jud%C3%ADo%20en%20dos%20d%C3%ADas%2C%20un%20itinerario%20kosher%C2%BB.%20Quisiera%20reservar%20la%20visita%20guiada%20del%20Lyon%20jud%C3%ADo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Ver el detalle](https://mishpachatours.com/es/tours/jewish-lyon/)[Reservar por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABLyon%20jud%C3%ADo%20en%20dos%20d%C3%ADas%2C%20un%20itinerario%20kosher%C2%BB.%20Quisiera%20reservar%20la%20visita%20guiada%20del%20Lyon%20jud%C3%ADo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ### Mesa de Shabat y comidas kosher a domicilio en Lyon
 

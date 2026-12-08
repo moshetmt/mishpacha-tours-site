@@ -744,7 +744,7 @@ f.addEventListener('submit',function(ev){ev.preventDefault();if(sent)return;
   var txt=(nom+' · '+dates+' · '+pers+'\n'+parts.join('\n')).slice(0,1800);
   var box=document.getElementById('dm-repli');if(!box){box=document.createElement('p');box.id='dm-repli';box.className='pf-erreur';nav.parentNode.insertBefore(box,nav)}
   box.hidden=false;box.innerHTML='';box.appendChild(document.createTextNode(C.t.ko[0]+' '));
-  var a=document.createElement('a');a.href='https://wa.me/33652092301?text='+encodeURIComponent(txt);a.rel='noopener';a.textContent=C.t.ko[1];a.className='btn-noir';box.appendChild(a);
+  var a=document.createElement('a');a.href='https://wa.me/'+(branch()==='d'?'33767711259':'33652092301')+'?text='+encodeURIComponent(txt);a.rel='noopener';a.textContent=C.t.ko[1];a.className='btn-noir';box.appendChild(a);
   box.scrollIntoView({behavior:'smooth',block:'center'});dl.push({event:'form_error'})};
  setTimeout(ko,20000);
  try{fetch(window.MISHPACHA_ENDPOINT,{method:'POST',body:payload}).then(function(r){return r.json()}).then(function(j){j&&j.ok?ok():ko()})['catch'](ko)}catch(e){ko()}});
