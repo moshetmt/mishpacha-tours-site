@@ -100,7 +100,7 @@ T = {
              ("How much does it cost?", "A private visit from 290 € per group of 1 to 4 people, then +35 € per extra person, 5th to 10th."),
              ("Which days can we visit?",
               "Wednesday, Thursday, Friday and Sunday. The CHRD and Montluc are open Wednesday to Sunday, and we never guide on Saturdays or on Jewish holidays. "
-              "Times are confirmed on WhatsApp, with Friday times set around the start of Shabbat."),
+              "Times are confirmed on WhatsApp."),
              ("Is the entry ticket included?", "No, the CHRD or Montluc entry ticket is paid by you on the day. Your guide tells you the current rate before you go in."),
              ("Which languages can the visit be in?", "English, French or Spanish. Tell us your preferred language when you write."),
              ("Where do we meet?", "Your guide confirms the meeting point on WhatsApp once you book."),
@@ -168,7 +168,7 @@ T = {
              ("Combien ça coûte ?", "Une visite privée dès 290 € par groupe de 1 à 4 personnes, puis +35 € par personne supplémentaire, de la 5e à la 10e."),
              ("Quels jours peut-on visiter ?",
               "Le mercredi, le jeudi, le vendredi et le dimanche. Le CHRD et Montluc ouvrent du mercredi au dimanche, et nous ne guidons jamais le samedi ni les jours de fête juive. "
-              "Les horaires se confirment sur WhatsApp, ceux du vendredi étant calés sur l’entrée du Shabbat."),
+              "Les horaires se confirment sur WhatsApp."),
              ("Le billet d’entrée est-il compris ?", "Non, le billet d’entrée du CHRD ou de Montluc est payé par vos soins sur place. Votre guide vous indique le tarif en vigueur avant l’entrée."),
              ("En quelles langues se fait la visite ?", "En anglais, en français ou en espagnol. Indiquez la langue souhaitée dans votre message."),
              ("Où se retrouve-t-on ?", "Votre guide confirme le point de rendez-vous sur WhatsApp après la réservation."),

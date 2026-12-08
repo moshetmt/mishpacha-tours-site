@@ -86,7 +86,7 @@ A private visit from 290 € per group of 1 to 4 people, then +35 € per extra 
 
 Which days can we visit?
 
-Wednesday, Thursday, Friday and Sunday. The CHRD and Montluc are open Wednesday to Sunday, and we never guide on Saturdays or on Jewish holidays. Times are confirmed on WhatsApp, with Friday times set around the start of Shabbat.
+Wednesday, Thursday, Friday and Sunday. The CHRD and Montluc are open Wednesday to Sunday, and we never guide on Saturdays or on Jewish holidays. Times are confirmed on WhatsApp.
 
 Is the entry ticket included?
 

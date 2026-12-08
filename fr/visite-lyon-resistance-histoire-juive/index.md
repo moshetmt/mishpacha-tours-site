@@ -86,7 +86,7 @@ Une visite privée dès 290 € par groupe de 1 à 4 personnes, puis +35 € par
 
 Quels jours peut-on visiter ?
 
-Le mercredi, le jeudi, le vendredi et le dimanche. Le CHRD et Montluc ouvrent du mercredi au dimanche, et nous ne guidons jamais le samedi ni les jours de fête juive. Les horaires se confirment sur WhatsApp, ceux du vendredi étant calés sur l’entrée du Shabbat.
+Le mercredi, le jeudi, le vendredi et le dimanche. Le CHRD et Montluc ouvrent du mercredi au dimanche, et nous ne guidons jamais le samedi ni les jours de fête juive. Les horaires se confirment sur WhatsApp.
 
 Le billet d’entrée est-il compris ?
 
