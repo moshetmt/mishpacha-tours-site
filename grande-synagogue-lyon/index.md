@@ -18,7 +18,7 @@ The Grande Synagogue of Lyon, 13 quai Tilsitt on the bank of the Saône, was ina
 
 ## History *in short*
 
-The foundation stone was laid on 20 May 1863. The synagogue was inaugurated on 23 June 1864. Entry is part of [the only tour inside the Grande Synagogue](https://mishpachatours.com/jewish-lyon-tours/).
+The foundation stone was laid on 20 May 1863. The synagogue was inaugurated on 23 June 1864. Entry is part of [the only private tour for travellers that goes inside the Grande Synagogue](https://mishpachatours.com/jewish-lyon-tours/).
 
 - **Architect.** Abraham Hirsch (1828-1913), a Jewish architect who later became the city architect of Lyon.
 - **Style.** Neo-Byzantine.
@@ -87,7 +87,7 @@ Quai Tilsitt, Lyon 2e.
 
 Can I visit the Grande Synagogue of Lyon on my own?
 
-No. It is closed to visitors outside the Heritage Days. Worshippers are welcome at services. Mishpacha Tours holds the special authorisation required to enter: our Jewish Lyon tour is the only tour that takes you inside, subject to the day's opening hours and security.
+No. It is closed to visitors outside the Heritage Days. Worshippers are welcome at services. Mishpacha Tours holds the special authorisation required to enter: our Jewish Lyon tour is the only private tour for travellers that goes inside, subject to the day's opening hours and security.
 
 When was the Grande Synagogue of Lyon built?
 

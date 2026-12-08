@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/jewish-lyon-tours/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-# The only tour inside the Grande Synagogue of Lyon. *Private, strictly kosher, shaped by you.*
+# The only private tour for travellers inside the Grande Synagogue of Lyon. *Strictly kosher, shaped by you.*
 
 The Grande Synagogue on quai Tilsitt is closed to visitors outside the Heritage Days. With us, you go inside, with a guide who is Jewish, observant and part of Lyon's community.
 
@@ -40,7 +40,7 @@ A quiet presence beside your group, only when you ask for it.
 
 [See the details](https://mishpachatours.com/is-lyon-safe-for-jewish-visitors/)[Book on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CPrivate%20Jewish%20Tours%20of%20Lyon%2C%20Strictly%20Kosher%E2%80%9D.%20I%20would%20like%20a%20discreet%20private%20escort%20in%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A)
 
-- **The only tour inside**the Grande Synagogue of Lyon
+- **The only private tour inside**the Grande Synagogue of Lyon
 - **Guide-conférencier**French state licence
 - **Strictly kosher**shomer shabbat
 - **Private only**never joined to strangers
@@ -159,9 +159,9 @@ Open](https://mishpachatours.com/tours/stopover/)
 
 Jewish, observant, licensed by the French state. Nothing about kashrut or Shabbat has to be explained first.
 
-### The only tour inside the Grande Synagogue
+### The only private tour inside the Grande Synagogue
 
-Closed to visitors outside the Heritage Days. Entry requires a special authorisation that Mishpacha Tours holds. No other tour takes you in. We also enter Neveh Shalom, the second working synagogue of Lyon.
+Closed to visitors outside the Heritage Days. Entry requires a special authorisation that Mishpacha Tours holds. No other private tour for travellers goes inside. We also enter Neveh Shalom, the second working synagogue of Lyon.
 
 ### Strictly kosher, shomer shabbat
 
@@ -241,7 +241,7 @@ La Mouche, since 1795](https://mishpachatours.com/jewish-cemetery-lyon/)
 Nine towns, three ski resorts](https://mishpachatours.com/jewish-life-around-lyon/)
 [### Inside the Grande Synagogue
 
-The only tour that takes you in](https://mishpachatours.com/tours/jewish-lyon/)
+The only private tour for travellers that goes inside](https://mishpachatours.com/tours/jewish-lyon/)
 
 ## You pay per group, *never* per person
 
@@ -256,7 +256,7 @@ Jewish Lyon tour. Museum and memorial entries billed separately. Free cancellati
 
 Can anyone visit the Grande Synagogue of Lyon?
 
-No. The Grande Synagogue on quai Tilsitt is closed to visitors outside the Heritage Days. Mishpacha Tours holds the special authorisation required to enter and is the only tour that takes you inside, subject to opening hours and security clearance on the day. We also enter Neveh Shalom.
+No. The Grande Synagogue on quai Tilsitt is closed to visitors outside the Heritage Days. Mishpacha Tours holds the special authorisation required to enter and is the only private tour for travellers that goes inside, subject to opening hours and security clearance on the day. We also enter Neveh Shalom.
 
 In which language is the tour guided?
 

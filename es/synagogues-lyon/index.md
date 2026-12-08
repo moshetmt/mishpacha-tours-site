@@ -47,7 +47,7 @@ Horarios de oración
 :   Shajarit domingo 8:00, días laborables 7:00. Minjá y Arvit 18:30.  
     Los horarios cambian con la estación. Compruébelos antes de ir.
 
-Cerrada a los visitantes fuera de las Jornadas Europeas del Patrimonio. Mishpacha Tours es la única visita que le lleva al interior, en las visitas Lyon judío y Escala.
+Cerrada a los visitantes fuera de las Jornadas Europeas del Patrimonio. Mishpacha Tours es la única visita privada para viajeros que entra en la Gran Sinagoga, en las visitas Lyon judío y Escala.
 
 [Ver la visita](https://mishpachatours.com/es/tours/jewish-lyon/)
 

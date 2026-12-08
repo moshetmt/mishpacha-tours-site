@@ -247,7 +247,7 @@ Grenoble, Annecy, Aix-les-Bains, Courchevel, Megève : où prier et où manger
 
 Ouvrir](https://mishpachatours.com/fr/jewish-life-around-lyon/)[### Dans la Grande Synagogue
 
-Fermée aux visiteurs en dehors des Journées du patrimoine. La seule visite qui vous y fait entrer, par autorisation spéciale
+Fermée aux visiteurs en dehors des Journées du patrimoine. La seule visite privée pour voyageurs qui y entre, par autorisation spéciale
 
 Ouvrir](https://mishpachatours.com/fr/tours/jewish-lyon/)
 

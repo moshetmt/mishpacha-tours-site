@@ -167,7 +167,7 @@ You come for advice. You leave with a priced proposal.
 
 ## Jewish Lyon, *on the way*
 
-Lyon airport is about two hours from the resorts. Stop on the way: the only tour that takes you inside the Grande Synagogue of Lyon, with a guide who is Jewish, observant and part of the community.
+Lyon airport is about two hours from the resorts. Stop on the way: the only private tour for travellers that goes inside the Grande Synagogue of Lyon, with a guide who is Jewish, observant and part of the community.
 
 - **Five private tours**, from 290 € per group
 - **The Stopover**, three hours between your flight and the drive up

@@ -28,7 +28,7 @@ Su guía es judía, observante y miembro de la comunidad judía de Lyon. Posee l
 
 La mayoría de las visitas urbanas de Lyon son excelentes, y ninguna está pensada para usted. Se detienen donde no se puede comer, se hacen en sábado y cuentan la historia judía de la ciudad como una nota al pie. Nosotros lo invertimos: la historia judía es el eje, el mapa kosher lo llevamos en el bolsillo y la jornada se organiza según su calendario.
 
-Por eso somos la única visita que le lleva al interior de la Gran Sinagoga de Lyon, cerrada a los visitantes fuera de las Jornadas Europeas del Patrimonio, sujeta al horario y a la autorización de seguridad del día. Y por eso las visitas de Memoria recorren el CHRD y Montluc en días distintos, cada una con el tiempo que merece.
+Por eso somos la única visita privada para viajeros que entra en la Gran Sinagoga de Lyon, cerrada a los visitantes fuera de las Jornadas Europeas del Patrimonio, sujeta al horario y a la autorización de seguridad del día. Y por eso las visitas de Memoria recorren el CHRD y Montluc en días distintos, cada una con el tiempo que merece.
 
 ## La seguridad, *sin rodeos*
 

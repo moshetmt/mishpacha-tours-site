@@ -250,7 +250,7 @@ Grenoble, Annecy, Aix-les-Bains, Courchevel, Megève: dónde rezar y comer
 
 Abrir](https://mishpachatours.com/es/jewish-life-around-lyon/)[### En el interior de la Gran Sinagoga
 
-Cerrada a los visitantes fuera de las Jornadas Europeas del Patrimonio. La única visita que le lleva al interior, con autorización especial
+Cerrada a los visitantes fuera de las Jornadas Europeas del Patrimonio. La única visita privada para viajeros que entra en ella, con autorización especial
 
 Abrir](https://mishpachatours.com/es/tours/jewish-lyon/)
 

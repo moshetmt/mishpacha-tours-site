@@ -28,7 +28,7 @@ Votre guide est juive, pratiquante et membre de la communauté juive de Lyon. El
 
 La plupart des visites de ville de Lyon sont excellentes, et aucune n’est conçue pour vous. Elles s’arrêtent là où vous ne pouvez pas manger, se déroulent le samedi et traitent l’histoire juive de la ville en note de bas de page. Nous inversons le principe : l’histoire juive est la colonne vertébrale, la carte des adresses casher est dans notre poche, et la journée s’organise autour de votre calendrier.
 
-C’est pourquoi nous sommes la seule visite qui vous fait entrer dans la Grande Synagogue de Lyon, fermée au public en dehors des Journées du patrimoine, sous réserve des horaires d’ouverture et de l’autorisation de sécurité du jour. Et c’est pourquoi les visites Mémoire consacrent au CHRD et à Montluc des journées séparées, chacune avec le temps qu’elle mérite.
+C’est pourquoi nous sommes la seule visite privée pour voyageurs qui entre dans la Grande Synagogue de Lyon, fermée au public en dehors des Journées du patrimoine, sous réserve des horaires d’ouverture et de l’autorisation de sécurité du jour. Et c’est pourquoi les visites Mémoire consacrent au CHRD et à Montluc des journées séparées, chacune avec le temps qu’elle mérite.
 
 ## La sécurité, *sans détour*
 

@@ -1,8 +1,8 @@
-> La seule visite qui vous fait entrer dans la Grande Synagogue de Lyon. Cinq visites juives privées avec une guide juive, pratiquante et diplômée. Strictement casher, shomer shabbat, prix par groupe.
+> La seule visite privée pour voyageurs qui entre dans la Grande Synagogue de Lyon. Cinq visites juives privées avec une guide juive, pratiquante et diplômée. Strictement casher, shomer shabbat, prix par groupe.
 
 Source: https://mishpachatours.com/fr/jewish-lyon-tours/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-# Dans la Grande Synagogue de Lyon. *La seule visite qui vous y fait entrer. Privée, strictement casher, construite avec vous.*
+# Dans la Grande Synagogue de Lyon. *La seule visite privée pour voyageurs qui y entre. Strictement casher, construite avec vous.*
 
 Cette visite guidée juive de Lyon vous ouvre la Grande Synagogue du quai Tilsitt, fermée au public en dehors des Journées européennes du patrimoine. Votre guide est juive, pratiquante et membre de la communauté lyonnaise.
 
@@ -40,7 +40,7 @@ Une présence discrète auprès de votre groupe, seulement si vous la demandez.
 
 [Voir le détail](https://mishpachatours.com/fr/is-lyon-safe-for-jewish-visitors/)[Réserver sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Visites%20juives%20de%20Lyon%20%C2%BB.%20Je%20souhaite%20une%20escorte%20priv%C3%A9e%20discr%C3%A8te%20%C3%A0%20Lyon.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
-- **La seule visite à l’intérieur de**la Grande Synagogue de Lyon
+- **La seule visite privée à l’intérieur de**la Grande Synagogue de Lyon
 - **Guide-conférencière**carte professionnelle française
 - **Strictement casher**shomer Shabbat
 - **Visite privée uniquement**jamais associée à d’autres voyageurs
@@ -159,9 +159,9 @@ Ouvrir](https://mishpachatours.com/fr/tours/stopover/)
 
 Juive, pratiquante, titulaire de la carte professionnelle française de guide-conférencière. Inutile d’expliquer d’abord la cacherout ou le Shabbat.
 
-### La seule visite à l’intérieur de la Grande Synagogue
+### La seule visite privée à l’intérieur de la Grande Synagogue
 
-Fermée au public en dehors des Journées du patrimoine. L’entrée exige une autorisation spéciale, que Mishpacha Tours détient. Aucune autre visite ne vous y fait entrer. Nous entrons aussi à Neveh Shalom, la seconde synagogue en activité de Lyon.
+Fermée au public en dehors des Journées du patrimoine. L’entrée exige une autorisation spéciale, que Mishpacha Tours détient. Aucune autre visite privée pour voyageurs n’y entre. Nous entrons aussi à Neveh Shalom, la seconde synagogue en activité de Lyon.
 
 ### Strictement casher, shomer Shabbat
 
@@ -241,7 +241,7 @@ La Mouche, depuis 1795](https://mishpachatours.com/fr/jewish-cemetery-lyon/)
 Neuf villes, trois stations de ski](https://mishpachatours.com/fr/jewish-life-around-lyon/)
 [### Dans la Grande Synagogue
 
-La seule visite qui vous y fait entrer](https://mishpachatours.com/fr/tours/jewish-lyon/)
+La seule visite privée pour voyageurs qui y entre](https://mishpachatours.com/fr/tours/jewish-lyon/)
 
 ## Vous payez par groupe, *jamais* par personne
 
@@ -256,7 +256,7 @@ Visite du quartier juif. Entrées des musées et des mémoriaux facturées à pa
 
 Tout le monde peut-il visiter la Grande Synagogue de Lyon ?
 
-Non. La Grande Synagogue du quai Tilsitt est fermée au public en dehors des Journées du patrimoine. Mishpacha Tours détient l’autorisation spéciale requise pour entrer et est la seule visite qui vous y fait entrer, sous réserve des horaires d’ouverture et de l’autorisation de sécurité du jour. Nous entrons aussi à Neveh Shalom.
+Non. La Grande Synagogue du quai Tilsitt est fermée au public en dehors des Journées du patrimoine. Mishpacha Tours détient l’autorisation spéciale requise pour entrer et est la seule visite privée pour voyageurs qui entre dans la Grande Synagogue, sous réserve des horaires d’ouverture et de l’autorisation de sécurité du jour. Nous entrons aussi à Neveh Shalom.
 
 En quelle langue la visite est-elle guidée ?
 

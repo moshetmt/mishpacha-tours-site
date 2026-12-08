@@ -18,7 +18,7 @@ La Grande Synagogue de Lyon, 13 quai Tilsitt, au bord de la Saône, a été inau
 
 ## Histoire *en bref*
 
-La première pierre a été posée le 20 mai 1863. La synagogue a été inaugurée le 23 juin 1864. L’entrée fait partie de [la seule visite qui entre dans la Grande Synagogue](https://mishpachatours.com/fr/jewish-lyon-tours/).
+La première pierre a été posée le 20 mai 1863. La synagogue a été inaugurée le 23 juin 1864. L’entrée fait partie de [la seule visite privée pour voyageurs qui entre dans la Grande Synagogue](https://mishpachatours.com/fr/jewish-lyon-tours/).
 
 - **Architecte.** Abraham Hirsch (1828-1913), architecte juif devenu par la suite architecte de la ville de Lyon.
 - **Style.** Néo-byzantin.

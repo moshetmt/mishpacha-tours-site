@@ -218,7 +218,7 @@ Usted viene a pedir consejo. Se va con una propuesta con precio.
 
 ## El Lyon judío, *en el camino*
 
-El aeropuerto de Lyon está a unas dos horas de las estaciones. Haga una parada en el camino: la única visita que lo lleva dentro de la Gran Sinagoga de Lyon, con una guía judía, observante y parte de la comunidad.
+El aeropuerto de Lyon está a unas dos horas de las estaciones. Haga una parada en el camino: la única visita privada para viajeros que entra en la Gran Sinagoga de Lyon, con una guía judía, observante y parte de la comunidad.
 
 - **Cinco visitas privadas**, desde 290 € por grupo
 - **La Escala**, tres horas entre su vuelo y el trayecto a la montaña

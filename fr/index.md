@@ -218,7 +218,7 @@ Vous venez chercher un conseil. Vous repartez avec une proposition chiffrée.
 
 ## Le patrimoine juif de Lyon, *sur la route*
 
-L'aéroport de Lyon est à environ deux heures des stations. Faites une halte en chemin : la seule visite qui vous fait entrer dans la Grande Synagogue de Lyon, avec une guide juive, pratiquante et membre de la communauté.
+L'aéroport de Lyon est à environ deux heures des stations. Faites une halte en chemin : la seule visite privée pour voyageurs qui entre dans la Grande Synagogue de Lyon, avec une guide juive, pratiquante et membre de la communauté.
 
 - **Cinq visites privées**, à partir de 290 € par groupe
 - **L'Escale à Lyon**, trois heures entre votre vol et la route vers les Alpes

@@ -47,7 +47,7 @@ Prayer times
 :   Shacharit Sunday 8:00, weekdays 7:00. Mincha and Arvit 18:30.  
     Times change with the season. Check before you come.
 
-Closed to visitors outside the Heritage Days. Mishpacha Tours is the only tour that takes you inside, on the Jewish Lyon and Stopover tours.
+Closed to visitors outside the Heritage Days. Mishpacha Tours is the only private tour for travellers that goes inside, on the Jewish Lyon and Stopover tours.
 
 [See the tour](https://mishpachatours.com/tours/jewish-lyon/)
 

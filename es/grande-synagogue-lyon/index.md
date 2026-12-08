@@ -19,7 +19,7 @@ La Gran Sinagoga de Lyon, en el 13 quai Tilsitt, a orillas del Saona, se inaugur
 
 ## Historia *en breve*
 
-La primera piedra se colocó el 20 de mayo de 1863. La sinagoga se inauguró el 23 de junio de 1864. La entrada forma parte de [la única visita que entra en la Gran Sinagoga](https://mishpachatours.com/es/jewish-lyon-tours/).
+La primera piedra se colocó el 20 de mayo de 1863. La sinagoga se inauguró el 23 de junio de 1864. La entrada forma parte de [la única visita privada para viajeros que entra en la Gran Sinagoga](https://mishpachatours.com/es/jewish-lyon-tours/).
 
 - **Arquitecto.** Abraham Hirsch (1828-1913), arquitecto judío que llegó a ser el arquitecto de la ciudad de Lyon.
 - **Estilo.** Neobizantino.

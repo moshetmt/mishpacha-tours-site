@@ -249,7 +249,7 @@ Source: https://mishpachatours.com/he/jewish-lyon-guide/ (HTML version). Every p
 
 פתחו](https://mishpachatours.com/he/jewish-life-around-lyon/)[### בתוך בית הכנסת הגדול
 
-סגור למבקרים מחוץ לימי המורשת האירופיים. הסיור היחיד שמכניס אתכם פנימה, באישור מיוחד
+סגור למבקרים מחוץ לימי המורשת האירופיים. הסיור הפרטי היחיד למטיילים שמכניס אתכם פנימה, באישור מיוחד
 
 פתחו](https://mishpachatours.com/he/tours/jewish-lyon/)
 

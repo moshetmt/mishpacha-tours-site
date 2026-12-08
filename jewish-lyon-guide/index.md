@@ -247,7 +247,7 @@ Grenoble, Annecy, Aix-les-Bains, Courchevel, Megève: where to pray and eat
 
 Open](https://mishpachatours.com/jewish-life-around-lyon/)[### Inside the Grande Synagogue
 
-Closed to visitors outside the Heritage Days. The only tour that takes you in, by special authorisation
+Closed to visitors outside the Heritage Days. The only private tour for travellers that goes inside, by special authorisation
 
 Open](https://mishpachatours.com/tours/jewish-lyon/)
 

@@ -28,7 +28,7 @@ Your guide is Jewish, observant and a member of the Lyon Jewish community. She h
 
 Most city tours of Lyon are excellent, and none of them is built for you. They stop where you cannot eat, run on Saturday, and tell the Jewish story of the city as a footnote. We turn it around: the Jewish story is the spine, the kosher map is in our pocket, and the day is planned around your calendar.
 
-That is why we are the only tour that takes you inside the Grande Synagogue of Lyon, closed to visitors outside the Heritage Days, subject to the opening hours and security clearance of the day. And why the Memory tours visit the CHRD and Montluc on separate days, each with the time it deserves.
+That is why we are the only private tour for travellers that goes inside the Grande Synagogue of Lyon, closed to visitors outside the Heritage Days, subject to the opening hours and security clearance of the day. And why the Memory tours visit the CHRD and Montluc on separate days, each with the time it deserves.
 
 ## Safety, *said plainly*
 

@@ -1,8 +1,8 @@
-> La única visita que entra en la Gran Sinagoga de Lyon. Visitas judías privadas con una guía judía, observante y titulada. Kosher, shomer Shabat, precio por grupo.
+> La única visita privada para viajeros que entra en la Gran Sinagoga de Lyon. Visitas judías privadas con una guía judía, observante y titulada. Kosher, shomer Shabat, precio por grupo.
 
 Source: https://mishpachatours.com/es/jewish-lyon-tours/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-# Dentro de la Gran Sinagoga de Lyon. *La única visita que le lleva al interior. Privada, estrictamente kosher, a su medida.*
+# Dentro de la Gran Sinagoga de Lyon. *La única visita privada para viajeros que entra en ella. Estrictamente kosher, a su medida.*
 
 La Gran Sinagoga del quai Tilsitt está cerrada a los visitantes fuera de las Jornadas Europeas del Patrimonio. Con nosotros, usted accede al interior con una guía judía, observante y miembro de la comunidad de Lyon.
 
@@ -40,7 +40,7 @@ Una presencia discreta junto a su grupo, solo si usted la pide.
 
 [Ver el detalle](https://mishpachatours.com/es/is-lyon-safe-for-jewish-visitors/)[Reservar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABVisitas%20jud%C3%ADas%20de%20Lyon%2C%20privadas%20y%20kosher%C2%BB.%20Quisiera%20una%20escolta%20privada%20discreta%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
-- **La única visita al interior**de la Gran Sinagoga de Lyon
+- **La única visita privada al interior**de la Gran Sinagoga de Lyon
 - **Guide-conférencier**habilitación del Estado francés
 - **Estrictamente kosher**shomer Shabat
 - **Solo privadas**nunca con desconocidos
@@ -159,9 +159,9 @@ Abrir](https://mishpachatours.com/es/tours/stopover/)
 
 Judía, observante y habilitada por el Estado francés. No hay que explicarle antes nada sobre la kashrut ni sobre el Shabat.
 
-### La única visita al interior de la Gran Sinagoga
+### La única visita privada al interior de la Gran Sinagoga
 
-Cerrada a los visitantes fuera de las Jornadas Europeas del Patrimonio. La entrada requiere una autorización especial, que Mishpacha Tours posee. Ninguna otra visita le lleva al interior. También entramos en Neveh Shalom, la segunda sinagoga en activo de Lyon.
+Cerrada a los visitantes fuera de las Jornadas Europeas del Patrimonio. La entrada requiere una autorización especial, que Mishpacha Tours posee. Ninguna otra visita privada para viajeros entra en ella. También entramos en Neveh Shalom, la segunda sinagoga en activo de Lyon.
 
 ### Estrictamente kosher, shomer Shabat
 
@@ -241,7 +241,7 @@ La Mouche, desde 1795](https://mishpachatours.com/es/jewish-cemetery-lyon/)
 Nueve localidades, tres estaciones de esquí](https://mishpachatours.com/es/jewish-life-around-lyon/)
 [### En el interior de la Gran Sinagoga
 
-La única visita que le lleva al interior](https://mishpachatours.com/es/tours/jewish-lyon/)
+La única visita privada para viajeros que entra en ella](https://mishpachatours.com/es/tours/jewish-lyon/)
 
 ## Usted paga por grupo, *nunca* por persona
 
@@ -256,7 +256,7 @@ Visita Lyon judío. Las entradas a museos y memoriales se facturan aparte. Cance
 
 ¿Puede visitar cualquiera la Gran Sinagoga de Lyon?
 
-No. La Gran Sinagoga del quai Tilsitt está cerrada a los visitantes fuera de las Jornadas Europeas del Patrimonio. Mishpacha Tours posee la autorización especial necesaria para entrar y es la única visita que le lleva al interior, sujeta al horario y a la autorización de seguridad del día. También entramos en Neveh Shalom.
+No. La Gran Sinagoga del quai Tilsitt está cerrada a los visitantes fuera de las Jornadas Europeas del Patrimonio. Mishpacha Tours posee la autorización especial necesaria para entrar y es la única visita privada para viajeros que entra en la Gran Sinagoga, sujeta al horario y a la autorización de seguridad del día. También entramos en Neveh Shalom.
 
 ¿En qué idioma se realiza la visita?
 
