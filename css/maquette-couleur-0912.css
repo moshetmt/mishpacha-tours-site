@@ -1,0 +1,91 @@
+/* maquette-couleur-0912.css : trois variantes de pointes de couleur (09/12/2026), chargee apres la feuille de maquette
+   des pages /fr/jewish-lyon-tours/ et /fr/kosher-courchevel/. Choix par la classe du <body> : couleur-a | couleur-b | couleur-c
+   (posee par ?c=a|b|c, voir le petit script en tete de <body>). Sans classe, rien ne change.
+   On ne touche ni --or ni --or-l : ils pilotent aussi le panneau de menu noir, ou un accent sombre tomberait a 1,5:1.
+   L'accent vit dans --ac, utilise seulement sur fond blanc ou sable (contrastes mesures dans le rapport).
+   A discret : un brun pour tout le site, couleur seule.
+   B moyen : un accent par univers (bordeaux Lyon, vert Alpes) + repere de lecture rapide (chiffres, numeros, pictos fins).
+   C vivant : vert de la marque + bouton principal en accent, grands numeros, bonhomme du logo en repere de parcours. */
+
+body.couleur-a{--ac:#5B3A29}                       /* brun de la charte, 10,1:1 sur blanc, 8,7:1 sur sable */
+body.couleur-b.lm-b{--ac:#5E1E2B}                  /* bordeaux de Lyon (25/10), 12,4:1 sur blanc */
+body.couleur-b.ms-b{--ac:#2D5132}                  /* vert Mishpacha, 9,0:1 sur blanc */
+body.couleur-c{--ac:#2D5132}
+
+/* ---------- ce qu'ils partagent : l'accent prend la place de l'or brosse sur les petits elements ---------- */
+body[class*="couleur-"] .lm-etiq,
+body[class*="couleur-"] .lm-meta,
+body[class*="couleur-"] .lm-groupe,
+body[class*="couleur-"] .lm-guide cite b,
+body[class*="couleur-"] .lm-etapes li::before,
+body[class*="couleur-"] .ms-cacher h3,
+body[class*="couleur-"] .ms-chabbat-t,
+body[class*="couleur-"] .lm-faq .ms-auto summary{color:var(--ac)}
+body[class*="couleur-"] .lm-preuves li:first-child h3{color:var(--ac)}
+body[class*="couleur-"] .lm-meta span+span::before,
+body[class*="couleur-"] .lm-liste-faits li::before{background:var(--ac)}
+body[class*="couleur-"] .lm-lien{border-bottom-color:var(--ac)}
+body[class*="couleur-"] .lm-lien:hover,
+body[class*="couleur-"] .lm-liens a:hover strong{color:var(--ac)}
+body[class*="couleur-"] .lm-nav a[aria-current="true"]{border-bottom-color:var(--ac)}
+body[class*="couleur-"] .lm-faq .ms-pli a:not(.lm-btn){text-decoration-color:var(--ac)}
+/* chiffres cles : les prix prennent l'accent, c'est ce que l'oeil cherche */
+body[class*="couleur-"] .lm-prixligne b,
+body[class*="couleur-"] .lm-prix b,
+body[class*="couleur-"] .lm-grille-prix b{color:var(--ac)}
+/* un filet de 32 px au-dessus de chaque titre de section */
+body[class*="couleur-"] .lm-h2::before{content:"";display:block;width:32px;height:2px;margin-bottom:12px;background:var(--ac)}
+@media (min-width:900px){ body[class*="couleur-"] .lm-final .lm-h2::before{margin-inline:auto} }
+
+/* ---------- lecture en diagonale : la ligne de reperes (cachee en A) ---------- */
+.cx-r{display:none}
+body.couleur-b .cx-r,body.couleur-c .cx-r{display:block;padding-top:var(--s2);padding-bottom:0}
+.cx-reperes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 var(--s1);padding:var(--s2) 0;border-top:1px solid var(--filet);border-bottom:1px solid var(--filet)}
+.cx-reperes li{display:flex;flex-direction:column;gap:4px;min-width:0}
+.cx-reperes b{font:400 20px/1 var(--sans);letter-spacing:.01em;color:var(--ac);white-space:nowrap}
+.cx-reperes span{font-size:12px;line-height:1.3;color:var(--doux)}
+body.couleur-c .cx-reperes b{font-size:24px;font-weight:300}
+@media (min-width:900px){
+  .cx-reperes{gap:0 var(--s3)}
+  .cx-reperes b{font-size:26px}
+  body.couleur-c .cx-reperes b{font-size:32px}
+  .cx-reperes span{font-size:14px}
+}
+
+/* ---------- B et C : numero de visite (Lyon) et pictos fins devant les preuves ---------- */
+body.couleur-b.lm-b .lm-liste,body.couleur-c.lm-b .lm-liste{counter-reset:visite}
+body.couleur-b.lm-b .lm-carte .lm-meta::before,
+body.couleur-c.lm-b .lm-carte .lm-meta::before{counter-increment:visite;content:counter(visite,decimal-leading-zero);margin-right:10px;font-weight:500;letter-spacing:.1em}
+body.couleur-c.lm-b .lm-carte .lm-meta::before{flex-basis:100%;margin:0 0 2px;font:300 34px/1 var(--sans);letter-spacing:.02em}
+body.couleur-b .lm-preuves h3::before,
+body.couleur-c .lm-preuves h3::before{content:"";display:block;width:28px;height:28px;margin-bottom:8px;background:var(--ac);-webkit-mask:var(--cx-ico) center/contain no-repeat;mask:var(--cx-ico) center/contain no-repeat}
+body.couleur-b .lm-preuves li:nth-child(1) h3,body.couleur-c .lm-preuves li:nth-child(1) h3{--cx-ico:url(/img/ico/fin/seal-check.svg)}
+body.couleur-b .lm-preuves li:nth-child(2) h3,body.couleur-c .lm-preuves li:nth-child(2) h3{--cx-ico:url(/img/ico/fin/file-text.svg)}
+body.couleur-b .lm-preuves li:nth-child(3) h3,body.couleur-c .lm-preuves li:nth-child(3) h3{--cx-ico:url(/img/ico/fin/chef-hat.svg)}
+body.couleur-b .lm-preuves li:nth-child(4) h3,body.couleur-c .lm-preuves li:nth-child(4) h3{--cx-ico:url(/img/ico/fin/shield-check.svg)}
+body.couleur-b .lm-preuves h3,body.couleur-c .lm-preuves h3{color:var(--ink)}
+body.couleur-b .lm-preuves li:first-child h3,body.couleur-c .lm-preuves li:first-child h3{color:var(--ink)}
+body.couleur-b .lm-etapes li::before{font-size:28px}
+
+/* ---------- C : bouton principal en accent, grands numeros, bonhomme du logo, photo bord a bord ---------- */
+body.couleur-c #hero-cta,
+body.couleur-c .lm-barre .lm-btn,
+body.couleur-c .lm-final .lm-btn,
+body.couleur-c .lm-aside .lm-btn{background:var(--ac);border-color:var(--ac);color:#fff}
+body.couleur-c #hero-cta:hover,
+body.couleur-c .lm-barre .lm-btn:hover,
+body.couleur-c .lm-final .lm-btn:hover,
+body.couleur-c .lm-aside .lm-btn:hover{background:color-mix(in srgb,var(--ac),#000 22%)}
+body.couleur-c .lm-etapes li::before{font-size:40px;font-weight:300}
+body.couleur-c .lm-etapes li{grid-template-columns:48px minmax(0,1fr)}
+body.couleur-c .lm-nav a[aria-current="true"]{border-bottom-width:3px}
+body.couleur-c .lm-prixligne{border-top-color:var(--ac)}
+body.couleur-c .lm-prixligne b{font-size:34px}
+/* le hassid du logo (img/picto-hassid.svg), en accent, qui ferme la liste et ouvre l'appel final */
+body.couleur-c #visites::after,body.couleur-c #chalets::after,body.couleur-c .lm-final::before,body.couleur-c .ms-final-wa::before{content:"";display:block;width:36px;height:36px;margin:var(--s3) 0 0;background:var(--ac);-webkit-mask:url(/img/picto-hassid.svg) center/contain no-repeat;mask:url(/img/picto-hassid.svg) center/contain no-repeat}
+body.couleur-c .lm-final::before,body.couleur-c .ms-final-wa::before{margin:0 0 var(--s1)}
+@media (min-width:900px){ body.couleur-c .lm-final::before,body.couleur-c .ms-final-wa::before{margin-inline:auto} }
+/* la carte de tete deborde de la grille, bord a bord sur telephone */
+@media (max-width:699.98px){
+  body.couleur-c .lm-carte--phare .lm-carte-photo{width:calc(100% + 2 * var(--px));margin-inline:calc(-1 * var(--px));border-radius:0}
+}
