@@ -47,7 +47,7 @@ Une présence discrète auprès de votre groupe, seulement si vous la demandez.
 - **Par groupe**jamais par personne
 - **24 h**annulation gratuite
 
-## Cinq visites privées du *Visite juive à Lyon*
+## Cinq visites privées
 
 Votre groupe seul, en anglais, en français ou en espagnol. Prix pour l’ensemble du groupe.
 

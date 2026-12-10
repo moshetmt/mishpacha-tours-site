@@ -26,9 +26,9 @@
 <link rel="alternate" hreflang="es" href="https://mishpachatours.com/es/kosher-courchevel/">
 <link rel="alternate" hreflang="he" href="https://mishpachatours.com/he/kosher-courchevel/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Suez+One&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&amp;family=Suez+One&amp;display=swap">
 <link rel="stylesheet" href="/entete.css?v=1611">
-<link rel="stylesheet" href="/css/maquette-station-0812.css?v=1">
+<link rel="stylesheet" href="/css/maquette-station-0812.css?v=3">
 <link rel="stylesheet" href="/css/force-1012.css?v=1">
 <script src="/js/entete.js?v=1611" defer></script>
 <link rel="preload" as="image" media="(max-width:899.98px)" href="/img/force/cv-hero-m-720.webp" imagesrcset="/img/force/cv-hero-m-480.webp 480w, /img/force/cv-hero-m-720.webp 720w, /img/force/cv-hero-m-960.webp 960w, /img/force/cv-hero-m-1200.webp 1200w" imagesizes="100vw" fetchpriority="high">
@@ -129,10 +129,12 @@
 <li><h3>Un chef privé dans votre chalet</h3><p>Notre équipe casher rend la cuisine casher et le chef cuisine sur place. Tous les repas de la semaine sont réglés.</p></li>
 <li><h3>Ou des repas livrés en station</h3><p>Des repas chauds apportés à votre appartement ou à votre hôtel, à Courchevel 1850 et dans les villages. Prévenez-nous à l’avance.</p></li>
 <li><h3>Chabbat et fêtes, préparés</h3><p>Repas, challot et vin installés le vendredi avant l’allumage des bougies, rien n’est livré le Chabbat. Pour Hanouka, Pourim ou Pessah, dites-nous la fête de votre semaine.</p></li>
-<li><h3>Un minyan et un Sefer Torah</h3><p>Sur demande, quand les familles présentes le souhaitent. Donnez-nous vos dates et nous les réunissons.</p></li>
 <li class="ms-cacher"><div class="ms-cacher-l"><img src="/img/logo-bh-or-300.webp" alt="Beth Habad Grenoble-Alpes" width="300" height="240" loading="lazy"><div><h3>Cacher lamehadrin</h3><p>Certifié par le Beth Habad de Grenoble-Alpes, Rav Yehia Lahiany, sous l’autorité du réseau Chabad des Alpes. Service chomer Chabbat.</p></div></div></li>
-<li><h3>Un devis écrit, un seul interlocuteur</h3><p>Chalet, chef ou repas livrés, transferts, Chabbat, fêtes, minyan : une demande, un devis, du début à la fin.</p></li>
 </ul>
+<details class="lm-plus" open><summary>Minyan et devis écrit</summary><ul class="lm-preuves">
+<li><h3>Un minyan et un Sefer Torah</h3><p>Sur demande, quand les familles présentes le souhaitent. Donnez-nous vos dates et nous les réunissons.</p></li>
+<li><h3>Un devis écrit, un seul interlocuteur</h3><p>Chalet, chef ou repas livrés, transferts, Chabbat, fêtes, minyan : une demande, un devis, du début à la fin.</p></li>
+</ul></details>
 <div class="ms-chabbat" id="chabbat"><p class="ms-chabbat-t" id="ch-t">Chabbat à Courchevel</p><p class="ms-chabbat-h" id="ch-h">Horaires calculés pour Courchevel.</p></div>
 </section>
 </div>
@@ -151,6 +153,10 @@
 <section class="lm-corps lm-bloc" id="guide" aria-labelledby="t-guide">
 <h2 class="lm-h2" id="t-guide">Le guide de la station</h2>
 <div class="lm-faq">
+<details><summary>Courchevel en bref</summary><div class="ms-pli">
+<p>Courchevel 1850 se trouve à environ 1 850 m, dans Les 3 Vallées.</p>
+<p>La saison court du 4 décembre 2026 au 18 avril 2027. Nous organisons votre séjour casher : chef privé ou repas livrés, Chabbat, minyan et Sefer Torah, en un seul devis écrit.</p>
+</div></details>
 <details><summary>Le casher à Courchevel</summary><div class="ms-pli">
 <p><b>Chabad en hiver.</b> Des offices ont lieu à l’Hôtel Le Mont Charvin, 389 rue des Tovets, 73120 Courchevel, pendant la saison d’hiver.</p>
 <p><b>Programmes casher saisonniers.</b> Un hôtel cachérisé est un hôtel ordinaire rendu casher pour une ou deux semaines. Les noms d’hôtels et les dates changent chaque saison.</p>
@@ -233,7 +239,7 @@
 <script>
 (function(){
 var D=document;
-if(matchMedia('(min-width:900px)').matches)D.querySelectorAll('.pied details,.ms-auto').forEach(function(d){d.open=true});
+if(matchMedia('(min-width:900px)').matches)D.querySelectorAll('.pied details,.ms-auto,.lm-plus').forEach(function(d){d.open=true});
 /* barre du bas : visible quand le bouton du premier ecran sort de la vue */
 var cta=D.getElementById('hero-cta'),barre=D.getElementById('barre');
 if(cta&&barre&&'IntersectionObserver' in window){new IntersectionObserver(function(e){barre.classList.toggle('on',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)},{threshold:0}).observe(cta)}else if(barre){barre.classList.add('on')}
@@ -242,7 +248,7 @@ var liens={};D.querySelectorAll('.lm-nav a').forEach(function(a){liens[a.dataset
 var ids=['chalets','compris','guide','faq'];
 function maj(){var best=null,y=innerHeight*0.35;ids.forEach(function(id){var s=D.getElementById(id);if(!s||!s.getClientRects().length)return;if(s.getBoundingClientRect().top<=y)best=id});Object.keys(liens).forEach(function(k){if(k===best)liens[k].setAttribute('aria-current','true');else liens[k].removeAttribute('aria-current')})}
 addEventListener('scroll',maj,{passive:true});addEventListener('resize',maj);maj();
-/* Chabbat de la semaine (Hebcal, coordonnees de Courchevel) */
+/* Chabbat de la semaine (Hebcal, coordonnees de la station) */
 var B=D.getElementById('chabbat'),T=D.getElementById('ch-t'),H=D.getElementById('ch-h');
 if(B){
 var Z='Europe/Paris',U='https://www.hebcal.com/shabbat?cfg=json&latitude=45.4154&longitude=6.6364&tzid=Europe/Paris&M=on&lg=fr';

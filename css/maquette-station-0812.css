@@ -345,3 +345,47 @@ html body .mt-tete[data-habillage]{position:sticky;top:0;z-index:60}
 .ms-chalets .lm-carte .lm-btn{min-height:44px}
 .ms-chalets .lm-carte h3 a{display:flex;align-items:center;min-height:44px}
 @media (min-width:700px){ .ms-chalets .lm-carte h3 a{min-height:0;display:inline} }
+
+/* ===== Mishpacha 6 : gabarit station "force" (10/12/2026), propriétés logiques pour le miroir hébreu ===== */
+body.ms-b{--r-ext:4px;--r-pad:0px;--r-bord:0px;--r-int:max(calc(var(--r-ext) - var(--r-pad) - var(--r-bord)), calc(var(--r-ext) / 2))}
+/* coins emboites : une photo dans une carte ou un pli garde le centre du coin du conteneur */
+body.ms-b .lm-carte-photo,body.ms-b .lm-pont img{border-radius:var(--r-int)}
+body.ms-b .ms-pli{--r-pad:0px}
+html body.ms-b .lm-suite{margin-block:var(--s2) 0;padding-inline:var(--px)}
+html body.ms-b .lm-suite .lm-lien{display:inline-flex;align-items:center;min-height:44px}
+/* cartes d'offre (stations sans chalet) : texte lisible des le telephone, pleine largeur */
+html body.ms-b .lm-liste .lm-carte--offre{grid-column:1 / -1}
+html body.ms-b .lm-liste .lm-carte.lm-carte--offre .lm-carte-photo{aspect-ratio:4 / 3}
+html body.ms-b .lm-liste .lm-carte--offre .lm-desc{display:block}
+html body.ms-b .lm-liste .lm-carte--offre h3{font-size:16px}
+html body.ms-b .lm-liste .lm-carte--offre .lm-carte-corps,html body.ms-b .lm-liste .lm-carte--offre .lm-carte-bas{padding-inline:var(--px)}
+html body.ms-b .lm-liste .lm-carte--offre .lm-carte-bas{align-items:stretch}
+/* le meta (equipement) d'une carte reste en or, jamais en gris */
+html body.ms-b .lm-liste .lm-carte .lm-meta,html body.ms-b .lm-liste .lm-carte .lm-meta span{color:var(--or)}
+/* section noire plus courte sur telephone : photo-pont 16/9, marges et filets resserres */
+@media (max-width:699.98px){
+  html body.ms-b .lm-pont img{aspect-ratio:2 / 1}
+  html body.ms-b .lm-noir{padding-block:32px}
+  html body.ms-b .lm-noir .lm-preuves li{padding-block:10px}
+  html body.ms-b .lm-noir .lm-preuves p{font-size:15px;line-height:1.4}
+  html body.ms-b .lm-noir .ms-chabbat{padding-block:8px}
+  html body.ms-b .lm-noir .ms-cacher{margin-block-start:var(--s3)}
+}
+@media (min-width:700px){
+  html body.ms-b .lm-liste .lm-carte--offre{grid-column:auto}
+  html body.ms-b .lm-liste .lm-carte--offre .lm-carte-corps,html body.ms-b .lm-liste .lm-carte--offre .lm-carte-bas{padding-inline:0}
+}
+/* suite repliee de la section noire (minyan, devis ecrit) : lisible sur noir, ouverte sur ordinateur */
+html body.ms-b .lm-plus{margin-block-start:0;border-block-start:1px solid rgba(255,255,255,.18)}
+html body.ms-b .lm-plus summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;cursor:pointer;font:500 12px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--or-l);list-style:none}
+html body.ms-b .lm-plus summary::-webkit-details-marker{display:none}
+html body.ms-b .lm-plus summary::after{content:"+";font-size:20px;line-height:1;margin-inline-start:var(--s2)}
+html body.ms-b .lm-plus[open] summary::after{content:"\2212"}
+html body.ms-b .lm-plus .lm-preuves{margin-block-start:0}
+@media (min-width:900px){ html body.ms-b .lm-plus summary{pointer-events:none} html body.ms-b .lm-plus summary::after{display:none} }
+/* ordinateur : le bas de carte (prix + bouton) garde la meme hauteur d'une carte a l'autre, les boutons restent alignes */
+@media (min-width:700px){
+  html body.ms-b .lm-liste .lm-carte-bas{margin-block-start:auto;min-height:112px;justify-content:space-between}
+  html body.ms-b .lm-liste .lm-carte-bas a{min-height:48px;display:inline-flex;align-items:center;box-sizing:border-box}
+  html body.ms-b .lm-liste .lm-carte .lm-meta{min-height:4.3em}
+}
