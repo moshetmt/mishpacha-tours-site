@@ -1,0 +1,347 @@
+/* maquette-station-0812.css : maquette de la page /fr/kosher-courchevel/ (08/12/2026), chargee par cette seule page.
+   Ne charge ni styles.css, ni valora*.css, ni lv.css, ni wp-v3.css : un seul systeme (titre, carte, bouton).
+   Les primitives (jetons, boutons .lm-btn, titres .lm-h2, navigation .lm-nav, hero, cartes .lm-carte, preuves, etapes, questions,
+   barre du bas, cookies, pied) sont COPIEES A L'IDENTIQUE de maquette-lyon-0812.css (etat du 08/12 a 23 h) pour que les deux pages
+   se fusionnent en un fichier commun apres validation. Tout ce qui est propre a la station est en fin de fichier, scope par
+   body.ms-b ou .ms-*. Echelle d'espacements de l'etude du 08/12 (telephone 8 / 16 / 32 / 56 / 88, ordinateur 8 / 16 / 40 / 80 / 128). */
+
+:root{
+  --ink:#111111; --doux:#5F5F5F; --filet:#E6E6E6; --sable:#F3EEE7; --blanc:#FFFFFF;
+  --or:#7A6440; --or-l:#A88F5E;
+  --s1:8px; --s2:16px; --s3:32px; --s4:56px; --s5:88px;
+  --px:16px; --hh:64px; --nav:44px; --max:1200px; --rayon:4px;
+  --sans:'Jost','Futura','Century Gothic',system-ui,sans-serif;
+}
+@media (min-width:900px){ :root{ --s3:40px; --s4:80px; --s5:128px; --px:32px; --hh:72px } }
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + var(--nav) + 8px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--blanc);color:var(--ink);font:400 16px/1.55 var(--sans);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:2px}
+.lm-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* en-tete : fixe en haut, plein noir (pas de photo dessous). Le ב״ה de la page reste en haut a droite. */
+.mt-bh-page{position:absolute;top:4px;right:10px;z-index:70;color:#9A9A9A}
+
+/* panneau du menu (telephone) : deux groupes, comme Aman : ce que fait la page, puis le reste du site */
+.mt-panneau .lm-pan-t{margin:var(--s2) 0 0;padding:0 0 var(--s1);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#cfcac1;border-bottom:1px solid rgba(255,255,255,.16)}
+.mt-panneau nav a{font-size:18px;padding:11px 0;letter-spacing:.08em}
+.mt-panneau nav a[aria-current="page"]{color:#fff;box-shadow:inset 3px 0 0 var(--or-l);padding-left:12px}
+.mt-panneau nav a small{font-size:13px;margin-top:3px}
+.mt-ch-menu .mt-ch-prix{color:#cfcac1;font-size:12px;letter-spacing:.08em}
+
+/* ---------- boutons : un seul modele ---------- */
+.lm-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 20px;border:1px solid var(--ink);border-radius:var(--rayon);background:var(--ink);color:#fff;text-decoration:none;font:500 12px/1.2 var(--sans);letter-spacing:.18em;text-transform:uppercase;text-align:center;cursor:pointer}
+.lm-btn svg{width:18px;height:18px;flex:none;fill:currentColor}
+.lm-btn:hover{background:#2b2b2b}
+.lm-btn--ligne{background:#fff;color:var(--ink)}
+.lm-btn--ligne:hover{background:#f6f6f6}
+.lm-btn--plein{width:100%}
+.lm-lien{display:inline-flex;align-items:center;min-height:44px;font:500 12px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--or-l);align-self:flex-start}
+.lm-lien:hover{color:var(--or)}
+
+/* ---------- titres : un seul modele ---------- */
+.lm-h2{font:300 22px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.lm-sous{margin-top:var(--s1);color:var(--doux);font-size:15px;line-height:1.5;max-width:60ch}
+.lm-etiq{font:500 12px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--or)}
+@media (min-width:900px){ .lm-h2{font-size:28px} .lm-sous{font-size:16px} }
+
+/* ---------- navigation de la page (collante sous l'en-tete) ---------- */
+.lm-nav{position:sticky;top:var(--hh);z-index:40;background:rgba(255,255,255,.97);border-bottom:1px solid var(--filet);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.lm-nav ul{display:flex;max-width:var(--max);margin:0 auto;padding:0 var(--px)}
+.lm-nav li{flex:1 1 0}
+.lm-nav a{display:flex;align-items:center;justify-content:center;height:var(--nav);text-decoration:none;font:500 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--doux);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.lm-nav a[aria-current="true"]{color:var(--ink);border-bottom-color:var(--or-l)}
+@media (min-width:900px){ .lm-nav ul{justify-content:flex-start;gap:var(--s3)} .lm-nav li{flex:none} }
+
+/* ---------- premier ecran ---------- */
+.lm-hero{display:flex;flex-direction:column;background:var(--blanc)}
+.lm-hero-photo{position:relative;height:clamp(200px,31svh,300px);overflow:hidden;background:#d9d2c5}
+.lm-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.lm-hero-texte{display:flex;flex-direction:column;gap:var(--s2);padding:var(--s3) var(--px) var(--s1);margin-bottom:var(--cb-push,0px)}
+.lm-h1{font:300 26px/1.15 var(--sans);letter-spacing:.07em;text-transform:uppercase}
+.lm-h1-sous{font-size:16px;line-height:1.5;color:var(--ink);max-width:46ch}
+.lm-prixligne{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding-top:var(--s1);border-top:1px solid var(--filet)}
+.lm-prixligne b{font:400 28px/1 var(--sans);letter-spacing:.02em}
+.lm-prixligne span{font-size:14px;color:var(--doux)}
+.lm-hero-actions{display:flex;flex-direction:column;gap:var(--s1)}
+.lm-note{font-size:13px;color:var(--doux);line-height:1.4}
+@media (min-width:900px){
+  .lm-hero{flex-direction:row;min-height:min(460px,calc(100svh - var(--hh) - var(--nav)));align-items:stretch}
+  .lm-hero-texte{flex:0 0 50%;justify-content:center;padding:var(--s4) max(var(--px),calc((100vw - var(--max)) / 2)) var(--s4) max(var(--px),calc((100vw - var(--max)) / 2));padding-right:var(--s4);gap:var(--s2)}
+  .lm-hero-photo{flex:1 1 50%;height:auto;min-height:360px;order:2}
+  .lm-hero-photo img{object-position:50% 40%}
+  .lm-h1{font-size:40px;letter-spacing:.06em}
+  .lm-hero-actions{flex-direction:row;align-items:center;gap:var(--s2)}
+  .lm-hero-actions .lm-btn{min-width:280px}
+}
+
+/* ---------- corps ---------- */
+.lm-corps{max-width:var(--max);margin:0 auto;padding:0 var(--px)}
+.lm-bloc{padding-top:var(--s3);padding-bottom:var(--s3)}
+.lm-bande{background:var(--sable)}
+
+/* ---------- les cinq visites : une seule carte ---------- */
+.lm-liste{display:flex;flex-direction:column;margin-top:var(--s2)}
+.lm-carte{display:grid;grid-template-columns:112px minmax(0,1fr);gap:0 var(--s2);padding:var(--s2) 0;border-top:1px solid var(--filet);position:relative}
+.lm-carte:first-child{border-top:0}
+.lm-carte-photo{grid-row:1 / span 2;width:112px;height:100%;min-height:120px;overflow:hidden;border-radius:var(--rayon);background:#d9d2c5}
+.lm-carte-photo img{width:100%;height:100%;object-fit:cover}
+.lm-carte-corps{display:flex;flex-direction:column;gap:4px;min-width:0}
+.lm-carte h3{font:500 15px/1.25 var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.lm-carte h3 a{text-decoration:none}
+.lm-carte h3 a::after{content:"";position:absolute;inset:0;z-index:1}  /* toute la carte ouvre le detail */
+.lm-meta{display:flex;flex-wrap:wrap;gap:0 10px;font:500 12px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--or)}
+.lm-meta span+span::before{content:"";display:inline-block;width:3px;height:3px;margin:0 10px 2px 0;border-radius:50%;background:var(--or-l)}
+.lm-desc{font-size:14px;line-height:1.45;color:var(--doux)}
+.lm-carte-bas{grid-column:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s1) var(--s2);margin-top:var(--s1)}
+.lm-prix{font-size:14px;line-height:1.3}
+.lm-prix b{font:500 20px/1 var(--sans);letter-spacing:.02em;margin-right:4px}
+.lm-carte .lm-btn{position:relative;z-index:2;min-height:44px;padding:0 14px;letter-spacing:.14em}
+/* la carte de tete : photo en haut, pleine largeur */
+.lm-carte--phare{grid-template-columns:1fr;padding-top:0;border-top:0}
+.lm-carte--phare .lm-carte-photo{grid-row:auto;width:100%;height:auto;min-height:0;aspect-ratio:3 / 2;margin-bottom:var(--s2)}
+.lm-carte--phare .lm-carte-bas{grid-column:1}
+.lm-carte--phare h3{font-size:18px}
+.lm-carte--phare .lm-desc{font-size:15px;color:var(--ink)}
+.lm-carte--phare .lm-btn{min-height:48px;padding:0 20px}
+@media (min-width:700px){
+  .lm-liste{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--s3)}
+  .lm-carte--phare{grid-column:1 / -1;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0 var(--s3);padding-bottom:var(--s3)}
+  .lm-carte--phare .lm-carte-photo{grid-row:1 / span 2;aspect-ratio:4 / 3;margin-bottom:0}
+  .lm-carte--phare .lm-carte-corps{align-self:end}
+  .lm-carte--phare .lm-carte-bas{grid-column:2;align-self:start}
+  .lm-carte:nth-child(2){border-top:1px solid var(--filet)}
+  .lm-carte:nth-child(3){border-top:1px solid var(--filet)}
+}
+@media (min-width:1100px){
+  .lm-carte-photo{width:136px}
+  .lm-carte{grid-template-columns:136px minmax(0,1fr)}
+}
+
+/* ---------- pourquoi + guide ---------- */
+.lm-preuves{display:grid;grid-template-columns:1fr;gap:var(--s2) var(--s3);margin-top:var(--s2)}
+.lm-preuves li{padding:12px 0;border-top:1px solid var(--filet)}
+.lm-preuves h3{font:500 14px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.lm-preuves p{font-size:14px;line-height:1.5;color:var(--doux)}
+.lm-preuves li:first-child h3{color:var(--or)}
+.lm-guide{display:grid;grid-template-columns:1fr;gap:var(--s2);margin-top:var(--s3)}
+.lm-guide-photo{border-radius:var(--rayon);overflow:hidden;aspect-ratio:16 / 10;background:#d9d2c5}
+.lm-guide-photo img{width:100%;height:100%;object-fit:cover}
+.lm-guide blockquote{margin:0;display:flex;flex-direction:column;gap:var(--s1)}
+.lm-guide blockquote p{font-size:16px;line-height:1.55}
+.lm-guide cite{font-style:normal;font-size:13px;color:var(--doux);letter-spacing:.04em}
+.lm-guide cite b{display:block;font:500 12px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--or)}
+@media (min-width:700px){
+  .lm-preuves{grid-template-columns:1fr 1fr}
+  .lm-guide{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s3);align-items:center}
+}
+
+/* ---------- etapes ---------- */
+.lm-etapes{display:grid;grid-template-columns:1fr;gap:0;margin-top:var(--s2);counter-reset:e}
+.lm-etapes li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:0 var(--s2);padding:12px 0;border-top:1px solid var(--filet)}
+.lm-etapes li::before{counter-increment:e;content:counter(e);font:300 24px/1 var(--sans);color:var(--or)}
+.lm-etapes b{display:block;font:500 14px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+.lm-etapes p{font-size:14px;line-height:1.5;color:var(--doux)}
+@media (min-width:900px){ .lm-etapes{grid-template-columns:repeat(3,1fr);gap:var(--s3)} .lm-etapes li{align-content:start} }
+
+/* ---------- avant de venir : listes de liens ---------- */
+.lm-deux{display:grid;grid-template-columns:1fr;gap:var(--s3)}
+.lm-liens{display:flex;flex-direction:column;margin-top:var(--s1)}
+.lm-liens a{display:grid;grid-template-columns:minmax(0,1fr) 16px;column-gap:var(--s1);align-items:center;min-height:56px;padding:10px 0;border-bottom:1px solid var(--filet);text-decoration:none}
+.lm-liens a strong{display:block;font:500 14px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.lm-liens a span{display:block;font-size:13px;line-height:1.4;color:var(--doux)}
+.lm-liens a::after{content:"";grid-column:2;grid-row:1 / span 2;width:8px;height:8px;border-top:1px solid var(--ink);border-right:1px solid var(--ink);transform:rotate(45deg);justify-self:end}
+.lm-liens a:hover strong{color:var(--or)}
+.lm-groupe{font:500 12px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--or);margin-top:var(--s2)}
+@media (min-width:900px){ .lm-deux{grid-template-columns:1fr 1fr;gap:var(--s4)} }
+
+/* ---------- questions ---------- */
+.lm-faq{margin-top:var(--s1)}
+.lm-faq details{border-bottom:1px solid var(--filet)}
+.lm-faq summary{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);min-height:56px;padding:10px 0;cursor:pointer;list-style:none;font:500 15px/1.35 var(--sans);letter-spacing:.02em}
+.lm-faq summary::-webkit-details-marker{display:none}
+.lm-faq summary::after{content:"";flex:none;width:8px;height:8px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);transform:rotate(45deg);transition:transform .2s ease}
+.lm-faq details[open] summary::after{transform:rotate(-135deg)}
+.lm-faq details p{padding:0 0 var(--s2);font-size:15px;line-height:1.55;color:var(--doux);max-width:70ch}
+
+/* ---------- barre du bas (telephone) : un seul geste ---------- */
+.lm-barre{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;align-items:center;gap:var(--s2);padding:var(--s1) var(--px) calc(var(--s1) + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--filet);transform:translateY(110%);transition:transform .25s ease}
+.lm-barre.on{transform:none}
+.lm-barre-prix{display:flex;flex-direction:column;font-size:12px;line-height:1.2;color:var(--doux);white-space:nowrap}
+.lm-barre-prix b{font:500 20px/1.1 var(--sans);color:var(--ink)}
+.lm-barre .lm-btn{flex:1;min-height:48px}
+html.cb-on .lm-barre{display:none}
+@media (min-width:900px){ .lm-barre{display:none} }
+body{padding-bottom:0}
+@media (max-width:899.98px){ body.lm-b{padding-bottom:64px} }
+
+/* ---------- bandeau cookies (repris du site) ---------- */
+.cb{position:fixed;left:0;right:0;bottom:0;z-index:90;display:flex;align-items:center;gap:var(--s1) var(--s2);padding:12px var(--px) calc(12px + env(safe-area-inset-bottom));background:#fff;color:var(--ink);border-top:1px solid var(--filet);box-shadow:0 -6px 18px rgba(0,0,0,.06)}
+.cb[hidden]{display:none}
+.cb p{flex:1 1 auto;min-width:0;margin:0;font-size:12px;line-height:1.35}
+.cb a{color:var(--ink)}
+.cb-b{display:flex;gap:var(--s1);flex:none}
+.cb-b button{height:44px;min-height:44px;padding:0 12px;border:1px solid var(--ink);border-radius:var(--rayon);background:var(--ink);color:#fff;font:500 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.cb-b button+button{background:#fff;color:var(--ink)}
+@media (min-width:900px){ .cb{justify-content:center} .cb p{flex:0 1 auto;font-size:13px} .cb-b button{padding:0 18px;letter-spacing:.14em} }
+
+/* ---------- pied ---------- */
+.pied{background:#111;color:#fff;padding:var(--s3) var(--px) var(--s3);font-size:14px;line-height:1.5}
+.pied a{color:#fff}
+.pied .cols{max-width:var(--max);margin:0 auto}
+.pied details{border-bottom:1px solid rgba(255,255,255,.18)}
+.pied summary{display:flex;align-items:center;justify-content:space-between;min-height:44px;cursor:pointer;list-style:none;font:500 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase}
+.pied summary::-webkit-details-marker{display:none}
+.pied summary::after{content:"";width:7px;height:7px;border-right:1px solid #fff;border-bottom:1px solid #fff;transform:rotate(45deg);transition:transform .2s}
+.pied details[open] summary::after{transform:rotate(-135deg)}
+.pied details p{margin:0;padding:0 0 var(--s2);color:#d6d1c8;font-size:14px;line-height:1.7}
+.pied .logo-pied{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s1) 12px;max-width:var(--max);margin:var(--s3) auto 0}
+.pied .forme-pied{width:34px;height:auto;filter:invert(1)}
+.pied .mot{font:400 24px/1 'Suez One',serif}
+.pied .logo-pied small{flex-basis:100%;font:400 11px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#bdb8ae}
+.pied .legal{max-width:var(--max);margin:var(--s2) auto 0;font-size:12px;line-height:2.1;color:#bdb8ae}
+.pied .legal a{margin-right:14px;color:#d6d1c8;display:inline-block;min-height:24px}
+.pied .bandeau-pied{max-width:var(--max);margin:var(--s2) auto 0;display:flex;flex-wrap:wrap;gap:4px 16px;font:400 11px/1.4 var(--sans);letter-spacing:.2em;color:#bdb8ae}
+@media (min-width:900px){
+  .pied .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0 var(--s3)}
+  .pied details{border-bottom:0}
+  .pied summary{pointer-events:none;min-height:36px}
+  .pied summary::after{display:none}
+  .pied .pied-stations{grid-column:1 / -1}
+  .pied .pied-stations p{columns:4}
+}
+/* cibles tactiles de l'en-tete partage portees a 44 px sur cette page (entete.css les laisse a 40 px de large) */
+.mt-tete .mt-burger,.mt-tete .mt-langue summary{min-width:44px}
+.mt-tete .mt-logo{min-height:44px}
+
+/* =====================================================================================================================
+   PROPRE A LA PAGE STATION. Tout ce qui suit est scope par body.ms-b ou par une classe .ms-* : rien ne touche les
+   primitives ci-dessus, qui restent identiques a maquette-lyon-0812.css.
+   ===================================================================================================================== */
+
+/* en-tete : entete.css (html body .mt-tete[data-habillage]) le laisse statique ; ici il reste collant, la navigation de page se cale dessous */
+html body .mt-tete[data-habillage]{position:sticky;top:0;z-index:60}
+
+/* premier ecran */
+.ms-b .lm-h1 span{display:inline-block}
+.ms-b .lm-hero-photo img{object-position:50% 45%}
+@media (min-width:900px){
+  .ms-b .lm-hero-texte{padding-left:max(var(--px),calc((100vw - var(--max)) / 2 + var(--px)));padding-right:var(--s4)}
+}
+
+/* navigation de page : 4 entrees sur 390 px */
+.ms-b .lm-nav a{letter-spacing:.1em}
+@media (min-width:900px){ .ms-b .lm-nav a{letter-spacing:.14em} }
+
+/* ---------- les chalets : memes cartes que les visites (rangee sur telephone), photo en haut des 700 px ---------- */
+.ms-chalets .lm-carte{grid-template-columns:132px minmax(0,1fr);gap:0 14px}
+.ms-chalets .lm-carte-photo{width:132px;min-height:150px}
+.ms-chalets .lm-carte--phare{grid-template-columns:1fr}
+.ms-chalets .lm-carte--phare .lm-carte-photo{width:100%;min-height:0}
+.ms-chalets .lm-meta{display:block;letter-spacing:.1em}
+.ms-chalets .lm-meta span{display:inline;white-space:nowrap}
+.ms-chalets .lm-meta span+span::before{content:none}
+.ms-chalets .lm-prix--demande{color:var(--doux)}
+@media (min-width:700px){
+  .ms-chalets{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3) var(--s3)}
+  .ms-chalets .lm-carte,.ms-chalets .lm-carte--phare{grid-template-columns:1fr;grid-template-rows:auto 1fr auto;padding:0;border-top:0;gap:0}
+  .ms-chalets .lm-carte-photo,.ms-chalets .lm-carte--phare .lm-carte-photo{grid-row:auto;width:100%;height:auto;min-height:0;aspect-ratio:3 / 2;margin-bottom:var(--s2)}
+  .ms-chalets .lm-carte-corps{gap:6px}
+  .ms-chalets .lm-carte h3,.ms-chalets .lm-carte--phare h3{font-size:16px}
+  .ms-chalets .lm-carte--phare .lm-desc{font-size:14px;color:var(--doux)}
+  .ms-chalets .lm-carte-bas,.ms-chalets .lm-carte--phare .lm-carte-bas{grid-column:1;flex-direction:column;align-items:stretch;gap:var(--s1);margin-top:var(--s2);padding-top:var(--s2);border-top:1px solid var(--filet)}
+  .ms-chalets .lm-prix{min-height:24px;display:flex;align-items:baseline;gap:4px}
+  .ms-chalets .lm-prix b{margin-right:0}
+  .ms-chalets .lm-carte .lm-btn,.ms-chalets .lm-carte--phare .lm-btn{min-height:44px;padding:0 14px}
+}
+@media (min-width:1000px){ .ms-chalets{grid-template-columns:repeat(3,minmax(0,1fr))} }
+
+/* ---------- ce que nous organisons : meme liste que les preuves de Lyon, avec la ligne cacherout ---------- */
+.ms-b .lm-preuves{gap:0 var(--s3)}
+.ms-cacher h3{color:var(--or)}
+.ms-cacher-l{display:flex;align-items:flex-start;gap:var(--s2)}
+.ms-cacher-l img{flex:none;width:56px;height:auto;margin-top:2px}
+@media (min-width:700px){ .ms-b .lm-preuves{grid-template-columns:1fr 1fr} }
+@media (min-width:1000px){ .ms-b .lm-preuves{grid-template-columns:repeat(3,1fr)} }
+
+/* chabbat de la semaine : une ligne */
+.ms-chabbat{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px var(--s3);margin-top:var(--s2);padding:12px 0;border-top:1px solid var(--filet);border-bottom:1px solid var(--filet)}
+.ms-chabbat[hidden]{display:none}
+.ms-chabbat-t{font:500 12px/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--or)}
+.ms-chabbat-h{font-size:15px;line-height:1.4}
+.ms-chabbat-h b{font-weight:500}
+.ms-chabbat-h span{color:var(--doux)}
+
+/* ---------- guide et questions repliees : contenu des panneaux ---------- */
+.lm-faq .ms-pli{padding:0 0 var(--s2);max-width:70ch}
+.lm-faq .ms-pli > p{font-size:15px;line-height:1.55;color:var(--doux)}
+.lm-faq .ms-pli > p + p,.lm-faq .ms-pli > p + .ms-actions{margin-top:var(--s1)}
+.lm-faq .ms-pli b{font-weight:500;color:var(--ink)}
+.lm-faq .ms-pli a:not(.lm-btn){color:var(--ink);text-underline-offset:3px;text-decoration-color:var(--or-l)}
+.ms-actions{display:flex;flex-direction:column;gap:var(--s1);align-items:stretch}
+@media (min-width:700px){ .ms-actions{flex-direction:row;flex-wrap:wrap} }
+
+/* ---------- demande : formulaire court, dans la bande sable ---------- */
+.ms-final{display:flex;flex-direction:column;gap:var(--s2)}
+.ms-form{display:grid;grid-template-columns:1fr 1fr;gap:var(--s1) var(--s2)}
+.ms-form label{display:flex;flex-direction:column;gap:4px;font:500 12px/1.2 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--doux)}
+.ms-form input{height:48px;padding:0 12px;border:1px solid #c9c4bb;border-radius:var(--rayon);background:#fff;font:400 16px/1 var(--sans);color:var(--ink);min-width:0;width:100%}
+.ms-form .lm-btn,.ms-form small{grid-column:1 / -1}
+.ms-form small{font-size:13px;line-height:1.4;color:var(--doux)}
+.ms-final-wa{margin-top:var(--s2)}
+@media (min-width:900px){
+  .ms-final{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:var(--s4);align-items:start}
+  .ms-form{grid-template-columns:repeat(4,1fr)}
+  .ms-form .lm-btn{grid-column:1 / 3}
+  .ms-form small{grid-column:3 / -1;align-self:center}
+}
+
+/* ---------- autour : deux listes de liens, repliees sur telephone ---------- */
+.ms-b .lm-deux{display:grid;grid-template-columns:1fr;gap:0 var(--s4)}
+.ms-auto .lm-liens{margin-top:0;padding-bottom:var(--s1)}
+.ms-auto .lm-liens a{display:grid;grid-template-columns:minmax(0,1fr) 16px;column-gap:var(--s1);align-items:center;min-height:44px;padding:6px 0;border-bottom:0;border-top:1px solid var(--filet);font:500 14px/1.3 var(--sans);letter-spacing:.06em}
+.lm-faq .ms-auto summary{font:500 12px/1.2 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--or)}
+@media (min-width:900px){ .ms-b .lm-deux{grid-template-columns:1fr 1fr} .ms-auto summary{pointer-events:none} .ms-auto summary::after{display:none} }
+
+/* ---------- barre du bas ---------- */
+@media (max-width:899.98px){ body.ms-b{padding-bottom:64px} }
+.lm-barre-prix span{white-space:nowrap}
+
+/* ---------- pied : le pied d'origine de la page, restyle (colonnes, lockup Winter Prestige, mentions) ---------- */
+.ms-b .pied .cols{max-width:calc(var(--max) - 2 * var(--px))}
+.ms-b .pied .legal,.ms-b .pied .bandeau-pied{max-width:calc(var(--max) - 2 * var(--px))}
+.ms-b .pied details p a{display:flex;align-items:center;min-height:44px}
+@media (max-width:899.98px){ .ms-b .pied details p br{display:none} }
+.ms-b .pied .legal{line-height:1.4}
+.ms-b .pied .legal a{display:inline-block;padding:14px 0}
+@media (min-width:900px){
+  .ms-b .pied details p a{display:inline;min-height:0}
+  .ms-b .pied .legal a{padding:4px 0}
+  .ms-b .pied .pied-explore{grid-column:auto}
+}
+.ms-b footer.pied .logo-pied.wp-v3{display:block;max-width:calc(var(--max) - 2 * var(--px));margin:var(--s3) auto 0}
+.ms-b footer.pied .wp-lock{display:inline-flex;align-items:center;gap:16px;text-decoration:none}
+.ms-b footer.pied .wp-lock .wp-lock-fl{width:76px;height:76px;flex:none;filter:none}
+.ms-b footer.pied .wp-lock .wp-lock-col{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.ms-b footer.pied .wp-lock .wp-lock-mot{width:220px}
+.ms-b .wpb-m{display:block;aspect-ratio:1534/120;height:auto;-webkit-mask:url(/img/wp-mot-masque.png) center/100% 100% no-repeat;mask:url(/img/wp-mot-masque.png) center/100% 100% no-repeat;background:linear-gradient(105deg,transparent 40%,rgba(255,246,222,.95) 50%,transparent 60%) 120% 0/250% 100% no-repeat,linear-gradient(100deg,#8C7448 0%,#C2A874 30%,#E8D6A6 48%,#B0965F 66%,#8C7448 100%);animation:ms-wpb 7s ease-in-out 1.2s infinite}
+@keyframes ms-wpb{0%{background-position:120% 0,0 0}22%,100%{background-position:-20% 0,0 0}}
+@media (prefers-reduced-motion:reduce){ .ms-b .wpb-m{animation:none} }
+.ms-b footer.pied .wp-pw2{display:block;font:500 11px/1 var(--sans);text-transform:uppercase;letter-spacing:.15em;color:#C2A874;white-space:nowrap}
+.ms-b footer.pied .wp-pw2 b{font:400 1.25em/1 'Suez One',Georgia,serif;text-transform:none;letter-spacing:.01em;color:#fff}
+@media (min-width:900px){
+  .ms-b footer.pied .wp-lock .wp-lock-fl{width:96px;height:96px}
+  .ms-b footer.pied .wp-lock .wp-lock-mot{width:280px}
+  .ms-b footer.pied .wp-pw2{font-size:13px}
+}
+
+/* cibles tactiles : 44 px sur les boutons des cartes (telephone) */
+.ms-chalets .lm-carte .lm-btn{min-height:44px}
+.ms-chalets .lm-carte h3 a{display:flex;align-items:center;min-height:44px}
+@media (min-width:700px){ .ms-chalets .lm-carte h3 a{min-height:0;display:inline} }

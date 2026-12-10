@@ -1,0 +1,205 @@
+/* force-1012.css : « Louis Vuitton avec plus de force » (10/12/2026), chargee APRES maquette-station-0812.css (Courchevel, body.ms-b)
+   et maquette-lyon-0812.css (Lyon, body.lm-b). Trois leviers seulement : photos plus grandes, une section noire par page, texte plus epais.
+   Ne change ni l'ordre des blocs, ni les textes, ni entete.css. Proprietes logiques partout (miroir hebreu sans reecriture).
+   Echelle : sections 56 px (telephone) / 88 px (ordinateur), coins 4 px, coins emboites selon rules/design.md. */
+
+:root{
+  --doux:#3F3F3F;                 /* gris des seules notes et legendes (etait #5F5F5F) */
+  --bloc:56px;                    /* marge de section, identique en haut et en bas */
+  --gx:var(--px);                 /* bord gauche de la grille de 1200 px */
+  --cbh:80px;                     /* hauteur du bandeau cookies sur telephone (reserve dans le premier ecran) */
+  --noir:#111111;
+}
+@media (min-width:768px){ :root{ --hh:72px } }
+@media (min-width:900px){ :root{ --bloc:88px; --gx:max(var(--px),calc((100vw - var(--max)) / 2 + var(--px))) } }
+
+/* en-tete collant sur les deux pages (entete.css le laisse relatif) */
+html body .mt-tete[data-habillage]{position:sticky;top:0;z-index:60}
+
+/* =============================== 1. TEXTE =============================== */
+body{font-weight:400;color:#111}
+.lm-h1,.lm-h2{font-weight:400}
+.lm-h1{font-size:31px;line-height:1.12;letter-spacing:.05em}
+.lm-h2{font-size:26px;line-height:1.15;letter-spacing:.07em}
+@media (min-width:900px){ .lm-h1{font-size:48px;letter-spacing:.05em} .lm-h2{font-size:34px;letter-spacing:.06em} }
+.lm-sous{color:#111;font-size:16px;line-height:1.5}
+.lm-etiq,.lm-groupe{font-size:13px}
+.lm-btn{font-size:13px;letter-spacing:.14em}
+.lm-lien{font-size:13px;min-height:44px;border-bottom:0;text-decoration:underline;text-decoration-color:var(--or-l);text-decoration-thickness:1px;text-underline-offset:7px}
+.lm-lien:hover{text-decoration-color:var(--or)}
+.lm-meta{font-size:13px;letter-spacing:.1em;color:var(--or)}
+.lm-meta span,html body .lm-liste .lm-meta span{display:block;white-space:normal}
+.lm-meta span+span::before,.ms-chalets .lm-meta span+span::before{content:none;display:none}   /* le separateur n'ouvre plus une ligne */
+.lm-desc,.lm-preuves p,.lm-etapes p,.lm-faq details p,.lm-faq .ms-pli > p,.lm-liste-faits{color:#111}
+.lm-desc{font-size:15px;line-height:1.5}
+.lm-preuves p,.lm-etapes p{font-size:16px;line-height:1.5}
+.lm-faq details p,.lm-faq .ms-pli > p{font-size:16px;line-height:1.55}
+.lm-faq summary{font-size:16px;font-weight:500}
+.lm-liste-faits{font-size:15px}
+.lm-liens a span{font-size:13px;color:var(--doux)}
+.lm-grille-prix li{font-size:14px}
+.lm-etapes li::before{font-weight:400;font-size:28px}
+.lm-etapes b,.lm-preuves h3{font-size:15px}
+.lm-nav a{font-size:13px;letter-spacing:.03em;padding-inline:4px}
+.lm-nav li{flex:1 1 auto}
+@media (min-width:900px){ .lm-nav a{letter-spacing:.12em;padding-inline:0} .lm-nav li{flex:none} }
+.ms-form label{font-size:13px}
+.ms-chabbat-t{font-size:13px}
+.ms-chabbat-h{font-size:16px}
+.lm-guide cite{font-size:13px}
+.lm-guide blockquote p{font-size:16px}
+.lm-barre-prix{font-size:13px}
+.pied summary,.pied .legal,.pied .bandeau-pied,.pied .logo-pied small{font-size:13px}
+.ms-b footer.pied .wp-pw2{font-size:13px}
+.pied .cols,.pied .legal,.pied .bandeau-pied,.pied .logo-pied{max-width:calc(var(--max) - 2 * var(--px))}  /* meme bord que le corps, aussi cote Lyon */
+
+/* ===================== marges de section : 56 / 88, identiques haut et bas ===================== */
+.lm-bloc{padding-block:var(--bloc)}
+.lm-bloc + .lm-bloc{padding-top:0}                 /* deux sections blanches qui se suivent : une seule marge entre elles */
+.lm-bande > .lm-bloc{padding-block:var(--bloc)}
+
+/* =============================== 2. PREMIER ECRAN =============================== */
+.lm-hero{display:block;min-height:0;background:#fff}
+.lm-hero-photo{position:relative;display:block;flex:none;order:0;min-height:0;margin:0;border-radius:0;overflow:hidden;background:#d9d2c5;
+  height:clamp(300px,min(57svh,calc(100svh - var(--hh) - var(--nav) - var(--cbh) - 182px)),640px)}
+.lm-hero-photo picture{display:block;width:100%;height:100%}
+.lm-hero-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.lm-hero-photo::after{content:"";position:absolute;inset-inline:0;bottom:0;height:46%;pointer-events:none;
+  background:linear-gradient(to top,rgba(0,0,0,.86) 0%,rgba(0,0,0,.72) 42%,rgba(0,0,0,.34) 76%,rgba(0,0,0,0) 100%)}
+.lm-hero-titre{position:absolute;inset-inline:0;bottom:0;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:0 var(--px) 20px;color:#fff;text-align:start}
+.lm-hero-titre .lm-etiq,.lm-hero-titre .lm-h1{color:#fff;text-shadow:none}
+.lm-hero-titre .lm-etiq{font-weight:500;letter-spacing:.18em}
+.lm-hero-titre .lm-h1{max-width:20ch}
+.lm-hero-texte{display:flex;flex-direction:column;gap:8px;padding:12px var(--px) 0;margin-bottom:var(--cb-push,0px);flex:none}
+.lm-h1-sous{font-size:16px;line-height:1.45;color:#111;max-width:46ch}
+.lm-prixligne{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px;padding:0;border-top:0}
+.lm-prixligne b{font:500 28px/1.05 var(--sans);letter-spacing:.02em;color:#111}
+.lm-prixligne span{font-size:14px;line-height:1.35;color:var(--doux)}
+.lm-hero-actions{display:flex;flex-direction:column;gap:0;align-items:stretch}
+.lm-hero-actions .lm-btn{min-width:0;width:100%}
+.lm-note{font-size:13px;line-height:1.4;color:var(--doux);padding-bottom:0}
+@media (min-width:900px){
+  .lm-hero{min-height:0}
+  .lm-hero-photo{height:clamp(440px,60svh,700px)}
+  .lm-hero-photo::after{height:58%}
+  .lm-hero-titre{padding:0 var(--gx) 40px;gap:12px}
+  .lm-hero-titre .lm-h1{max-width:none}
+  .lm-hero-texte{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:var(--s4);row-gap:12px;align-items:center;padding:28px var(--gx) 0;margin-bottom:0}
+  .lm-h1-sous{grid-column:1;grid-row:1;font-size:18px;max-width:58ch}
+  .lm-prixligne{grid-column:1;grid-row:2;align-items:baseline;gap:0 16px}
+  .lm-prixligne b{font-size:32px}
+  .lm-prixligne span{font-size:15px}
+  .lm-hero-actions{grid-column:2;grid-row:1 / span 2;flex-direction:row;align-items:center;gap:var(--s3)}
+  .lm-hero-actions .lm-btn{width:auto;min-width:300px}
+  .lm-note{grid-column:1 / -1;grid-row:3;max-width:none}
+}
+
+/* =============================== 3. CARTES : grandes photos, grille produit =============================== */
+.lm-liste{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3) 2px;margin:var(--s3) calc(var(--px) * -1) 0;padding:0}
+html body .lm-liste .lm-carte{position:relative;display:flex;flex-direction:column;gap:0;padding:0;margin:0;border:0;grid-template-columns:none;min-width:0}
+html body .lm-liste .lm-carte-photo{grid-row:auto;display:block;width:100%;height:auto;min-height:0;aspect-ratio:4 / 5;margin:0;border-radius:0;overflow:hidden;background:#d9d2c5}
+html body .lm-liste .lm-carte-photo img{display:block;width:100%;height:100%;object-fit:cover}
+html body .lm-liste .lm-carte-corps{flex:1 1 auto;gap:4px;padding:12px 12px 0;min-width:0;align-self:auto}
+html body .lm-liste .lm-carte h3{font-size:13px;font-weight:500;letter-spacing:.08em;line-height:1.3}
+html body .lm-liste .lm-carte h3 a{display:block;min-height:0}
+html body .lm-liste .lm-carte h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+html body .lm-liste .lm-desc{display:none}
+html body .lm-liste .lm-carte-bas{grid-column:auto;display:flex;flex-direction:column;align-items:flex-start;gap:0;margin:0;padding:8px 12px 0;border:0}
+html body .lm-liste .lm-prix{font-size:14px;line-height:1.3;min-height:0;display:block}
+html body .lm-liste .lm-prix b{font:500 18px/1.2 var(--sans);margin-inline-end:4px}
+html body .lm-liste .lm-prix--demande{color:var(--doux)}
+html body .lm-liste .lm-carte .lm-lien{position:relative;z-index:2;align-self:flex-start;padding:0}
+html body .lm-liste .lm-carte .lm-btn{position:relative;z-index:2;align-self:stretch;min-height:48px;padding:0 20px}
+/* carte de tete et derniere carte : pleine largeur, bord a bord */
+html body .lm-liste .lm-carte--phare,html body .lm-liste .lm-carte--pleine{grid-column:1 / -1}
+html body .lm-liste .lm-carte--pleine .lm-carte-photo{aspect-ratio:4 / 3}
+html body .lm-liste .lm-carte--phare .lm-carte-corps,html body .lm-liste .lm-carte--pleine .lm-carte-corps{padding:var(--s2) var(--px) 0;gap:6px}
+html body .lm-liste .lm-carte--phare .lm-carte-bas,html body .lm-liste .lm-carte--pleine .lm-carte-bas{padding:var(--s1) var(--px) 0;gap:var(--s1)}
+html body .lm-liste .lm-carte--phare h3,html body .lm-liste .lm-carte--pleine h3{font-size:16px}
+html body .lm-liste .lm-carte--phare .lm-desc,html body .lm-liste .lm-carte--pleine .lm-desc{display:block}
+html body .lm-liste .lm-carte--phare .lm-carte-bas{align-items:stretch}
+@media (min-width:700px){
+  .lm-liste{margin-inline:0;gap:var(--s3) var(--s3)}
+  html body .lm-liste .lm-carte-photo{border-radius:var(--rayon)}
+  html body .lm-liste .lm-carte-corps{padding:var(--s2) 0 0;gap:6px}
+  html body .lm-liste .lm-carte-bas{padding:var(--s1) 0 0}
+  html body .lm-liste .lm-carte h3{font-size:15px;letter-spacing:.1em}
+  html body .lm-liste .lm-desc{display:block}
+  html body .lm-liste .lm-carte--phare,html body .lm-liste .lm-carte--pleine{grid-column:auto}
+  html body .lm-liste .lm-carte--pleine .lm-carte-photo{aspect-ratio:4 / 5}
+  html body .lm-liste .lm-carte--phare .lm-carte-corps,html body .lm-liste .lm-carte--pleine .lm-carte-corps{padding:var(--s2) 0 0}
+  html body .lm-liste .lm-carte--phare .lm-carte-bas,html body .lm-liste .lm-carte--pleine .lm-carte-bas{padding:var(--s1) 0 0}
+  html body .lm-liste .lm-carte--phare h3,html body .lm-liste .lm-carte--pleine h3{font-size:15px}
+  html body .lm-liste .lm-carte .lm-btn{align-self:flex-start;min-width:200px}
+}
+@media (min-width:1000px){ body.ms-b .lm-liste{grid-template-columns:repeat(3,minmax(0,1fr))} }
+/* Lyon : carte de tete pleine largeur de la colonne (3:2), les quatre autres en 2 x 2 (la colonne de droite porte l'encart des prix) */
+@media (min-width:700px){
+  body.lm-b .lm-liste .lm-carte--phare{grid-column:1 / -1}
+  body.lm-b .lm-liste .lm-carte--phare .lm-carte-photo{aspect-ratio:3 / 2}
+}
+
+/* =============================== 4. SECTION NOIRE =============================== */
+.lm-pont{display:block;margin:0;line-height:0;background:var(--noir)}
+.lm-pont picture{display:block}
+.lm-pont img{display:block;width:100%;height:auto;aspect-ratio:16 / 10;object-fit:cover}
+@media (min-width:900px){ .lm-pont img{aspect-ratio:21 / 9} }
+.lm-noir{background:var(--noir);color:#fff}
+.lm-noir .lm-h2,.lm-noir h3,.lm-noir p,.lm-noir b{color:#fff}
+.lm-noir .lm-etiq,.lm-noir .ms-chabbat-t,.lm-noir .ms-cacher h3,.lm-noir .lm-groupe{color:var(--or-l)}
+.lm-noir .lm-preuves li,.lm-noir .ms-chabbat{border-color:rgba(255,255,255,.18)}
+.lm-noir .lm-preuves li:first-child h3{color:#fff}
+.lm-noir .lm-preuves p{color:#fff}
+.lm-noir .ms-chabbat-h{color:#fff;font-size:16px}
+.lm-noir .ms-chabbat-h b{font-size:24px;font-weight:400;letter-spacing:.02em}
+.lm-noir .ms-chabbat-h span{color:#d6d1c8;font-size:14px}
+.ms-cacher-l{align-items:center}
+.ms-cacher-l img{width:64px}
+.lm-noir .lm-guide{margin-top:var(--s3);display:block}
+.lm-noir .lm-guide blockquote{max-width:62ch;gap:var(--s2)}
+.lm-noir .lm-guide blockquote p{font-size:22px;line-height:1.45;font-weight:400}
+.lm-noir .lm-guide blockquote p.lm-etiq{font-size:13px}
+.lm-noir .lm-guide cite{color:#d6d1c8}
+/* rythme : la bande de l'etape et la bande finale restent sable ; le noir ne touche que sa photo et la section suivante blanche ou sable */
+
+/* =============================== 6. DEFAUTS REGLES AU PASSAGE =============================== */
+/* bandeau cookies : sur telephone en bas pleine largeur, compact ; sur ordinateur petit encart a droite */
+.cb{padding:10px var(--px) calc(10px + env(safe-area-inset-bottom));gap:12px;box-shadow:none;border-top:1px solid var(--filet)}
+.cb p{font-size:13px;line-height:1.3}
+.cb-b{gap:8px}
+.cb-b button{font-size:13px;letter-spacing:.04em;padding:0 10px}
+@media (min-width:900px){
+  .cb{inset-inline:auto 16px;inset-block:auto 16px;width:360px;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:12px;padding:16px;border:1px solid #E6E6E6;border-radius:var(--rayon);box-shadow:none}
+  .cb p{flex:none;font-size:13px;line-height:1.4}
+  .cb-b{width:100%}
+  .cb-b button{flex:1 1 0;height:44px;min-height:44px;padding:0 8px;font-size:13px;letter-spacing:.1em}
+}
+/* le texte des cartes chalet reste en or ou noir (jamais de gris clair) */
+.lm-meta,.lm-etiq{color:var(--or)}
+.lm-noir .lm-etiq{color:var(--or-l)}
+.lm-hero-titre .lm-etiq{color:#fff}
+/* Lyon : encart des prix, titre sans style en ligne */
+#t-aside{font-size:22px}
+
+.ms-form input::placeholder{color:#595959;opacity:1}
+.ms-ch-i{display:block;font-style:normal}
+.ms-ch-i + .ms-ch-i{margin-top:4px}
+@media (min-width:700px){ .ms-ch-i{display:inline-block} .ms-ch-i + .ms-ch-i{margin-top:0;margin-inline-start:var(--s3)} }
+@media (max-width:699.98px){
+  html body .lm-liste .lm-carte:not(.lm-carte--phare):not(.lm-carte--pleine) .lm-prix b{display:block;margin-inline-end:0}
+}
+@media (min-width:700px){
+  html body.ms-b .lm-liste .lm-carte--phare .lm-carte-photo,html body.ms-b .lm-liste .lm-carte--pleine .lm-carte-photo{aspect-ratio:4 / 5;grid-row:auto;margin-bottom:0}
+  html body .lm-liste .lm-carte-bas{margin-top:auto}
+  html body.ms-b .lm-liste .lm-carte--phare .lm-carte-bas{grid-column:auto;border-top:0}
+}
+@media (max-width:699.98px){
+  html body.ms-b .lm-liste .lm-carte--phare .lm-carte-photo{aspect-ratio:4 / 5}
+}
+.lm-faq .ms-auto summary{font-size:13px}
+@media (max-width:699.98px){
+  html body .lm-liste .lm-carte h3 a{display:flex;align-items:center;min-height:44px}
+  .pied .legal a{padding-block:12px}
+}
+html body .lm-meta{display:block}
+@media (max-width:699.98px){ html body .lm-liste .lm-carte h3 a{align-items:flex-start;min-height:44px} }
