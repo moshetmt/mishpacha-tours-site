@@ -574,7 +574,7 @@ def page(slug, use_over=True):
     if cfg.get('en_bref', True) and en_bref:
         det.append('<details><summary>%s</summary><div class="ms-pli">\n%s\n</div></details>' % (esc_keep(cfg['en_bref_titre']), '\n'.join('<p>%s</p>' % esc_keep(x) for x in en_bref)))
     cs = d['casher']
-    ps = ['<p>%s</p>' % x for x in cs['intro'] if re.sub(r'<[^>]+>|\s', '', x)] + p_pairs(cs['lis'])
+    ps = ['<p>%s</p>' % (('Sources : ' + x) if x.lstrip().startswith('<a ') and len(re.sub(r'<[^>]+>', '', x)) < 80 else x) for x in cs['intro'] if re.sub(r'<[^>]+>|\s', '', x)] + p_pairs(cs['lis'])
     ps += ['<p>%s</p>' % x for x in cfg.get('sources_p', [])]
     det.append('<details><summary>Le casher %s</summary><div class="ms-pli">\n%s\n</div></details>' % (esc_keep(re.sub(r'^Casher ', '', cs['h2'])), '\n'.join(ps)))
     for ex in d['extras']:

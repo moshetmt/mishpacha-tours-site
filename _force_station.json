@@ -2,143 +2,483 @@
   "source_commit": "b57f35b7882b7552cc76d877ac46c9a6548186bb",
   "source_rel": "clients/mishpacha-tours/03-website/site-v5/fr/kosher-{slug}/index.html",
   "chalets": {
-    "flocon-dore":       {"img": "cv-c1", "alt": "Le chalet Flocon Doré à Courchevel : le bassin chauffé et sa cascade"},
-    "aurore-boreale":    {"img": "cv-c2", "alt": "Le chalet Aurore Boréale à Courchevel, façade de pierre et piscine sous la neige"},
-    "renard-argente":    {"img": "cv-c3", "alt": "Le chalet Renard Argenté à Courchevel sous la neige"},
-    "mont-d-or":         {"img": "cv-c4", "alt": "Le chalet Mont d'Or à Courchevel 1850 sous la neige"},
-    "velours":           {"img": "cv-c5", "alt": "Le chalet Velours, à Courchevel 1850, vu d’en haut sous la neige"},
-    "imperial":          {"img": "cv-c6", "alt": "La piscine intérieure chauffée du chalet Impérial, à Courchevel 1850"},
-    "loup-blanc":        {"img": "c-loup-blanc", "alt": "Le chalet Loup Blanc près de Megève : façade de pierre sous la neige, face au Mont Blanc"},
-    "crystal":           {"img": "c-crystal", "img_pleine": "c-crystal-w", "alt": "Le chalet Crystal à Saint-Gervais Mont-Blanc au crépuscule"},
-    "belle-etoile":      {"img": "c-belle-etoile", "alt": "Le chalet Belle Étoile à Val Thorens, bois et neige"},
-    "aigle-royal":       {"img": "c-aigle-royal", "img_pleine": "c-aigle-royal-w", "alt": "Le chalet Aigle Royal aux Ménuires sous la neige"},
-    "king-david":        {"img": "c-king-david", "alt": "Le chalet King David aux Deux Alpes, balcons de bois sous la neige"},
-    "rochebrune":        {"img": "c-rochebrune", "alt": "Le chalet Rochebrune aux Deux Alpes sous la neige"},
-    "neige-eternelle":   {"img": "c-neige-eternelle", "alt": "Le chalet Neige Éternelle aux Deux Alpes, de jour"},
-    "althea":            {"img": "c-althea", "alt": "Le chalet Althéa aux Houches, dans la vallée de Chamonix, face aux montagnes enneigées"},
-    "service-chef":      {"img": "o-chef", "alt": "La cuisine d'un chalet des Alpes, où le chef cuisine sur place"},
-    "service-repas":     {"img": "o-repas", "alt": "Une table dressée dans un chalet des Alpes, face aux pistes"},
-    "service-sur-mesure": {"img": "o-sur-mesure", "alt": "Un chalet des Alpes sous la neige, avec son balcon de bois"}
+    "flocon-dore": {
+      "img": "cv-c1",
+      "alt": "Le chalet Flocon Doré à Courchevel : le bassin chauffé et sa cascade"
+    },
+    "aurore-boreale": {
+      "img": "cv-c2",
+      "alt": "Le chalet Aurore Boréale à Courchevel, façade de pierre et piscine sous la neige"
+    },
+    "renard-argente": {
+      "img": "cv-c3",
+      "alt": "Le chalet Renard Argenté à Courchevel sous la neige"
+    },
+    "mont-d-or": {
+      "img": "cv-c4",
+      "alt": "Le chalet Mont d'Or à Courchevel 1850 sous la neige"
+    },
+    "velours": {
+      "img": "cv-c5",
+      "alt": "Le chalet Velours, à Courchevel 1850, vu d’en haut sous la neige"
+    },
+    "imperial": {
+      "img": "cv-c6",
+      "alt": "La piscine intérieure chauffée du chalet Impérial, à Courchevel 1850"
+    },
+    "loup-blanc": {
+      "img": "c-loup-blanc",
+      "alt": "Le chalet Loup Blanc près de Megève : façade de pierre sous la neige, face au Mont Blanc"
+    },
+    "crystal": {
+      "img": "c-crystal",
+      "img_pleine": "c-crystal-w",
+      "alt": "Le chalet Crystal à Saint-Gervais Mont-Blanc au crépuscule"
+    },
+    "belle-etoile": {
+      "img": "c-belle-etoile",
+      "alt": "Le chalet Belle Étoile à Val Thorens, bois et neige"
+    },
+    "aigle-royal": {
+      "img": "c-aigle-royal",
+      "img_pleine": "c-aigle-royal-w",
+      "alt": "Le chalet Aigle Royal aux Ménuires sous la neige"
+    },
+    "king-david": {
+      "img": "c-king-david",
+      "alt": "Le chalet King David aux Deux Alpes, balcons de bois sous la neige"
+    },
+    "rochebrune": {
+      "img": "c-rochebrune",
+      "alt": "Le chalet Rochebrune aux Deux Alpes sous la neige"
+    },
+    "neige-eternelle": {
+      "img": "c-neige-eternelle",
+      "alt": "Le chalet Neige Éternelle aux Deux Alpes, de jour"
+    },
+    "althea": {
+      "img": "c-althea",
+      "alt": "Le chalet Althéa aux Houches, dans la vallée de Chamonix, face aux montagnes enneigées"
+    },
+    "service-chef": {
+      "img": "o-chef",
+      "alt": "La cuisine d'un chalet des Alpes, où le chef cuisine sur place"
+    },
+    "service-repas": {
+      "img": "o-repas",
+      "alt": "Une table dressée dans un chalet des Alpes, face aux pistes"
+    },
+    "service-sur-mesure": {
+      "img": "o-sur-mesure",
+      "alt": "Un chalet des Alpes sous la neige, avec son balcon de bois"
+    }
   },
   "stations": {
     "courchevel": {
-      "variante": "chalets", "ville": "Courchevel",
+      "variante": "chalets",
+      "ville": "Courchevel",
       "etiq": "Courchevel 1850 · Les 3 Vallées",
       "saison": "Saison du 4 décembre 2026 au 18 avril 2027.",
-      "hero": {"m": "cv-hero-m", "d": "cv-hero-d", "alt": "Le chalet Flocon Doré à Courchevel, sous la neige"},
+      "hero": {
+        "m": "cv-hero-m",
+        "d": "cv-hero-d",
+        "alt": "Le chalet Flocon Doré à Courchevel, sous la neige"
+      },
       "hero_lien": "Voir les chalets",
-      "nav_ids": ["chalets", "compris", "guide", "faq"], "nav_labels": ["Chalets", "Compris", "La station", "Questions"],
-      "pont": {"m": "cv-pont-m", "d": "cv-pont-d", "alt": "La salle à manger du chalet Impérial, table dressée face aux montagnes"},
+      "nav_ids": [
+        "chalets",
+        "compris",
+        "guide",
+        "faq"
+      ],
+      "nav_labels": [
+        "Chalets",
+        "Compris",
+        "La station",
+        "Questions"
+      ],
+      "pont": {
+        "m": "cv-pont-m",
+        "d": "cv-pont-d",
+        "alt": "La salle à manger du chalet Impérial, table dressée face aux montagnes"
+      },
       "en_bref_titre": "Courchevel en bref",
       "cartes": [
-        {"chalet": "flocon-dore", "meta": ["5 chambres en suite", "10 à 14 personnes"], "desc": "Deux piscines chauffées, dedans et dehors. Navette privée vers les pistes."},
-        {"chalet": "aurore-boreale", "meta": ["3 + 1 suites", "6 à 8 personnes"], "desc": "Piscine chauffée, hammam, bain à remous. À 400 m des pistes."},
-        {"chalet": "renard-argente", "meta": ["2 suites", "2 à 6 personnes"], "desc": "Bain nordique chauffé à 40 °C. À 400 m des pistes."},
-        {"chalet": "mont-d-or", "meta": ["5 chambres", "Jusqu'à 10 personnes"], "desc": "Jacuzzi et hammam. Près des remontées."},
-        {"chalet": "velours", "meta": ["5 chambres", "Jusqu'à 10 personnes"], "desc": "Hammam et cheminées. Près des pistes."},
-        {"chalet": "imperial", "meta": ["6 chambres", "Jusqu'à 12 personnes"], "desc": "Piscine intérieure chauffée. Cinéma et spa."}
+        {
+          "chalet": "flocon-dore",
+          "meta": [
+            "5 chambres en suite",
+            "10 à 14 personnes"
+          ],
+          "desc": "Deux piscines chauffées, dedans et dehors. Navette privée vers les pistes."
+        },
+        {
+          "chalet": "aurore-boreale",
+          "meta": [
+            "3 + 1 suites",
+            "6 à 8 personnes"
+          ],
+          "desc": "Piscine chauffée, hammam, bain à remous. À 400 m des pistes."
+        },
+        {
+          "chalet": "renard-argente",
+          "meta": [
+            "2 suites",
+            "2 à 6 personnes"
+          ],
+          "desc": "Bain nordique chauffé à 40 °C. À 400 m des pistes."
+        },
+        {
+          "chalet": "mont-d-or",
+          "meta": [
+            "5 chambres",
+            "Jusqu'à 10 personnes"
+          ],
+          "desc": "Jacuzzi et hammam. Près des remontées."
+        },
+        {
+          "chalet": "velours",
+          "meta": [
+            "5 chambres",
+            "Jusqu'à 10 personnes"
+          ],
+          "desc": "Hammam et cheminées. Près des pistes."
+        },
+        {
+          "chalet": "imperial",
+          "meta": [
+            "6 chambres",
+            "Jusqu'à 12 personnes"
+          ],
+          "desc": "Piscine intérieure chauffée. Cinéma et spa."
+        }
       ],
       "surcharge": {
         "compris": [
-          ["Un chef privé dans votre chalet", "Notre équipe casher rend la cuisine casher et le chef cuisine sur place. Tous les repas de la semaine sont réglés."],
-          ["Ou des repas livrés en station", "Des repas chauds apportés à votre appartement ou à votre hôtel, à Courchevel 1850 et dans les villages. Prévenez-nous à l’avance."],
-          ["Chabbat et fêtes, préparés", "Repas, challot et vin installés le vendredi avant l’allumage des bougies, rien n’est livré le Chabbat. Pour Hanouka, Pourim ou Pessah, dites-nous la fête de votre semaine."],
-          ["Un minyan et un Sefer Torah", "Sur demande, quand les familles présentes le souhaitent. Donnez-nous vos dates et nous les réunissons."],
-          ["Un devis écrit, un seul interlocuteur", "Chalet, chef ou repas livrés, transferts, Chabbat, fêtes, minyan : une demande, un devis, du début à la fin."]
+          [
+            "Un chef privé dans votre chalet",
+            "Notre équipe casher rend la cuisine casher et le chef cuisine sur place. Tous les repas de la semaine sont réglés."
+          ],
+          [
+            "Ou des repas livrés en station",
+            "Des repas chauds apportés à votre appartement ou à votre hôtel, à Courchevel 1850 et dans les villages. Prévenez-nous à l’avance."
+          ],
+          [
+            "Chabbat et fêtes, préparés",
+            "Repas, challot et vin installés le vendredi avant l’allumage des bougies, rien n’est livré le Chabbat. Pour Hanouka, Pourim ou Pessah, dites-nous la fête de votre semaine."
+          ],
+          [
+            "Un minyan et un Sefer Torah",
+            "Sur demande, quand les familles présentes le souhaitent. Donnez-nous vos dates et nous les réunissons."
+          ],
+          [
+            "Un devis écrit, un seul interlocuteur",
+            "Chalet, chef ou repas livrés, transferts, Chabbat, fêtes, minyan : une demande, un devis, du début à la fin."
+          ]
         ],
-        "cacher": {"h3": "Cacher lamehadrin", "p": "Certifié par le Beth Habad de Grenoble-Alpes, Rav Yehia Lahiany, sous l’autorité du réseau Chabad des Alpes. Service chomer Chabbat."}
+        "cacher": {
+          "h3": "Cacher lamehadrin",
+          "p": "Certifié par le Beth Habad de Grenoble-Alpes, Rav Yehia Lahiany, sous l’autorité du réseau Chabad des Alpes. Service chomer Chabbat."
+        }
       },
       "remplacements": [
-        ["Dates, nombre de personnes, lieu de votre séjour à Courchevel, et ce qu’il vous faut : un chef, des repas livrés, Shabbat, une fête, un minyan. Par WhatsApp ou avec le formulaire ci-dessous.", "Dates, nombre de personnes, et ce qu’il vous faut : un chef, des repas livrés, Chabbat, une fête, un minyan. Par WhatsApp ou avec le formulaire plus bas."],
-        ["Le jour même, nous vérifions avec notre équipe dans les Alpes ce qui est possible pour vos dates à Courchevel. Un seul interlocuteur du début à la fin.", "Nous vérifions avec notre équipe dans les Alpes ce qui est possible pour vos dates à Courchevel."],
-        ["Vous recevez un devis écrit avant de vous engager.</p></div></li>", "Un devis écrit avant de vous engager.</p></div></li>"],
-        ["cette semaine-là. Donnez-nous vos dates et nous les réunissons, avec un Sefer Torah.</p>\n<p>Prières de Shabbat et de semaine avec le Beth Habad des Alpes : indiquez-leur vos dates.</p>\n<p>Des repas casher livrés à votre hébergement en station, commandés auprès du Beth Habad des Alpes. Indiquez-leur vos dates et le nombre de personnes.</p>", "cette semaine-là. Prières de Chabbat et de semaine avec le Beth Habad des Alpes : indiquez-leur vos dates.</p>\n<p>Des repas casher livrés à votre hébergement en station peuvent aussi être commandés auprès du Beth Habad des Alpes.</p>"],
-        ["WhatsApp le jour même.</p></div>\n<div class=\"ms-final-f\">", "WhatsApp dans la journée.</p></div>\n<div class=\"ms-final-f\">"],
-        ["une proposition chiffrée sur WhatsApp le jour même. Jamais pendant Chabbat.</small>", "une proposition chiffrée sur WhatsApp. Jamais pendant Chabbat.</small>"],
-        [">Pessah dans les Alpes, chalet privé et cuisine cachérisée</a>", ">Pessah dans les Alpes</a>"]
+        [
+          "Dates, nombre de personnes, lieu de votre séjour à Courchevel, et ce qu’il vous faut : un chef, des repas livrés, Shabbat, une fête, un minyan. Par WhatsApp ou avec le formulaire ci-dessous.",
+          "Dates, nombre de personnes, et ce qu’il vous faut : un chef, des repas livrés, Chabbat, une fête, un minyan. Par WhatsApp ou avec le formulaire plus bas."
+        ],
+        [
+          "Le jour même, nous vérifions avec notre équipe dans les Alpes ce qui est possible pour vos dates à Courchevel. Un seul interlocuteur du début à la fin.",
+          "Nous vérifions avec notre équipe dans les Alpes ce qui est possible pour vos dates à Courchevel."
+        ],
+        [
+          "Vous recevez un devis écrit avant de vous engager.</p></div></li>",
+          "Un devis écrit avant de vous engager.</p></div></li>"
+        ],
+        [
+          "cette semaine-là. Donnez-nous vos dates et nous les réunissons, avec un Sefer Torah.</p>\n<p>Prières de Shabbat et de semaine avec le Beth Habad des Alpes : indiquez-leur vos dates.</p>\n<p>Des repas casher livrés à votre hébergement en station, commandés auprès du Beth Habad des Alpes. Indiquez-leur vos dates et le nombre de personnes.</p>",
+          "cette semaine-là. Prières de Chabbat et de semaine avec le Beth Habad des Alpes : indiquez-leur vos dates.</p>\n<p>Des repas casher livrés à votre hébergement en station peuvent aussi être commandés auprès du Beth Habad des Alpes.</p>"
+        ],
+        [
+          "WhatsApp le jour même.</p></div>\n<div class=\"ms-final-f\">",
+          "WhatsApp dans la journée.</p></div>\n<div class=\"ms-final-f\">"
+        ],
+        [
+          "une proposition chiffrée sur WhatsApp le jour même. Jamais pendant Chabbat.</small>",
+          "une proposition chiffrée sur WhatsApp. Jamais pendant Chabbat.</small>"
+        ],
+        [
+          ">Pessah dans les Alpes, chalet privé et cuisine cachérisée</a>",
+          ">Pessah dans les Alpes</a>"
+        ]
       ]
     },
     "megeve": {
-      "variante": "chalets", "ville": "Megève",
+      "variante": "chalets",
+      "ville": "Megève",
       "etiq": "Megève · 445 km de pistes reliées",
       "saison": "Domaine skiable ouvert du 19 décembre 2026 au 4 avril 2027.",
-      "hero": {"m": "s-megeve-hero-m", "d": "s-megeve-hero-d", "alt": "Le front de neige de Megève : pistes, télécabine et hôtels de bois"},
+      "hero": {
+        "m": "s-megeve-hero-m",
+        "d": "s-megeve-hero-d",
+        "alt": "Le front de neige de Megève : pistes, télécabine et hôtels de bois"
+      },
       "hero_lien": "Voir les chalets",
-      "nav_ids": ["chalets", "compris", "guide", "faq"], "nav_labels": ["Chalets", "Compris", "La station", "Questions"],
-      "pont": {"m": "s-megeve-pont-m", "d": "s-megeve-pont-d", "alt": "La salle à manger du chalet Crystal : parquet clair, table dressée et baies sur les montagnes"},
+      "nav_ids": [
+        "chalets",
+        "compris",
+        "guide",
+        "faq"
+      ],
+      "nav_labels": [
+        "Chalets",
+        "Compris",
+        "La station",
+        "Questions"
+      ],
+      "pont": {
+        "m": "s-megeve-pont-m",
+        "d": "s-megeve-pont-d",
+        "alt": "La salle à manger du chalet Crystal : parquet clair, table dressée et baies sur les montagnes"
+      },
       "en_bref_titre": "Megève en bref",
-      "cartes": [{"chalet": "loup-blanc"}, {"chalet": "crystal"}]
+      "cartes": [
+        {
+          "chalet": "loup-blanc"
+        },
+        {
+          "chalet": "crystal"
+        }
+      ]
     },
     "val-thorens": {
-      "variante": "chalets", "ville": "Val Thorens",
+      "variante": "chalets",
+      "ville": "Val Thorens",
       "etiq": "Val Thorens · la plus haute d’Europe",
       "saison": "Saison du 21 novembre 2026 au 2 mai 2027.",
-      "hero": {"m": "s-val-thorens-hero-m", "d": "s-val-thorens-hero-d", "alt": "Val Thorens sous la neige : le village au pied des pistes, face aux sommets"},
+      "hero": {
+        "m": "s-val-thorens-hero-m",
+        "d": "s-val-thorens-hero-d",
+        "alt": "Val Thorens sous la neige : le village au pied des pistes, face aux sommets"
+      },
       "hero_lien": "Voir les chalets",
-      "nav_ids": ["chalets", "compris", "guide", "faq"], "nav_labels": ["Chalets", "Compris", "La station", "Questions"],
-      "pont": {"m": "s-val-thorens-pont-m", "d": "s-val-thorens-pont-d", "alt": "La table dressée du chalet Belle Étoile, à Val Thorens"},
+      "nav_ids": [
+        "chalets",
+        "compris",
+        "guide",
+        "faq"
+      ],
+      "nav_labels": [
+        "Chalets",
+        "Compris",
+        "La station",
+        "Questions"
+      ],
+      "pont": {
+        "m": "s-val-thorens-pont-m",
+        "d": "s-val-thorens-pont-d",
+        "alt": "La table dressée du chalet Belle Étoile, à Val Thorens"
+      },
       "en_bref_titre": "Val Thorens en bref",
-      "cartes": [{"chalet": "belle-etoile"}, {"chalet": "aigle-royal"}]
+      "cartes": [
+        {
+          "chalet": "belle-etoile"
+        },
+        {
+          "chalet": "aigle-royal"
+        }
+      ]
     },
     "les-deux-alpes": {
-      "variante": "chalets", "ville": "Les Deux Alpes", "ville_a": "aux Deux Alpes", "autour_de": "des Deux Alpes", "surcharge": {"chalets_h2": "Nos chalets aux Deux Alpes"}, "remplacements": [["Skiez à Les Deux Alpes le jour", "Skiez aux Deux Alpes le jour"]],
+      "variante": "chalets",
+      "ville": "Les Deux Alpes",
+      "ville_a": "aux Deux Alpes",
+      "autour_de": "des Deux Alpes",
+      "surcharge": {
+        "chalets_h2": "Nos chalets aux Deux Alpes"
+      },
+      "remplacements": [
+        [
+          "Skiez à Les Deux Alpes le jour",
+          "Skiez aux Deux Alpes le jour"
+        ]
+      ],
       "etiq": "Les Deux Alpes · station du glacier",
       "saison": null,
-      "hero": {"m": "s-les-deux-alpes-hero-m", "d": "s-les-deux-alpes-hero-d", "alt": "Les pistes des Deux Alpes vues d'un balcon de chalet, sous la neige"},
+      "hero": {
+        "m": "s-les-deux-alpes-hero-m",
+        "d": "s-les-deux-alpes-hero-d",
+        "alt": "Les pistes des Deux Alpes vues d'un balcon de chalet, sous la neige"
+      },
       "hero_lien": "Voir les chalets",
-      "nav_ids": ["chalets", "compris", "guide", "faq"], "nav_labels": ["Chalets", "Compris", "La station", "Questions"],
-      "pont": {"m": "s-les-deux-alpes-pont-m", "d": "s-les-deux-alpes-pont-d", "alt": "La grande salle à manger du chalet King David : longue table, chaises bleues et bibliothèque"},
+      "nav_ids": [
+        "chalets",
+        "compris",
+        "guide",
+        "faq"
+      ],
+      "nav_labels": [
+        "Chalets",
+        "Compris",
+        "La station",
+        "Questions"
+      ],
+      "pont": {
+        "m": "s-les-deux-alpes-pont-m",
+        "d": "s-les-deux-alpes-pont-d",
+        "alt": "La grande salle à manger du chalet King David : longue table, chaises bleues et bibliothèque"
+      },
       "en_bref_titre": "Les Deux Alpes en bref",
-      "cartes": [{"chalet": "king-david"}, {"chalet": "rochebrune"}, {"chalet": "neige-eternelle"}]
+      "cartes": [
+        {
+          "chalet": "rochebrune"
+        },
+        {
+          "chalet": "king-david"
+        },
+        {
+          "chalet": "neige-eternelle"
+        }
+      ]
     },
     "les-menuires": {
-      "variante": "chalets", "ville": "Les Ménuires", "autour_de": "des Ménuires",
+      "variante": "chalets",
+      "ville": "Les Ménuires",
+      "autour_de": "des Ménuires",
       "etiq": "Les Ménuires · au cœur des 3 Vallées",
       "saison": "Saison du 5 décembre 2026 au 18 avril 2027.",
-      "hero": {"m": "s-les-menuires-hero-m", "d": "s-les-menuires-hero-d", "alt": "Le chalet Aigle Royal aux Ménuires, sous la neige qui tombe"},
+      "hero": {
+        "m": "s-les-menuires-hero-m",
+        "d": "s-les-menuires-hero-d",
+        "alt": "Le chalet Aigle Royal aux Ménuires, sous la neige qui tombe"
+      },
       "hero_lien": "Voir le chalet",
-      "nav_ids": ["chalets", "compris", "guide", "faq"], "nav_labels": ["Chalet", "Compris", "La station", "Questions"],
+      "nav_ids": [
+        "chalets",
+        "compris",
+        "guide",
+        "faq"
+      ],
+      "nav_labels": [
+        "Chalet",
+        "Compris",
+        "La station",
+        "Questions"
+      ],
       "chalets_sous": "Ce chalet est privé, avec chef ou repas livrés. Les prix sont à la semaine.",
-      "pont": {"m": "s-les-menuires-pont-m", "d": "s-les-menuires-pont-d", "alt": "Le salon et la cuisine du chalet Aigle Royal, sous la charpente de bois"},
+      "pont": {
+        "m": "s-les-menuires-pont-m",
+        "d": "s-les-menuires-pont-d",
+        "alt": "Le salon et la cuisine du chalet Aigle Royal, sous la charpente de bois"
+      },
       "en_bref_titre": "Les Ménuires en bref",
-      "cartes": [{"chalet": "aigle-royal"}]
+      "cartes": [
+        {
+          "chalet": "aigle-royal"
+        }
+      ]
     },
     "chamonix": {
-      "variante": "proches", "ville": "Chamonix",
+      "variante": "proches",
+      "ville": "Chamonix",
       "etiq": "Chamonix · au pied du Mont-Blanc",
       "saison": null,
-      "hero": {"m": "s-chamonix-hero-m", "d": "s-chamonix-hero-d", "alt": "Le centre de Chamonix : façades d'immeubles anciens, au pied des montagnes"},
+      "hero": {
+        "m": "s-chamonix-hero-m",
+        "d": "s-chamonix-hero-d",
+        "alt": "Le centre de Chamonix : façades d'immeubles anciens, au pied des montagnes"
+      },
       "hero_lien": "Voir les chalets",
-      "nav_ids": ["chalets", "compris", "guide", "faq"], "nav_labels": ["Chalets", "Compris", "La station", "Questions"],
+      "nav_ids": [
+        "chalets",
+        "compris",
+        "guide",
+        "faq"
+      ],
+      "nav_labels": [
+        "Chalets",
+        "Compris",
+        "La station",
+        "Questions"
+      ],
       "chalets_sous": "Chaque chalet est privé, avec chef ou repas livrés.",
       "mini_titre": "Autres chalets",
-      "pont": {"m": "s-chamonix-pont-m", "d": "s-chamonix-pont-d", "alt": "Le salon du chalet Althéa aux Houches : canapés, table basse et baies sur la vallée"},
+      "pont": {
+        "m": "s-chamonix-pont-m",
+        "d": "s-chamonix-pont-d",
+        "alt": "Le salon du chalet Althéa aux Houches : canapés, table basse et baies sur la vallée"
+      },
       "en_bref_titre": "Chamonix en bref",
       "sources_p": [],
       "cartes": [
-        {"chalet": "althea", "href": "/fr/kosher-chalet-chamonix-les-houches/"},
-        {"chalet": "loup-blanc", "href": "/fr/kosher-chalet-megeve/"},
-        {"chalet": "crystal", "href": "/fr/kosher-chalet-saint-gervais/"}
+        {
+          "chalet": "althea",
+          "href": "/fr/kosher-chalet-chamonix-les-houches/"
+        },
+        {
+          "chalet": "loup-blanc",
+          "href": "/fr/kosher-chalet-megeve/"
+        },
+        {
+          "chalet": "crystal",
+          "href": "/fr/kosher-chalet-saint-gervais/"
+        }
       ]
     },
     "zermatt": {
-      "variante": "services", "ville": "Zermatt", "pays": "Switzerland",
+      "variante": "services",
+      "ville": "Zermatt",
+      "pays": "Switzerland",
       "etiq": "Zermatt · au pied du Cervin",
       "saison": null,
-      "hero": {"m": "s-zermatt-hero-m", "d": "s-zermatt-hero-d", "alt": "Le village de Zermatt dans la vallée, vu de haut en contre-jour"},
+      "hero": {
+        "m": "s-zermatt-hero-m",
+        "d": "s-zermatt-hero-d",
+        "alt": "Le village de Zermatt dans la vallée, vu de haut en contre-jour"
+      },
       "hero_lien": "Voir la formule chef",
-      "nav_ids": ["offre", "compris", "guide", "faq"], "nav_labels": ["Chef", "Compris", "La station", "Questions"],
+      "nav_ids": [
+        "offre",
+        "compris",
+        "guide",
+        "faq"
+      ],
+      "nav_labels": [
+        "Chef",
+        "Compris",
+        "La station",
+        "Questions"
+      ],
       "offre_h2": "Ce que nous organisons à Zermatt",
       "offre_sous": "Pas de voiture dans le village : nous organisons le dernier tronçon jusqu'à votre porte.",
-      "offre_items": [0, 1, 5],
+      "offre_items": [
+        0,
+        1,
+        5
+      ],
       "offre": [
-        {"item": 0, "chalet": "service-chef", "meta": ""},
-        {"item": 1, "chalet": "service-repas", "meta": ""},
-        {"item": 5, "chalet": "service-sur-mesure", "meta": ""}
+        {
+          "item": 0,
+          "chalet": "service-chef",
+          "meta": ""
+        },
+        {
+          "item": 1,
+          "chalet": "service-repas",
+          "meta": ""
+        },
+        {
+          "item": 5,
+          "chalet": "service-sur-mesure",
+          "meta": ""
+        }
       ],
       "noir_h2": "Chabbat, fêtes, minyan et cacherout",
-      "mini_titre": "Nos chalets les plus proches",
-      "pont": {"m": "s-zermatt-pont-m", "d": "s-zermatt-pont-d", "alt": "Les bougies de Chabbat et la coupe de kiddouch"},
+      "mini_titre": "Nos chalets casher dans les Alpes françaises",
+      "pont": {
+        "m": "s-zermatt-pont-m",
+        "d": "s-zermatt-pont-d",
+        "alt": "Les bougies de Chabbat et la coupe de kiddouch"
+      },
       "en_bref_titre": "Zermatt en bref"
     }
   }
