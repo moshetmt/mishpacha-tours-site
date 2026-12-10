@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/kosher-restaurants-lyon/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-[Home](https://mishpachatours.com/) / [Before you come](https://mishpachatours.com/#before) / Kosher in Lyon
+[Home](https://mishpachatours.com/) / [Before you come](https://mishpachatours.com/jewish-lyon-tours/#before) / Kosher in Lyon
 
 # Kosher in Lyon *31 certified places to eat and shop*
 

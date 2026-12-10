@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/he/synagogues-lyon/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-[דף הבית](https://mishpachatours.com/he/) / [לפני שאתם מגיעים](https://mishpachatours.com/he/#before) / בתי כנסת בליון
+[דף הבית](https://mishpachatours.com/he/) / [לפני שאתם מגיעים](https://mishpachatours.com/he/jewish-lyon-tours/#before) / בתי כנסת בליון
 
 # בתי כנסת בליון *איפה הקהילה מתפללת, ומתי נכנסת שבת*
 

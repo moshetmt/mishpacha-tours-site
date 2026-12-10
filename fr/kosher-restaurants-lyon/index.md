@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/fr/kosher-restaurants-lyon/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-[Accueil](https://mishpachatours.com/fr/) / [Avant de venir](https://mishpachatours.com/fr/#before) / Casher à Lyon
+[Accueil](https://mishpachatours.com/fr/) / [Avant de venir](https://mishpachatours.com/fr/jewish-lyon-tours/#before) / Casher à Lyon
 
 # Casher à Lyon *31 adresses certifiées, table et courses*
 

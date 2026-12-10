@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/fr/chabad-lyon/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-[Accueil](https://mishpachatours.com/fr/) / [Avant de venir](https://mishpachatours.com/fr/#before) / Chabad à Lyon
+[Accueil](https://mishpachatours.com/fr/) / [Avant de venir](https://mishpachatours.com/fr/jewish-lyon-tours/#before) / Chabad à Lyon
 
 # Chabad à Lyon *Huit maisons, une table de Shabbat*
 

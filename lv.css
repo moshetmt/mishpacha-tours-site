@@ -1497,3 +1497,41 @@ html body.valora.lv.wp-nav:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not
 /* hebreu : les deux boutons etaient poses a gauche l un sur l autre ; WhatsApp reste a gauche, Plan your trip passe a droite */
 html[dir=rtl] body:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pyt-flottant{left:auto !important;right:16px !important}}
 /* /CTA-0612 */
+/* REP-1012 */
+/* REP-1012-1 */
+@media (max-width:799.98px){
+  html body .l3-cm-nous{padding-inline-end:18px}
+}
+/* /REP-1012-1 */
+/* REP-1012-3 */
+@media (max-width:799.98px){
+  html body.lv:not(#r1):not(#r2):not(#r3):not(#r4):not(#r5):not(#r6):not(#r7):not(#r8):not(#r9):not(#r10):not(#r11):not(#r12):not(#r13):not(#r14):not(#r15) main>section.bn-fiche .hero-texte{padding-bottom:112px !important}
+  html body main>section.bn-fiche .rep-prix{margin:14px 0 0;color:#fff;font-family:var(--lv-sans,Jost,sans-serif);font-size:15px;font-weight:300;letter-spacing:.04em;line-height:1.4}
+  html body main>section.bn-fiche .rep-prix b{font-size:26px;font-weight:400;letter-spacing:.06em;display:block;margin:0 0 2px}
+  html body main>section.bn-fiche .rep-prix span{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+  html body main>section.bn-fiche .rep-wa{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;margin:16px 0 0;padding:0 26px;border-radius:4px}
+  html body main>section.bn-fiche .rep-wa svg{width:20px;height:20px;flex:none}
+}
+@media (min-width:800px){html body main>section.bn-fiche .rep-prix,html body main>section.bn-fiche .rep-wa{display:none}}
+/* /REP-1012-3 */
+/* REP-1012-4 */
+html body.lv:not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12) main .deroule li b{width:44px;height:auto;background:transparent !important;border-radius:0 !important;box-shadow:none !important;color:#7A6440 !important;-webkit-text-fill-color:#7A6440 !important;font-family:var(--lv-sans,Jost,sans-serif);font-size:26px;font-weight:300;line-height:1.1;display:block;place-items:unset;padding-top:2px}
+html body.lv:not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12) main .deux-cartes li::before{width:12px !important;height:1px !important;border-radius:0 !important;background:#A88F5E !important;background-color:#A88F5E !important;top:.85em !important}
+html[dir=rtl] body.lv:not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7):not(#q8):not(#q9):not(#q10):not(#q11):not(#q12) main .deroule li b{text-align:start}
+/* /REP-1012-4 */
+/* REP-1012-5 */
+html body.lv:not(#s1):not(#s2):not(#s3):not(#s4):not(#s5):not(#s6):not(#s7):not(#s8):not(#s9):not(#s10):not(#s11):not(#s12):not(#s13):not(#s14):not(#s15):not(#s16):not(#s17):not(#s18):not(#s19) main .sh-gros,html body.lv:not(#s1):not(#s2):not(#s3):not(#s4):not(#s5):not(#s6):not(#s7):not(#s8):not(#s9):not(#s10):not(#s11):not(#s12):not(#s13):not(#s14):not(#s15):not(#s16):not(#s17):not(#s18):not(#s19) main .sh-gros *{font-family:var(--lv-sans,Jost,sans-serif) !important;font-weight:300 !important;text-transform:uppercase !important;letter-spacing:.06em !important;font-size:24px;line-height:1.15}
+html body.lv:not(#s1):not(#s2):not(#s3):not(#s4):not(#s5):not(#s6):not(#s7):not(#s8):not(#s9):not(#s10):not(#s11):not(#s12):not(#s13):not(#s14):not(#s15):not(#s16):not(#s17):not(#s18):not(#s19) main h2.carte-titre{font-family:var(--lv-sans,Jost,sans-serif) !important;font-weight:300 !important;text-transform:uppercase !important;letter-spacing:.06em !important;font-size:24px !important;line-height:1.15 !important}
+@media (min-width:800px){html body.lv:not(#s1):not(#s2):not(#s3):not(#s4):not(#s5):not(#s6):not(#s7):not(#s8):not(#s9):not(#s10):not(#s11):not(#s12):not(#s13):not(#s14):not(#s15):not(#s16):not(#s17):not(#s18):not(#s19) main .sh-gros,html body.lv:not(#s1):not(#s2):not(#s3):not(#s4):not(#s5):not(#s6):not(#s7):not(#s8):not(#s9):not(#s10):not(#s11):not(#s12):not(#s13):not(#s14):not(#s15):not(#s16):not(#s17):not(#s18):not(#s19) main .sh-gros *{font-size:38px !important}
+html body.lv:not(#s1):not(#s2):not(#s3):not(#s4):not(#s5):not(#s6):not(#s7):not(#s8):not(#s9):not(#s10):not(#s11):not(#s12):not(#s13):not(#s14):not(#s15):not(#s16):not(#s17):not(#s18):not(#s19) main h2.carte-titre{font-size:38px !important}}
+/* /REP-1012-5 */
+/* REP-1012-8 */
+@media (min-width:800px){
+  html body.lv:not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6):not(#t7):not(#t8):not(#t9):not(#t10):not(#t11) main .syns>article.syn{display:grid;grid-template-rows:auto 1fr}
+  html body.lv:not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6):not(#t7):not(#t8):not(#t9):not(#t10):not(#t11) main .syns>article.syn>.photo{align-self:start;aspect-ratio:16/9;height:auto;overflow:hidden}
+  html body.lv:not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6):not(#t7):not(#t8):not(#t9):not(#t10):not(#t11) main .syns>article.syn>.corps{flex:1;display:flex;flex-direction:column}
+  html body.lv:not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6):not(#t7):not(#t8):not(#t9):not(#t10):not(#t11) main .syns>article.syn>.corps>.btn-noir{margin-top:auto;align-self:flex-start}
+  html body.lv:not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6):not(#t7):not(#t8):not(#t9):not(#t10):not(#t11) main .syns>article.syn>.corps>.note-syn{margin-bottom:22px}
+}
+/* /REP-1012-8 */
+/* /REP-1012 */

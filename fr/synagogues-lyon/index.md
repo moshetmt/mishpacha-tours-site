@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/fr/synagogues-lyon/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-[Accueil](https://mishpachatours.com/fr/) / [Avant de venir](https://mishpachatours.com/fr/#before) / Synagogues à Lyon
+[Accueil](https://mishpachatours.com/fr/) / [Avant de venir](https://mishpachatours.com/fr/jewish-lyon-tours/#before) / Synagogues à Lyon
 
 # Synagogues à Lyon *où la communauté prie, et quand le Shabbat entre*
 
