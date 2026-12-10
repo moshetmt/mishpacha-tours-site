@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/he/kosher-restaurants-lyon/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-[דף הבית](https://mishpachatours.com/he/) / [לפני שאתם מגיעים](https://mishpachatours.com/he/#before) / כשרות בליון
+[דף הבית](https://mishpachatours.com/he/) / [לפני שאתם מגיעים](https://mishpachatours.com/he/jewish-lyon-tours/#before) / כשרות בליון
 
 # כשרות בליון *31 מקומות בהשגחת בית הדין לאכול ולקנות בהם*
 

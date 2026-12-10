@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/es/synagogues-lyon/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-[Inicio](https://mishpachatours.com/es/) / [Antes de venir](https://mishpachatours.com/es/#before) / Sinagogas en Lyon
+[Inicio](https://mishpachatours.com/es/) / [Antes de venir](https://mishpachatours.com/es/jewish-lyon-tours/#before) / Sinagogas en Lyon
 
 # Sinagogas en Lyon *Dónde reza la comunidad, el Shabat*
 

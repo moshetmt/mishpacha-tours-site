@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/fr/jewish-cemetery-lyon/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-[Accueil](https://mishpachatours.com/fr/) / [Avant de venir](https://mishpachatours.com/fr/#before) / Le cimetière juif de Lyon
+[Accueil](https://mishpachatours.com/fr/) / [Avant de venir](https://mishpachatours.com/fr/jewish-lyon-tours/#before) / Le cimetière juif de Lyon
 
 # Le cimetière juif de Lyon *La Mouche, depuis 1795*
 

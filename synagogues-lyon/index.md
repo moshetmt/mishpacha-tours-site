@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/synagogues-lyon/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-[Home](https://mishpachatours.com/) / [Before you come](https://mishpachatours.com/#before) / Synagogues in Lyon
+[Home](https://mishpachatours.com/) / [Before you come](https://mishpachatours.com/jewish-lyon-tours/#before) / Synagogues in Lyon
 
 # Synagogues in Lyon *Where the community prays*
 

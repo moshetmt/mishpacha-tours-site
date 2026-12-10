@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/he/chabad-lyon/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-[דף הבית](https://mishpachatours.com/he/) / [לפני שאתם מגיעים](https://mishpachatours.com/he/#before) / חב״ד בליון
+[דף הבית](https://mishpachatours.com/he/) / [לפני שאתם מגיעים](https://mishpachatours.com/he/jewish-lyon-tours/#before) / חב״ד בליון
 
 # חב״ד בליון *שמונה בתי חב״ד, שולחן שבת תמיד פתוח*
 

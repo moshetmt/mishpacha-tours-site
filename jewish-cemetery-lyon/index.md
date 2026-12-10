@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/jewish-cemetery-lyon/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-[Home](https://mishpachatours.com/) / [Before you come](https://mishpachatours.com/#before) / The Jewish cemetery of Lyon
+[Home](https://mishpachatours.com/) / [Before you come](https://mishpachatours.com/jewish-lyon-tours/#before) / The Jewish cemetery of Lyon
 
 # The Jewish cemetery of Lyon *La Mouche, in Gerland, since 1795*
 

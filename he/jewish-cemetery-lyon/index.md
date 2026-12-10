@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/he/jewish-cemetery-lyon/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-[דף הבית](https://mishpachatours.com/he/) / [לפני שאתם מגיעים](https://mishpachatours.com/he/#before) / בית הקברות היהודי של ליון
+[דף הבית](https://mishpachatours.com/he/) / [לפני שאתם מגיעים](https://mishpachatours.com/he/jewish-lyon-tours/#before) / בית הקברות היהודי של ליון
 
 # בית הקברות היהודי של ליון *לה מוש, בז'רלן, מאז 1795*
 

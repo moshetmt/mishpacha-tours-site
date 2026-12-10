@@ -2,7 +2,7 @@
 
 Source: https://mishpachatours.com/chabad-lyon/ (HTML version). Every page of the site, one line each: https://mishpachatours.com/llms.txt
 
-[Home](https://mishpachatours.com/) / [Before you come](https://mishpachatours.com/#before) / Chabad in Lyon
+[Home](https://mishpachatours.com/) / [Before you come](https://mishpachatours.com/jewish-lyon-tours/#before) / Chabad in Lyon
 
 # Chabad in Lyon *Eight Chabad houses, a Shabbat table always open*
 
