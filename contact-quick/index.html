@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="/entete.css?v=1611">
 <script src="/js/entete.js?v=1611" defer></script>
 </head>
-<body class="valora lv theme-b" data-wa-sujet="Plan your kosher stay">
+<body class="valora lv theme-b" data-wa-sujet="Plan your kosher stay"><a class="ax-saut" href="#contenu">Skip to content</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
@@ -85,15 +85,15 @@
 .court .piege{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .court-merci .court-envoyer{margin-top:24px}
 @media (min-width:900px){.court{padding:72px 16px 96px}.court h1{font-size:32px}}
-</style><main>
+</style><main id="contenu" tabindex="-1">
 <section class="court" id="court"><div class="court-col">
   <p class="lv-eyebrow">Alps · Lyon</p>
   <h1>Plan your kosher stay</h1>
   <p class="court-sous">Leave your WhatsApp number. We answer on WhatsApp with ideas and prices.</p>
   <form id="formCourt" novalidate autocomplete="on">
     <div class="piege" aria-hidden="true"><label for="c-societe">Company</label><input type="text" id="c-societe" name="societe" tabindex="-1" autocomplete="off"></div>
-    <div class="court-champ"><label for="c-prenom">First name</label><input id="c-prenom" name="prenom" autocomplete="given-name" required></div>
-    <div class="court-champ"><label for="c-tel">WhatsApp number</label><div class="court-tel"><select id="c-indicatif" name="indicatif" aria-label="Country code" required><option value="">Code</option><option value="+1">+1 US / CA</option><option value="+44">+44 UK</option><option value="+972">+972 IL</option><option value="+33">+33 FR</option><option value="+32">+32 BE</option><option value="+41">+41 CH</option><option value="+34">+34 ES</option><option value="+39">+39 IT</option><option value="+49">+49 DE</option><option value="+31">+31 NL</option><option value="+54">+54 AR</option><option value="+52">+52 MX</option><option value="+55">+55 BR</option><option value="+61">+61 AU</option><option value="+27">+27 ZA</option><option value="+7">+7 RU</option><option value="+380">+380 UA</option></select><input type="tel" id="c-tel" name="tel" inputmode="tel" autocomplete="tel-national" placeholder="52 123 4567" required></div></div>
+    <div class="court-champ"><label for="c-prenom">First name</label><input id="c-prenom" name="prenom" autocomplete="given-name" required aria-required="true"></div>
+    <div class="court-champ"><label for="c-tel">WhatsApp number</label><div class="court-tel"><select id="c-indicatif" name="indicatif" aria-label="Country code" required autocomplete="tel-country-code" aria-required="true"><option value="">Code</option><option value="+1">+1 US / CA</option><option value="+44">+44 UK</option><option value="+972">+972 IL</option><option value="+33">+33 FR</option><option value="+32">+32 BE</option><option value="+41">+41 CH</option><option value="+34">+34 ES</option><option value="+39">+39 IT</option><option value="+49">+49 DE</option><option value="+31">+31 NL</option><option value="+54">+54 AR</option><option value="+52">+52 MX</option><option value="+55">+55 BR</option><option value="+61">+61 AU</option><option value="+27">+27 ZA</option><option value="+7">+7 RU</option><option value="+380">+380 UA</option></select><input type="tel" id="c-tel" name="tel" inputmode="tel" autocomplete="tel-national" placeholder="52 123 4567" required aria-required="true"></div></div>
     <div class="court-duo"><div class="court-champ"><label for="c-ou">Where and when?</label><input id="c-ou" name="ou" placeholder="Courchevel, 17 to 24 Jan"></div>
     <div class="court-champ"><label for="c-n">How many?</label><input id="c-n" name="n" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="3" placeholder="8"></div></div>
     <p class="court-facult">Optional: where, when and how many.</p>
