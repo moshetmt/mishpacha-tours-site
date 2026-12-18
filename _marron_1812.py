@@ -83,6 +83,8 @@ def main():
             print("css", f)
     h = 0
     for f in glob.glob("**/*.html", recursive=True):
+        if f.replace("\\", "/").startswith("espace/"):  # Espace Mendel : hors du chantier
+            continue
         a = io.open(f, encoding="utf-8").read()
         b = re.sub(r'style="[^"]*"', lambda m: css(m.group(0)), a)
         b = re.sub(r'(<meta name="theme-color" content=")#(?:111111|111|000000|141416)(")', r"\g<1>" + CHOCO + r"\2", b, flags=re.I)
