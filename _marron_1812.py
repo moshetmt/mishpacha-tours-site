@@ -36,26 +36,26 @@ BLOC = """
 {P} main>section.etapes li>b{{color:rgba(255,255,255,.84) !important;-webkit-text-fill-color:rgba(255,255,255,.84) !important}}
 {P} main>section.etapes img[src$=".svg"]{{filter:invert(1) !important}}
 {P} main>section.kwp-accueil :is(.kwp-carte,.kwp-corps,.kwp-pied,.kwp-cartes){{background:transparent !important;background-color:transparent !important;border-color:rgba(255,255,255,.18) !important}}
-{P} main>section.kwp-accueil .kwp-chiffres svg{{stroke:#C2A874 !important}}
-{P} main>section.kwp-accueil a{{text-decoration-color:#C2A874 !important;border-color:#C2A874 !important}}
+{P} main>section.kwp-accueil .kwp-chiffres svg{{stroke:#EDE3D0 !important}}
+{P} main>section.kwp-accueil a{{text-decoration-color:#EDE3D0 !important;border-color:#EDE3D0 !important}}
 {P} main>section.kwp-accueil{{padding-top:48px !important;padding-bottom:44px !important}}
 {P} main>section.kwp-accueil{{box-shadow:0 0 0 100vmax {C} !important;clip-path:inset(0 -100vmax) !important}}
 {P} main>section.kwp-accueil .kwp-tous{{margin:24px 0 0 !important;padding:0 !important}}
 {P} main>section.kwp-accueil :is(.kwp-cartes,.kwp-rail){{padding-bottom:0 !important;margin-bottom:0 !important}}
 {P} main>section.kwp-accueil .kwp-carte{{padding-bottom:0 !important;margin-bottom:0 !important}}
-/* touches dorees, facon dorure a chaud sur cuir (Moshe 18/12 : « trop plain, surtout les mascottes ») */
-{P} main>section.etapes img[src$=".svg"]{{filter:invert(1) brightness(.575) sepia(1) saturate(1.5) !important}}
-{P} main>section.etapes :is(.lv-eyebrow,li>b,h2 em,h2 i,h2 i em),{P} main>section.kwp-accueil :is(.lv-eyebrow,h2 em,.kwp-lieu,.kwp-dispo){{color:#C2A874 !important;-webkit-text-fill-color:#C2A874 !important}}
-{P} main>section.etapes ol>li{{border-color:rgba(194,168,116,.45) !important}}
-{P} main>section.etapes .wrap{{border-top:1px solid rgba(194,168,116,.55) !important;border-bottom:1px solid rgba(194,168,116,.55) !important;padding-top:40px !important;padding-bottom:40px !important}}
+/* sur le chocolat : ivoire #EDE3D0, l'or reste sur le blanc (choix 2 de Moshe du 18/12, apres l'essai en or) */
+{P} main>section.etapes img[src$=".svg"]{{filter:invert(1) brightness(.72) sepia(1) saturate(.5) !important}}
+{P} main>section.etapes :is(.lv-eyebrow,li>b,h2 em,h2 i,h2 i em),{P} main>section.kwp-accueil :is(.lv-eyebrow,h2 em,.kwp-lieu,.kwp-dispo){{color:#EDE3D0 !important;-webkit-text-fill-color:#EDE3D0 !important}}
+{P} main>section.etapes ol>li{{border-color:rgba(237,227,208,.32) !important}}
+{P} main>section.etapes .wrap{{border-top:1px solid rgba(237,227,208,.32) !important;border-bottom:1px solid rgba(237,227,208,.32) !important;padding-top:40px !important;padding-bottom:40px !important}}
 /* cartes des chalets : cadre dore fin, pour voir ou chaque carte commence (Moshe 18/12 : « on ne voit pas la demarcation ») */
-{P} main>section.kwp-accueil .kwp-carte{{border:1px solid rgba(194,168,116,.55) !important;padding:0 0 22px !important;background:rgba(255,255,255,.035) !important}}
+{P} main>section.kwp-accueil .kwp-carte{{border:1px solid rgba(237,227,208,.32) !important;padding:0 0 22px !important;background:rgba(255,255,255,.035) !important}}
 {P} main>section.kwp-accueil .kwp-carte .kwp-corps{{padding:18px 18px 0 !important}}
 {P} main>section.kwp-accueil .kwp-carte .kwp-photo{{margin:0 !important}}
 /* demarcations (Moshe 18/12 : « toujours le meme probleme ») : filet dore entre deux blocs de meme fond */
 {P} header.mt-tete{{box-shadow:0 1px 0 rgba(194,168,116,.5) !important}}
 {P} footer.pied{{border-top:1px solid rgba(194,168,116,.55) !important}}
-{P} footer.pied .logo-pied{{margin-top:36px !important;padding-top:36px !important;border-top:1px solid rgba(194,168,116,.55) !important}}
+{P} footer.pied .logo-pied{{margin-top:36px !important;padding-top:36px !important;border-top:1px solid rgba(237,227,208,.32) !important}}
 {P} footer.pied .legal{{margin-top:0 !important}}
 {P} main>.mr-filet{{border-top:1px solid rgba(168,143,94,.5) !important}}
 /* bouton pose sur la photo de banniere : contour blanc, fond transparent (Moshe 18/12 : « ce bouton en marron, j'aime pas ») */
@@ -65,7 +65,8 @@ BLOC = """
 .mr-rail-barre{{height:1px;margin:20px 24px 0;background:rgba(168,143,94,.35)}}
 .mr-rail-barre i{{display:block;height:3px;margin-top:-1px;background:#A88F5E;transition:margin .12s linear}}
 section.kwp-accueil .mr-rail-barre{{background:rgba(255,255,255,.28)}}
-section.kwp-accueil .mr-rail-barre i{{background:#FFFFFF}}
+section.kwp-accueil .mr-rail-barre i{{background:#EDE3D0}}
+.mr-rail-barre:last-child{{margin-bottom:40px}}
 @media (min-width:900px){{.mr-rail-barre{{max-width:420px;margin-inline:auto}}}}
 /* ===/MAR-1812=== */
 """.replace("{P}", P).replace("{C}", CHOCO).replace("{{", "{").replace("}}", "}")
