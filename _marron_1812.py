@@ -1,0 +1,77 @@
+# -*- coding: utf-8 -*-
+"""MAR-1812 : le noir des aplats devient chocolat #3F2617 (choix de Moshé du 18/12/2026,
+« plain marron », aucun reflet), le sable #F3EEE7 disparaît, les sections « étapes » et
+« chalets de l'accueil » passent en chocolat pour alterner avec le blanc.
+Idempotent. À relancer après tout clonage de page ou régénération de CSS.
+Le texte noir sur fond blanc ne change pas. Les voiles rgba posés sur les photos non plus.
+"""
+import re, glob, io, sys
+
+CHOCO = "#3F2617"
+NOIRS = ["#111111", "#111", "#000000", "#000", "#141416", "#1c1b1f", "#222222", "#222",
+         "#141518", "#24272c", "#1b1d21", "#131416", "#1d2024", "#0b0c0e", "#0f0f0f"]
+PROPS = r"(?:background(?:-color)?|border(?:-(?:top|bottom|left|right|inline-start|inline-end|block-start|block-end))?(?:-color)?|outline(?:-color)?)"
+DECL = re.compile(r"(?<![\w-])(" + PROPS + r")(\s*:\s*)([^;{}]*)", re.I)
+COUL = re.compile(r"#[0-9a-fA-F]{3,8}\b")
+VARS = re.compile(r"(--(?:mt-bg|lv-noir)\s*:\s*)(#[0-9a-fA-F]{3,8})\b", re.I)
+
+
+def _decl(m):
+    val = COUL.sub(lambda c: CHOCO if c.group(0).lower() in NOIRS else c.group(0), m.group(3))
+    return m.group(1) + m.group(2) + val
+
+
+def css(t):
+    t = DECL.sub(_decl, t)
+    t = VARS.sub(lambda m: m.group(1) + (CHOCO if m.group(2).lower() in NOIRS else m.group(2)), t)
+    return t
+
+
+P = "html body.lv" + "".join(":not(#mr%d)" % i for i in range(1, 19))
+BLOC = """
+/* ===MAR-1812=== chocolat uni a la place du noir et du sable (Moshe 18/12) ; script _marron_1812.py */
+{P} main>section.etapes,{P} main>section.kwp-accueil{{background:{C} !important;background-image:none !important;box-shadow:none !important}}
+{P} main>section.etapes :is(h2,h2 i,h2 em,h3,b,strong,li>span),{P} main>section.kwp-accueil :is(h2,h2 i,h2 em,h3,h3 a,b,strong){{color:#FFFFFF !important;-webkit-text-fill-color:#FFFFFF !important}}
+{P} main>section.etapes :is(.lv-eyebrow,.sous,li,li p,p),{P} main>section.kwp-accueil :is(.lv-eyebrow,p,li,li span,span,a,.kwp-lieu,.kwp-dispo,.kwp-chiffres,.kwp-chiffres span){{color:rgba(255,255,255,.84) !important;-webkit-text-fill-color:rgba(255,255,255,.84) !important}}
+{P} main>section.etapes li>b{{color:rgba(255,255,255,.84) !important;-webkit-text-fill-color:rgba(255,255,255,.84) !important}}
+{P} main>section.etapes img[src$=".svg"]{{filter:invert(1) !important}}
+{P} main>section.kwp-accueil :is(.kwp-carte,.kwp-corps,.kwp-pied,.kwp-cartes){{background:transparent !important;background-color:transparent !important;border-color:rgba(255,255,255,.18) !important}}
+{P} main>section.kwp-accueil .kwp-chiffres svg{{stroke:#C2A874 !important}}
+{P} main>section.kwp-accueil a{{text-decoration-color:#C2A874 !important;border-color:#C2A874 !important}}
+{P} main>section.kwp-accueil{{padding-top:48px !important;padding-bottom:44px !important}}
+{P} main>section.kwp-accueil .kwp-tous{{margin:24px 0 0 !important;padding:0 !important}}
+{P} main>section.kwp-accueil :is(.kwp-cartes,.kwp-rail){{padding-bottom:0 !important;margin-bottom:0 !important}}
+{P} main>section.kwp-accueil .kwp-carte{{padding-bottom:0 !important;margin-bottom:0 !important}}
+/* ===/MAR-1812=== */
+""".replace("{P}", P).replace("{C}", CHOCO).replace("{{", "{").replace("}}", "}")
+
+
+def bloc(t):
+    t = re.sub(r"\n?/\* ===MAR-1812===.*?/\* ===/MAR-1812=== \*/\n?", "\n", t, flags=re.S)
+    return t.rstrip("\n") + "\n" + BLOC
+
+
+def main():
+    n = 0
+    for f in sorted(glob.glob("*.css")):
+        a = io.open(f, encoding="utf-8").read()
+        b = css(a)
+        if f == "lv.css":
+            b = bloc(b)
+        if a != b:
+            io.open(f, "w", encoding="utf-8", newline="").write(b)
+            n += 1
+            print("css", f)
+    h = 0
+    for f in glob.glob("**/*.html", recursive=True):
+        a = io.open(f, encoding="utf-8").read()
+        b = re.sub(r'style="[^"]*"', lambda m: css(m.group(0)), a)
+        b = re.sub(r'(<meta name="theme-color" content=")#(?:111111|111|000000|141416)(")', r"\g<1>" + CHOCO + r"\2", b, flags=re.I)
+        if a != b:
+            io.open(f, "w", encoding="utf-8", newline="").write(b)
+            h += 1
+    print("fichiers css modifies", n, "| pages modifiees", h)
+
+
+if __name__ == "__main__":
+    main()

@@ -2,7 +2,7 @@
    Chargée seulement par les pages marquées <body class="valora">. Alpes = anthracite et serif italique ; Lyon reste clair. */
 body.valora{--v-fond:#1c1e21;--v-carte:#25282c;--v-trait:rgba(255,255,255,.12);--v-texte:#ece8e0;--v-doux:#a9a59d;--v-or:#c9a961;background:var(--v-fond);color:var(--v-texte)}
 /* bandeau et en-tête : sobres, petites capitales, filets fins */
-body.valora .strip{background:#131416;color:var(--v-doux);font-size:12px;letter-spacing:.08em}
+body.valora .strip{background:#3F2617;color:var(--v-doux);font-size:12px;letter-spacing:.08em}
 body.valora .strip a{color:var(--v-texte)}
 body.valora .nav{background:var(--v-fond);border-bottom:1px solid var(--v-trait)}
 body.valora .nav .logo .mot{color:var(--v-texte)}
@@ -100,7 +100,7 @@ body.valora .btn-noir:hover,body.valora .btn-hero:hover{background:rgba(255,255,
 /* flottants et barre basse en anthracite */
 body.valora .pyt-flottant{background:var(--v-carte)!important;color:var(--v-texte)!important;border:1px solid var(--v-trait);border-radius:2px}
 body.valora .wa-flottant{background:var(--v-carte)!important;color:var(--v-texte)!important;border:1px solid var(--v-trait)}
-body.valora .barre-basse .bb-wa{background:#131416}
+body.valora .barre-basse .bb-wa{background:#3F2617}
 body.valora .barre-basse .bb-plan{background:var(--v-carte);color:var(--v-texte)}
 
 /* ===== BARRE DE RÉSERVATION façon Valora : bandeau gris translucide, libellés DATE / TYPE / GUESTS, lien « Booking → » ===== */
@@ -130,7 +130,7 @@ body.valora h1 i,body.valora h2 i,body.valora h3 i{background:var(--v-or-degrade
 body.valora .ac-hero h1 i{background:var(--v-or-degrade)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important}
 /* contrastes : sections alternées nettement, cartes plus claires que le fond, filets visibles */
 body.valora .ss.reve,body.valora #chalet{background:var(--v-fond)}
-body.valora #trips,body.valora #how{background:#1d2024!important}
+body.valora #trips,body.valora #how{background:#3F2617!important}
 body.valora .kwp-carte{background:var(--v-carte);border:1px solid rgba(217,169,58,.28)}
 body.valora .kwp-carte .kwp-casher{background:var(--v-carte-2);color:var(--v-texte);border-left:2px solid var(--v-or)}
 body.valora .kwp-carte .kwp-dispo,body.valora .kwp-carte .kwp-lieu{color:var(--v-doux)}
@@ -159,7 +159,7 @@ body.valora .pyt-flottant,body.valora .wa-flottant{background:rgba(20,21,24,.88)
 
 /* ===== RETOURS MOSHÉ 27/10 9 h 45 : zéro ton sur ton (audit de contraste), carte chalet façon Valora, boutons séparés ===== */
 /* menu des langues */
-body.valora .langue ul{background:#1d2024!important;border:1px solid var(--v-trait)!important}
+body.valora .langue ul{background:#3F2617!important;border:1px solid var(--v-trait)!important}
 body.valora .langue ul a{color:var(--v-texte)!important}
 body.valora .langue ul a:hover,body.valora .langue ul a[aria-current]{background:rgba(217,169,58,.14)!important}
 /* stations : pastilles sombres, texte clair, filet doré */
@@ -176,8 +176,8 @@ body.valora #how ol li b{color:var(--v-or-clair)!important}
 body.valora #how ol li span{color:var(--v-texte)!important}
 body.valora #how ol li p{color:var(--v-doux)!important}
 /* Lyon (section claire) : boutons foncés lisibles */
-body.valora #tours .btn-noir{background:#1c1b1f!important;color:#fff!important;border-color:#1c1b1f!important}
-body.valora #tours .pill{color:#1c1b1f!important;border-color:#1c1b1f!important;background:transparent!important}
+body.valora #tours .btn-noir{background:#3F2617!important;color:#fff!important;border-color:#3F2617!important}
+body.valora #tours .pill{color:#1c1b1f!important;border-color:#3F2617!important;background:transparent!important}
 body.valora #tours h2,body.valora #tours h3,body.valora #tours p,body.valora #tours li{color:#1c1b1f!important}
 body.valora #tours h2 i{background:linear-gradient(100deg,#B98522,#8C5E10)!important;-webkit-background-clip:text!important;background-clip:text!important}
 /* bloc final « Parlez-nous de votre séjour » : carte sombre */
@@ -212,13 +212,13 @@ body.valora .barre-basse .bb-wa{border:1px solid var(--v-trait)!important;border
 body.valora .ticket{clip-path:none!important;-webkit-mask:none!important;mask:none!important}
 
 /* ===== Étape 4 : pages Alpes claires (été, van, hubs) ===== */
-body.valora .ss.beige{background:#1b1d21 !important}
+body.valora .ss.beige{background:#3F2617 !important}
 body.valora .ss.beige h2,body.valora .ss.beige .dk-h2,body.valora .minyan-corps h2,body.valora .minyan-corps h3{color:#f5f2ec !important}
-body.valora .liste-lieux li,body.valora .dk-suite li,body.valora .dk-note p,body.valora .conseils li{background:#24272c !important;border:1px solid rgba(217,169,58,.28) !important;color:#f5f2ec !important}
+body.valora .liste-lieux li,body.valora .dk-suite li,body.valora .dk-note p,body.valora .conseils li{background:#3F2617 !important;border:1px solid rgba(217,169,58,.28) !important;color:#f5f2ec !important}
 body.valora .liste-lieux li b,body.valora .dk-suite li a,body.valora .conseils li a{color:#f5f2ec !important}
 body.valora .liste-lieux li small,body.valora .liste-lieux li span{color:#cfcac1 !important}
 body.valora .liste-lieux li a.go{color:#D9A93A !important}
-body.valora .minyan-corps{background:#24272c !important;border:1px solid rgba(217,169,58,.28) !important}
+body.valora .minyan-corps{background:#3F2617 !important;border:1px solid rgba(217,169,58,.28) !important}
 body.valora .minyan-corps p{color:#cfcac1 !important}
 body.valora .minyan-corps .btn-noir{background:linear-gradient(100deg,#F6DC8C,#E2B44A 45%,#C8902A) !important;color:#141518 !important;border:0 !important}
 body.valora .kwp-hub .kwp-carte h3,body.valora .kwp-hub .kwp-carte h3 a,body.valora .kwp-carte .kwp-casher b{color:#f5f2ec !important}
@@ -229,7 +229,7 @@ body.valora .dk-g-tete{color:#D9A93A !important}
 body.valora .dk-recit p{background:transparent !important;color:#cfcac1 !important}
 body.valora .dk-plus{color:#D9A93A !important;border-color:#D9A93A !important}
 body.valora img[src*="picto-hassid-vert"]{content:url(/img/picto-hassid-or-lumiere.svg)}
-body.valora .dk-cartes li{background:#24272c !important;border:1px solid rgba(217,169,58,.28) !important;color:#cfcac1 !important}
+body.valora .dk-cartes li{background:#3F2617 !important;border:1px solid rgba(217,169,58,.28) !important;color:#cfcac1 !important}
 body.valora .dk-cartes li b{color:#f5f2ec !important}
 
 /* ===== Étape 6 : pages Lyon en version claire (Moshé 27/10 : Lyon reste clair, pas « luxe ») =====
@@ -246,20 +246,20 @@ body.valora.valora-clair.valora-clair.valora-clair main a{color:#1c1b1f}
 body.valora.valora-clair.valora-clair.valora-clair main .liste-lieux li,body.valora.valora-clair.valora-clair.valora-clair main .dk-suite li,body.valora.valora-clair.valora-clair.valora-clair main .dk-note p,body.valora.valora-clair.valora-clair.valora-clair main .conseils li,body.valora.valora-clair.valora-clair.valora-clair main .dk-cartes li,body.valora.valora-clair.valora-clair.valora-clair main .minyan-corps,body.valora.valora-clair.valora-clair.valora-clair main details{background:#fffdf8 !important;border:1px solid rgba(28,27,31,.12) !important;color:#2a2930 !important}
 body.valora.valora-clair.valora-clair.valora-clair main .liste-lieux li a.go,body.valora.valora-clair.valora-clair.valora-clair main .dk-plus{color:#8C5E10 !important;border-color:#8C5E10 !important}
 body.valora.valora-clair.valora-clair.valora-clair main .dk-g-tete{color:#8C5E10 !important}
-body.valora.valora-clair.valora-clair.valora-clair main .btn-noir,body.valora.valora-clair.valora-clair.valora-clair main .minyan-corps .btn-noir{background:#1c1b1f !important;color:#fff !important;border:1px solid #1c1b1f !important}
-body.valora.valora-clair.valora-clair.valora-clair main .pill{color:#1c1b1f !important;border-color:#1c1b1f !important;background:transparent !important}
+body.valora.valora-clair.valora-clair.valora-clair main .btn-noir,body.valora.valora-clair.valora-clair.valora-clair main .minyan-corps .btn-noir{background:#3F2617 !important;color:#fff !important;border:1px solid #3F2617 !important}
+body.valora.valora-clair.valora-clair.valora-clair main .pill{color:#1c1b1f !important;border-color:#3F2617 !important;background:transparent !important}
 body.valora.valora-clair.valora-clair.valora-clair img[src*="picto-hassid-vert"]{content:normal}
 /* Lyon clair : composants qui gardent leur fond sombre */
 body.valora.valora-clair.valora-clair.valora-clair main .shabbat,body.valora.valora-clair.valora-clair.valora-clair main .shabbat *{color:#faf7f0 !important}
 body.valora.valora-clair.valora-clair.valora-clair main .shabbat .sh-d,body.valora.valora-clair.valora-clair.valora-clair main .shabbat b{color:#E2B44A !important}
 body.valora.valora-clair.valora-clair.valora-clair main .tag{color:#fff !important}
 /* pages sombres : puces, formulaire et encart final qui étaient blancs ou or terne */
-body.valora .chips li,body.valora .dk-chips li{background:#24272c !important;border:1px solid rgba(217,169,58,.3) !important;color:#f5f2ec !important}
+body.valora .chips li,body.valora .dk-chips li{background:#3F2617 !important;border:1px solid rgba(217,169,58,.3) !important;color:#f5f2ec !important}
 body.valora.valora-clair.valora-clair.valora-clair .chips li,body.valora.valora-clair.valora-clair.valora-clair .dk-chips li{background:#fffdf8 !important;border-color:rgba(28,27,31,.15) !important;color:#1c1b1f !important}
 body.valora .dm-bloc{background:#1f2125 !important;border:1px solid rgba(255,255,255,.12) !important;color:#f5f2ec !important}
 body.valora .dm-tuile{background:#2a2d33 !important;border:1px solid rgba(255,255,255,.16) !important;color:#f5f2ec !important}
 body.valora .dm-tuile span{color:#cfcac1 !important}
-body.valora .cta-pratique>div{background:#24272c !important;border:1px solid rgba(217,169,58,.45) !important}
+body.valora .cta-pratique>div{background:#3F2617 !important;border:1px solid rgba(217,169,58,.45) !important}
 body.valora .cta-pratique>div h2,body.valora .cta-pratique>div p{color:#f5f2ec !important}
 body.valora.valora-clair.valora-clair.valora-clair main .liste-lieux li span,body.valora.valora-clair.valora-clair.valora-clair main .liste-lieux li small{color:#55525a !important}
 body.valora.valora-clair.valora-clair.valora-clair main .liste-lieux li b,body.valora.valora-clair.valora-clair.valora-clair main .dk-suite li a,body.valora.valora-clair.valora-clair.valora-clair main .conseils li a,body.valora.valora-clair.valora-clair.valora-clair main .dk-cartes li b{color:#1c1b1f !important}
@@ -343,7 +343,7 @@ body.valora .ac-van .btn-noir{grid-column:1/-1;margin-top:12px !important;backgr
 body.valora .ac-van .btn-noir::after,body.valora #tours.ac-lyon .ac-boutons a::after{content:"→";letter-spacing:0;font-size:15px}
 html[dir="rtl"] body.valora .ac-van .btn-noir::after,html[dir="rtl"] body.valora #tours.ac-lyon .ac-boutons a::after{content:"←"}
 
-body.valora #tours.ac-lyon{background:#141518 !important;padding-top:56px !important;padding-bottom:56px !important}
+body.valora #tours.ac-lyon{background:#3F2617 !important;padding-top:56px !important;padding-bottom:56px !important}
 body.valora #tours.ac-lyon .ac-lyon-grille{display:grid !important;gap:22px !important;align-items:center !important}
 @media (min-width:900px){body.valora #tours.ac-lyon .ac-lyon-grille{grid-template-columns:1.05fr 1fr !important;gap:56px !important}}
 body.valora #tours.ac-lyon .ac-lyon-photo{position:relative;border-radius:22px !important;overflow:hidden;aspect-ratio:4/3;border:1px solid rgba(217,169,58,.3)}
@@ -354,7 +354,7 @@ body.valora #tours.ac-lyon h2{color:#f5f2ec !important;margin:0 0 12px !importan
 body.valora #tours.ac-lyon h2 i{background:linear-gradient(100deg,#F6DC8C,#E2B44A 45%,#C8902A);-webkit-background-clip:text;background-clip:text;color:transparent !important;font-style:normal !important}
 body.valora #tours.ac-lyon p{color:#cfcac1 !important;font-size:15.5px !important;line-height:1.55 !important}
 body.valora #tours.ac-lyon .ac-lyon-liste{list-style:none !important;padding:0 !important;margin:18px 0 22px !important;display:grid !important;gap:8px !important;counter-reset:lyon}
-body.valora #tours.ac-lyon .ac-lyon-liste li{counter-increment:lyon;position:relative;padding:12px 14px 12px 52px !important;background:#24272c !important;border:1px solid rgba(217,169,58,.22) !important;border-radius:14px !important;color:#cfcac1 !important;font-size:14.5px !important;line-height:1.4 !important}
+body.valora #tours.ac-lyon .ac-lyon-liste li{counter-increment:lyon;position:relative;padding:12px 14px 12px 52px !important;background:#3F2617 !important;border:1px solid rgba(217,169,58,.22) !important;border-radius:14px !important;color:#cfcac1 !important;font-size:14.5px !important;line-height:1.4 !important}
 body.valora #tours.ac-lyon .ac-lyon-liste li::before{content:counter(lyon) !important;position:absolute !important;left:14px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:linear-gradient(100deg,#F6DC8C,#E2B44A 45%,#C8902A) !important;color:#141518 !important;font:700 12px/26px Heebo,sans-serif;text-align:center}
 html[dir="rtl"] body.valora #tours.ac-lyon .ac-lyon-liste li{padding:12px 52px 12px 14px !important}
 html[dir="rtl"] body.valora #tours.ac-lyon .ac-lyon-liste li::before{left:auto;right:14px}
@@ -369,7 +369,7 @@ body.valora #tours.ac-lyon .ac-boutons a{justify-content:space-between !importan
 body.valora #tours.ac-lyon h2 i{-webkit-text-fill-color:transparent !important}
 
 /* ===== Bannière des pages intérieures = bannière de l'accueil (Moshé 27/10) ===== */
-body.valora .lead-hero3:not(.lead-hero3-illus){min-height:min(86svh,860px) !important;display:flex !important;flex-direction:column !important;justify-content:center !important;text-align:center !important;background:#141518 !important}
+body.valora .lead-hero3:not(.lead-hero3-illus){min-height:min(86svh,860px) !important;display:flex !important;flex-direction:column !important;justify-content:center !important;text-align:center !important;background:#3F2617 !important}
 body.valora .lead-hero3:not(.lead-hero3-illus)::before{z-index:1 !important;background:linear-gradient(180deg,rgba(18,19,21,.55) 0%,rgba(18,19,21,.35) 38%,rgba(18,19,21,.82) 100%) !important}
 body.valora .lead-hero3 .kwp-hero-wp-tel{display:none !important}
 body.valora .lead-hero3 .lead3-texte{position:relative !important;z-index:2 !important;padding:96px var(--pad,20px) 64px !important;max-width:980px !important;margin:0 auto !important}
@@ -400,15 +400,15 @@ body.valora .lead-hero3 .lead-fil{text-align:center !important}
 body.valora .lead-hero3 .lead3-btns .btn-hero::before{display:none !important;content:none !important}
 
 /* ===== Bloc final « Votre semaine casher… organisée » (lead-final) ===== */
-body.valora .lead-final{background:#141518 !important;padding:56px 0 !important}
+body.valora .lead-final{background:#3F2617 !important;padding:56px 0 !important}
 body.valora .lead-final-tete{display:flex !important;flex-direction:column !important;align-items:center !important;text-align:center !important;gap:18px !important;margin-bottom:26px !important}
 body.valora .lead-final-hassid{width:84px !important;height:auto !important;content:url(/img/picto-hassid-or-lumiere.svg)}
 body.valora .lead-final h2{color:#f5f2ec !important;margin:0 0 10px !important;font-size:clamp(30px,4.4vw,52px) !important;line-height:1.1 !important}
 body.valora .lead-final h2 i{font-style:normal !important;background:linear-gradient(100deg,#F6DC8C,#E2B44A 45%,#C8902A) !important;-webkit-background-clip:text !important;background-clip:text !important;-webkit-text-fill-color:transparent !important;color:transparent !important}
 body.valora .lead-final-tete p{color:#cfcac1 !important;font-size:16px !important;line-height:1.55 !important;max-width:520px;margin:0 auto !important}
-body.valora .lead-final .lead-form{background:#24272c !important;border:1px solid rgba(217,169,58,.35) !important;border-radius:22px !important;box-shadow:none !important;padding:22px !important;max-width:560px !important;margin:0 auto !important}
+body.valora .lead-final .lead-form{background:#3F2617 !important;border:1px solid rgba(217,169,58,.35) !important;border-radius:22px !important;box-shadow:none !important;padding:22px !important;max-width:560px !important;margin:0 auto !important}
 body.valora .lead-final .lead-form label span{color:#cfcac1 !important}
-body.valora .lead-final .lead-form input{background:#1b1d21 !important;border:1px solid rgba(245,242,236,.18) !important;color:#f5f2ec !important;border-radius:12px !important;color-scheme:dark}
+body.valora .lead-final .lead-form input{background:#3F2617 !important;border:1px solid rgba(245,242,236,.18) !important;color:#f5f2ec !important;border-radius:12px !important;color-scheme:dark}
 body.valora .lead-final .lead-form button[type=submit]{display:flex !important;align-items:center !important;justify-content:center !important;gap:10px !important;width:100% !important;min-height:52px !important;border:0 !important;border-radius:999px !important;background:linear-gradient(100deg,#F6DC8C,#E2B44A 45%,#C8902A) !important;color:#141518 !important;font:600 12.5px/1 Heebo,sans-serif !important;letter-spacing:.16em !important;text-transform:uppercase !important}
 body.valora .lead-final .lead-form button[type=submit]::after{content:"→";letter-spacing:0;font-size:16px}
 html[dir="rtl"] body.valora .lead-final .lead-form button[type=submit]::after{content:"←"}
@@ -431,8 +431,8 @@ body.valora .dk-suite li a{text-align:start !important}
 
 /* ===== Page des visites de Lyon en sombre (Moshé 27/10) ===== */
 body.valora-visite{--vg:linear-gradient(100deg,#F6DC8C,#E2B44A 45%,#C8902A);--vc:#24272c;--vf:rgba(217,169,58,.3)}
-body.valora-visite main .ss,body.valora-visite main .ss.beige,body.valora-visite .of-lyon,body.valora-visite .inspire,body.valora-visite .bande,body.valora-visite .preuves{background:#141518 !important;color:#f5f2ec !important}
-body.valora-visite main .ss.beige{background:#1b1d21 !important}
+body.valora-visite main .ss,body.valora-visite main .ss.beige,body.valora-visite .of-lyon,body.valora-visite .inspire,body.valora-visite .bande,body.valora-visite .preuves{background:#3F2617 !important;color:#f5f2ec !important}
+body.valora-visite main .ss.beige{background:#3F2617 !important}
 body.valora-visite main h2,body.valora-visite main h3{color:#f5f2ec !important}
 body.valora-visite main h2 i{font-style:normal !important;background:var(--vg) !important;-webkit-background-clip:text !important;background-clip:text !important;-webkit-text-fill-color:transparent !important;color:transparent !important}
 body.valora-visite main p,body.valora-visite main .sous,body.valora-visite main .of-sous{color:#cfcac1 !important}
@@ -447,7 +447,7 @@ body.valora-visite .of-carte .of-ico{background:#f3ece0;border-radius:14px;paddi
 body.valora-visite .of-carte h3{color:#f5f2ec !important}
 body.valora-visite .of-carte p{color:#cfcac1 !important}
 
-body.valora-visite .hero:not(.lead-hero3){position:relative !important;min-height:auto !important;text-align:center !important;background:#141518 !important}
+body.valora-visite .hero:not(.lead-hero3){position:relative !important;min-height:auto !important;text-align:center !important;background:#3F2617 !important}
 body.valora-visite .hero:not(.lead-hero3)::before{content:"" !important;position:absolute !important;inset:0 !important;z-index:1 !important;background:linear-gradient(180deg,rgba(18,19,21,.62) 0%,rgba(18,19,21,.5) 45%,rgba(18,19,21,.9) 100%) !important}
 body.valora-visite .hero:not(.lead-hero3)>img{position:absolute !important;inset:0 !important;width:100% !important;height:100% !important;object-fit:cover !important}
 body.valora-visite .hero .hero-texte{position:relative !important;z-index:2 !important;max-width:760px !important;margin:0 auto !important;padding:72px 20px 56px !important}
@@ -456,7 +456,7 @@ body.valora-visite .hero h1 i{display:block !important;margin-top:10px;font-styl
 body.valora-visite .hero .hero-texte>p{color:#f1ede5 !important;font-size:15.5px !important;line-height:1.6 !important;margin:18px auto 0 !important;max-width:600px}
 body.valora-visite .hero .chercheur{background:rgba(36,39,44,.94) !important;border:1px solid var(--vf) !important;border-radius:22px !important;box-shadow:none !important;padding:18px !important;margin:26px auto 0 !important;max-width:520px !important;text-align:start !important}
 body.valora-visite .hero .chercheur label span{color:#cfcac1 !important}
-body.valora-visite .hero .chercheur select,body.valora-visite .hero .chercheur input{background:#1b1d21 !important;color:#f5f2ec !important;border:1px solid rgba(245,242,236,.2) !important;border-radius:12px !important;color-scheme:dark}
+body.valora-visite .hero .chercheur select,body.valora-visite .hero .chercheur input{background:#3F2617 !important;color:#f5f2ec !important;border:1px solid rgba(245,242,236,.2) !important;border-radius:12px !important;color-scheme:dark}
 body.valora-visite .hero .chercheur button[type=submit]{display:flex !important;align-items:center !important;justify-content:center !important;gap:10px !important;width:100% !important;min-height:52px !important;border:0 !important;border-radius:999px !important;background:var(--vg) !important;color:#141518 !important;font:600 12.5px/1.25 Heebo,sans-serif !important;letter-spacing:.1em !important;text-transform:uppercase !important;padding:10px 18px !important}
 body.valora-visite .hero .chercheur button[type=submit] svg{display:none !important}
 body.valora-visite .hero .chercheur button[type=submit] svg:last-of-type{display:inline-block !important;width:18px !important;height:18px !important;fill:currentColor !important}
@@ -480,7 +480,7 @@ body.valora-visite .rail .carte .meta svg{stroke:#D9A93A !important;color:#D9A93
 body.valora-visite .rail .carte .btn-noir{width:100% !important}
 body.valora-visite .hub-carte .btn-noir{min-height:0 !important;padding:0 !important;background:none !important;color:#F6DC8C !important}
 
-body.valora-visite .bande{border-top:1px solid var(--vf);border-bottom:1px solid var(--vf);background:#1b1d21 !important}
+body.valora-visite .bande{border-top:1px solid var(--vf);border-bottom:1px solid var(--vf);background:#3F2617 !important}
 body.valora-visite .bande .petit{color:#cfcac1 !important;letter-spacing:.18em;text-transform:uppercase;font-size:11px !important}
 body.valora-visite .bande .marcheur{content:url(/img/picto-hassid-or-lumiere.svg)}
 body.valora-visite .bande .lieux,body.valora-visite .bande .lieux span{color:#f5f2ec !important}
@@ -534,7 +534,7 @@ body.valora-visite .ticket .btn-noir{width:100% !important}
 body.valora-visite .ticket .btn-noir svg,body.valora-visite .ticket .btn-noir img{display:none !important}
 body.valora-visite .ticket .wa{color:#f5f2ec !important;justify-content:center}
 body.valora-visite .ticket .wa svg{fill:currentColor !important}
-body.valora-visite #tours{background:#1b1d21 !important;color:#f5f2ec !important}
+body.valora-visite #tours{background:#3F2617 !important;color:#f5f2ec !important}
 body.valora-visite #tours h2,body.valora-visite #tours h3,body.valora-visite #tours h3 a,body.valora-visite #tours li{color:#f5f2ec !important}
 body.valora-visite #tours p{color:#cfcac1 !important}
 body.valora-visite #tours h2 i{background:linear-gradient(100deg,#F6DC8C,#E2B44A 45%,#C8902A) !important;-webkit-background-clip:text !important;background-clip:text !important}
@@ -554,7 +554,7 @@ html.strip-vis body.valora .nav{top:0 !important}
 body.valora .nav .droite{display:flex !important;align-items:center !important}
 body.valora .nav .droite::before{content:"\5D1\5F4\5D4";order:-1;font-family:Heebo,sans-serif;font-size:12.5px;line-height:1;color:#cfcac1;opacity:.85;margin-inline-end:12px;direction:rtl;unicode-bidi:isolate;letter-spacing:0}
 body.valora .lead-hero3 .lead-fil{left:0 !important;right:0 !important;width:100% !important;max-width:none !important;margin:0 !important;padding:0 20px !important;box-sizing:border-box}
-body.valora-visite .fiche-carte,body.valora-visite .deux-cartes>div{background:#24272c !important;border:1px solid rgba(217,169,58,.3) !important;border-radius:20px !important;box-shadow:none !important;color:#f5f2ec !important}
+body.valora-visite .fiche-carte,body.valora-visite .deux-cartes>div{background:#3F2617 !important;border:1px solid rgba(217,169,58,.3) !important;border-radius:20px !important;box-shadow:none !important;color:#f5f2ec !important}
 body.valora-visite .fiche-carte dt{color:#cfcac1 !important}
 body.valora-visite .fiche-carte dd{color:#f5f2ec !important}
 body.valora-visite .fiche-carte .fiche-prix b{color:#F6DC8C !important}
@@ -575,7 +575,7 @@ html body.valora.valora-visite .ticket img.ticket-hassid{filter:none !important}
 /* ===== Lyon en CLAIR v2 (Moshé 27/10 15 h : « pas tout le site en noir ») : visites + guides, en-tête et barre basse restent sombres ===== */
 html body.valora.valora-visite main .ss,html body.valora.valora-visite .of-lyon,html body.valora.valora-visite .inspire,html body.valora.valora-visite .preuves,html body.valora.valora-visite #tours,html body.valora.valora-visite main section{background-color:#f7f3ec !important;color:#1c1d20 !important}
 html body.valora.valora-visite main .ss.beige,html body.valora.valora-visite #tours.ss.beige,html body.valora.valora-visite .of-lyon{background:#f0e9dc !important}
-html body.valora.valora-visite main .ss.bande{background:#1b1d21 !important}
+html body.valora.valora-visite main .ss.bande{background:#3F2617 !important}
 html body.valora.valora-visite main h2,html body.valora.valora-visite main h3,html body.valora.valora-visite main h3 a,html body.valora.valora-visite main h4,html body.valora.valora-visite main .dk-h2,html body.valora.valora-visite .inspire .tete h2,html body.valora.valora-visite #tours h2,html body.valora.valora-visite #tours h3,html body.valora.valora-visite #tours h3 a{color:#1c1d20 !important}
 html body.valora.valora-visite main h2 i,html body.valora.valora-visite main h3 i,html body.valora.valora-visite .citation .photo-cit p i,html body.valora.valora-visite #tours h2 i{background:linear-gradient(100deg,#B98522,#7E5410) !important;-webkit-background-clip:text !important;background-clip:text !important;-webkit-text-fill-color:transparent !important;color:transparent !important;font-style:normal !important}
 html body.valora.valora-visite main p,html body.valora.valora-visite main .sous,html body.valora.valora-visite main .of-sous,html body.valora.valora-visite #tours p,html body.valora.valora-visite main li{color:#4a4640 !important}
@@ -616,7 +616,7 @@ html body.valora.valora-visite main .shabbat,html body.valora.valora-visite main
 html body.valora.valora-visite main .shabbat .sh-d,html body.valora.valora-visite main .shabbat b{color:#E2B44A !important}
 html body.valora.valora-clair.valora-clair.valora-clair main .ss,html body.valora.valora-clair.valora-clair.valora-clair .of-lyon,html body.valora.valora-clair.valora-clair.valora-clair .inspire,html body.valora.valora-clair.valora-clair.valora-clair .preuves,html body.valora.valora-clair.valora-clair.valora-clair #tours,html body.valora.valora-clair.valora-clair.valora-clair main section{background-color:#f7f3ec !important;color:#1c1d20 !important}
 html body.valora.valora-clair.valora-clair.valora-clair main .ss.beige,html body.valora.valora-clair.valora-clair.valora-clair #tours.ss.beige,html body.valora.valora-clair.valora-clair.valora-clair .of-lyon{background:#f0e9dc !important}
-html body.valora.valora-clair.valora-clair.valora-clair main .ss.bande{background:#1b1d21 !important}
+html body.valora.valora-clair.valora-clair.valora-clair main .ss.bande{background:#3F2617 !important}
 html body.valora.valora-clair.valora-clair.valora-clair main h2,html body.valora.valora-clair.valora-clair.valora-clair main h3,html body.valora.valora-clair.valora-clair.valora-clair main h3 a,html body.valora.valora-clair.valora-clair.valora-clair main h4,html body.valora.valora-clair.valora-clair.valora-clair main .dk-h2,html body.valora.valora-clair.valora-clair.valora-clair .inspire .tete h2,html body.valora.valora-clair.valora-clair.valora-clair #tours h2,html body.valora.valora-clair.valora-clair.valora-clair #tours h3,html body.valora.valora-clair.valora-clair.valora-clair #tours h3 a{color:#1c1d20 !important}
 html body.valora.valora-clair.valora-clair.valora-clair main h2 i,html body.valora.valora-clair.valora-clair.valora-clair main h3 i,html body.valora.valora-clair.valora-clair.valora-clair .citation .photo-cit p i,html body.valora.valora-clair.valora-clair.valora-clair #tours h2 i{background:linear-gradient(100deg,#B98522,#7E5410) !important;-webkit-background-clip:text !important;background-clip:text !important;-webkit-text-fill-color:transparent !important;color:transparent !important;font-style:normal !important}
 html body.valora.valora-clair.valora-clair.valora-clair main p,html body.valora.valora-clair.valora-clair.valora-clair main .sous,html body.valora.valora-clair.valora-clair.valora-clair main .of-sous,html body.valora.valora-clair.valora-clair.valora-clair #tours p,html body.valora.valora-clair.valora-clair.valora-clair main li{color:#4a4640 !important}
@@ -739,7 +739,7 @@ body.valora.sans-wp .kwp-hero-wp,body.valora.sans-wp .kwp-hero-wp-tel{display:no
 /* ===== Pages chalet : « Le chalet en images » (27/10, galerie sortie de la bannière) ===== */
 body.valora .chalet-images h2{margin-bottom:24px !important}
 body.valora .ci-grille{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-body.valora .ci-tuile{display:block;margin:0;padding:0;border:1px solid rgba(217,169,58,.18);border-radius:16px;overflow:hidden;background:#24272c;cursor:zoom-in;aspect-ratio:4/3;position:relative}
+body.valora .ci-tuile{display:block;margin:0;padding:0;border:1px solid rgba(217,169,58,.18);border-radius:16px;overflow:hidden;background:#3F2617;cursor:zoom-in;aspect-ratio:4/3;position:relative}
 body.valora .ci-tuile[hidden]{display:none}
 body.valora .ci-tuile:first-child{grid-column:1/-1;aspect-ratio:4/3}
 body.valora .ci-tuile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
@@ -782,13 +782,13 @@ html[dir="rtl"] body.valora .ci-tout::after{content:"\2190"}
   [dir="rtl"] .ci-prv,[dir="rtl"] .ci-nxt{grid-column:auto}
 }
 /* galerie plein écran existante (#galerie) passée en sombre */
-body.valora .gal{background:#141518 !important;color:#f5f2ec !important}
-body.valora .gal .gal-side{background:#141518 !important}
+body.valora .gal{background:#3F2617 !important;color:#f5f2ec !important}
+body.valora .gal .gal-side{background:#3F2617 !important}
 html body.valora .gal .gal-nom,html body.valora .gal .gal-piece h3{color:#f5f2ec !important}
 html body.valora .gal .gal-som a{color:#cfcac1 !important}
 html body.valora .gal .gal-som a[aria-current="true"]{color:#F6DC8C !important}
-body.valora .gal .gal-grid figure{background:#24272c !important;border-radius:12px}
-body.valora .gal-x{background:#24272c !important;color:#f5f2ec !important;border:1px solid rgba(217,169,58,.5) !important}
+body.valora .gal .gal-grid figure{background:#3F2617 !important;border-radius:12px}
+body.valora .gal-x{background:#3F2617 !important;color:#f5f2ec !important;border:1px solid rgba(217,169,58,.5) !important}
 body.valora .gal-back{color:#f5f2ec !important}
 
 /* Icône du menu : trois traits crème (Moshé 27/10 : un seul trait visible) */
@@ -805,7 +805,7 @@ body.valora .nav .menu[aria-expanded="true"] span::after{transform:translateY(-6
 @media (max-width:760px){body.valora .ac-hero img,body.valora .ac-hero video{object-position:50% 78% !important}}
 
 /* Menu ouvert (panneau) en sombre : titres crème, bouton doré (Moshé 27/10) */
-body.valora .panneau{background:#141518 !important;color:#f5f2ec !important}
+body.valora .panneau{background:#3F2617 !important;color:#f5f2ec !important}
 body.valora .panneau *{border-color:rgba(217,169,58,.22) !important}
 body.valora .panneau nav a{color:#f5f2ec !important}
 body.valora .panneau nav a small{color:#cfcac1 !important}
@@ -897,9 +897,9 @@ html body.valora:not(#z1):not(#z2):not(#z3):not(#z4) #tours.ac-lyon .ac-guide a:
 html[dir="rtl"] body.valora:not(#z1):not(#z2):not(#z3):not(#z4) #tours.ac-lyon .ac-guide a::after{content:"←"}
 
 /* Séparation bloc final noir / pied noir : pied plus profond + filet doré (Moshé 28/10) */
-body.valora footer.pied{background:#0B0C0E !important;position:relative;border-top:0 !important;padding-top:48px !important}
+body.valora footer.pied{background:#3F2617 !important;position:relative;border-top:0 !important;padding-top:48px !important}
 body.valora footer.pied::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(320px,70%);height:1px;background:linear-gradient(90deg,transparent,#E2B44A 50%,transparent)}
-body.valora footer.pied::after{content:"";position:absolute;top:-5px;left:50%;width:9px;height:9px;transform:translateX(-50%) rotate(45deg);background:#0B0C0E;border:1px solid #E2B44A}
+body.valora footer.pied::after{content:"";position:absolute;top:-5px;left:50%;width:9px;height:9px;transform:translateX(-50%) rotate(45deg);background:#3F2617;border:1px solid #E2B44A}
 html[dir="rtl"] body.valora:not(#z1):not(#z2):not(#z3):not(#z4) #tours.ac-lyon .ac-boutons a{letter-spacing:0 !important}
 
 /* PRIX-30-10 */ /* prix « à partir de » des cartes chalet et du bloc des prix (Moshé 30/10) */

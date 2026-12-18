@@ -770,7 +770,7 @@ body.menu-ouvert{overflow:hidden}
 .dk-g-ligne:has(.hashgaha){padding-inline-start:100px;min-height:84px}
 
 /* BLOC LEAD : bannière 3, pages Alpes et van (_lead.py) */
-.lead-hero3{position:relative;height:100svh;min-height:560px;max-height:920px;overflow:hidden;background:#1C1B1F;color:#FFFAED}
+.lead-hero3{position:relative;height:100svh;min-height:560px;max-height:920px;overflow:hidden;background:#3F2617;color:#FFFAED}
 .lead-hero3 > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;opacity:.96;filter:saturate(1)}
 .lead-hero3::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,19,22,0) 0%,rgba(20,19,22,.12) 45%,rgba(20,19,22,.72) 100%)}
 .lead3-texte{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 24px 52px;color:#FFFAED;max-width:1248px;margin:0 auto}
@@ -858,7 +858,7 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-prog{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:12px 14px;min-height:28px;margin:0 0 30px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-prog-txt{grid-column:2;justify-self:end;font-size:11px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:#111111}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-barre{grid-column:1 / -1;height:1px;background:#E6E6E6;overflow:hidden}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-barre i{display:block;height:100%;width:33%;background:#111111;transition:width .3s}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-barre i{display:block;height:100%;width:33%;background:#3F2617;transition:width .3s}
 /* tetes d'ecran */
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tete{margin:0 0 30px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) main .pf-tete h2{margin:0!important;font-size:26px!important;line-height:1.2!important;letter-spacing:.08em!important;outline:none}
@@ -871,11 +871,11 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-l-t{display:grid;gap:3px;min-width:0}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-l-t b{font-size:13.5px;font-weight:400!important;letter-spacing:.1em;text-transform:uppercase;line-height:1.25;color:#111111}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-l-t small{font-size:13px;line-height:1.3;color:#6B6B6B}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-fl{width:9px;height:9px;border-top:1px solid #111111;border-right:1px solid #111111;transform:rotate(45deg);justify-self:center}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-fl{width:9px;height:9px;border-top:1px solid #3F2617;border-right:1px solid #3F2617;transform:rotate(45deg);justify-self:center}
 html[dir=rtl] .pf-ligne .pf-fl{transform:rotate(-135deg)!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-ligne:hover,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-ligne:has(input:checked){background:#F4F4F2}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-ligne:has(input:checked) b{color:#5B3A29}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-ligne:has(input:focus-visible){outline:2px solid #111111;outline-offset:-2px}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-ligne:has(input:focus-visible){outline:2px solid #3F2617;outline-offset:-2px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-wa{margin:20px 0 0;text-align:center;font-size:14px;color:#6B6B6B!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-wa a{color:#111111!important;text-decoration:underline;text-underline-offset:3px}
 /* champs */
@@ -885,7 +885,7 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-champ label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6B6B6B}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-champ :is(input,select,textarea){width:100%;box-sizing:border-box;min-height:48px;padding:11px 13px;border:1px solid #CFCFCF;border-radius:4px;background:#FFFFFF;color:#111111;font-size:16px;font-weight:300;box-shadow:none;color-scheme:light}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-champ textarea{min-height:88px;resize:vertical}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-champ :is(input,select,textarea):focus{outline:none;border-color:#111111}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-champ :is(input,select,textarea):focus{outline:none;border-color:#3F2617}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-champ ::placeholder{color:#9A9A9A}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-champ [aria-invalid=true]{border-color:#9B2C1F}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -896,7 +896,7 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) main .pf-tete h2:lang(he),html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) main .pf-hero h1:lang(he){letter-spacing:0!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):has(#formDemande.avance) main>section.pf:not(#pf0){padding-top:48px!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tel select{-webkit-appearance:none;appearance:none;padding:0 28px 0 12px;background:#FFFFFF url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23111' stroke-width='1.2'/%3E%3C/svg%3E") no-repeat right 10px center;font-size:15px}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-auto{position:absolute;top:100%;left:0;right:0;z-index:5;margin-top:2px;background:#FFFFFF;border:1px solid #111111;border-radius:4px;overflow:hidden}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-auto{position:absolute;top:100%;left:0;right:0;z-index:5;margin-top:2px;background:#FFFFFF;border:1px solid #3F2617;border-radius:4px;overflow:hidden}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-auto button{display:block;width:100%;text-align:start;padding:12px 14px;border:0;border-top:1px solid #E6E6E6;background:#FFFFFF;font-size:15px;font-weight:300;color:#111111;cursor:pointer}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-auto button:first-child{border-top:0}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-auto button:hover,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-auto button:focus-visible{background:#F4F4F2}
@@ -907,17 +907,17 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svcs{display:grid;grid-template-columns:1fr;gap:10px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 14px;padding:16px 16px 16px 18px;border:1px solid #CFCFCF;border-radius:4px;background:#FFFFFF;cursor:pointer;transition:border-color .15s,background-color .15s}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc:hover{border-color:#111111}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc:has(input:focus-visible){outline:2px solid #111111;outline-offset:2px}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc:hover{border-color:#3F2617}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc:has(input:focus-visible){outline:2px solid #3F2617;outline-offset:2px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc-t{display:grid;gap:4px;min-width:0}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc-t b{font-size:13.5px;font-weight:400!important;letter-spacing:.1em;text-transform:uppercase;line-height:1.3;color:#111111}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc-t small{font-size:13.5px;line-height:1.4;color:#6B6B6B}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc-p{font-style:normal;font-size:13px;color:#5B3A29}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc-add{flex:none;min-width:92px;padding:9px 12px;border:1px solid #111111;border-radius:4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-align:center;color:#111111;background:#FFFFFF}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc-add{flex:none;min-width:92px;padding:9px 12px;border:1px solid #3F2617;border-radius:4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-align:center;color:#111111;background:#FFFFFF}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc-add .d{display:none}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc-add i{font-style:normal!important}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc:has(input:checked){border-color:#111111;background:#F4F4F2}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc:has(input:checked) .pf-svc-add{background:#111111;color:#FFFFFF}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc:has(input:checked){border-color:#3F2617;background:#F4F4F2}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc:has(input:checked) .pf-svc-add{background:#3F2617;color:#FFFFFF}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc:has(input:checked) .pf-svc-add .a{display:none}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc:has(input:checked) .pf-svc-add .d{display:inline}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc-add:lang(he),html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-svc-t b:lang(he){letter-spacing:0}
@@ -926,7 +926,7 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-est:empty{display:none}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-fit{margin:10px 0 0;padding:0 0 0 14px;border-left:2px solid #6B6B6B;font-size:14px;line-height:1.5;color:#111111}
 html[dir=rtl] .pf-fit{padding:0 14px 0 0!important;border-left:0!important;border-right:2px solid #6B6B6B!important}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-fit-fits{border-color:#111111}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-fit-fits{border-color:#3F2617}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-fit-fits::before{content:'¹3  '}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-fit-below{border-color:#5B3A29}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-fit-far-below{border-color:#9B2C1F;color:#9B2C1F}
@@ -935,13 +935,13 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) #e-quand .pf-c{padding:12px 14px;font-size:14.5px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c{position:relative;display:flex;align-items:center;min-height:56px;padding:14px 18px;box-sizing:border-box;border:1px solid #CFCFCF;border-radius:4px;background:#FFFFFF;font-size:15px;line-height:1.3;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c:hover{border-color:#111111}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c:has(input:focus-visible){outline:2px solid #111111;outline-offset:2px}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c:hover{border-color:#3F2617}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c:has(input:focus-visible){outline:2px solid #3F2617;outline-offset:2px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pastilles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas{min-height:56px;padding:12px 14px;border:1px solid #CFCFCF;border-radius:4px;background:#FFFFFF;color:#111111;font-size:15px;font-weight:300;line-height:1.25;text-align:center;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas:hover{border-color:#111111}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas.on{background:#111111;border-color:#111111;color:#FFFFFF}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c:has(input:checked){background:#111111;border-color:#111111;color:#FFFFFF}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas:hover{border-color:#3F2617}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas.on{background:#3F2617;border-color:#3F2617;color:#FFFFFF}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c:has(input:checked){background:#3F2617;border-color:#3F2617;color:#FFFFFF}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c:has(input:checked) span{color:#FFFFFF!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-chips:has(> .pf-c:only-child){grid-template-columns:1fr}
 /* compteurs */
@@ -949,7 +949,7 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-cpt .lib{font-size:15px;line-height:1.3}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-cpt .cpt{display:flex;align-items:center;gap:4px;direction:ltr;flex:none}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-cpt .cpt button{width:42px;height:42px;padding:0;border:1px solid #CFCFCF;border-radius:4px;background:#FFFFFF;color:#111111;font-size:20px;font-weight:300;line-height:1;cursor:pointer}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-cpt .cpt button:hover{border-color:#111111}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-cpt .cpt button:hover{border-color:#3F2617}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-cpt .cpt input{width:44px;border:0;background:transparent;padding:0;text-align:center;font-size:19px;font-weight:300;color:#111111;-moz-appearance:textfield;appearance:textfield}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-cpt .cpt input::-webkit-outer-spin-button,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-cpt .cpt input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 /* sections repliees */
@@ -958,7 +958,7 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) details.pf-pli:last-child{border-bottom:1px solid #E6E6E6}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) details.pf-pli summary{display:flex;align-items:center;gap:10px;min-height:52px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#111111;cursor:pointer;list-style:none}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) details.pf-pli summary::-webkit-details-marker{display:none}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) details.pf-pli summary::after{content:"";margin-inline-start:auto;width:8px;height:8px;border-right:1px solid #111111;border-bottom:1px solid #111111;transform:rotate(45deg);transition:transform .2s}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) details.pf-pli summary::after{content:"";margin-inline-start:auto;width:8px;height:8px;border-right:1px solid #3F2617;border-bottom:1px solid #3F2617;transform:rotate(45deg);transition:transform .2s}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) details.pf-pli[open] summary::after{transform:rotate(-135deg)}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pli-n{font-size:11px;letter-spacing:.04em;text-transform:none;color:#5B3A29}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pli-c{padding:0 0 18px}
@@ -978,11 +978,11 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-accord .pf-erreur{display:block;margin:8px 0 0;margin-inline-start:32px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-accord.pf-manque span{color:#9B2C1F}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-nav{display:flex;align-items:center;gap:12px;margin:36px 0 0}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-nav .btn-noir:not(#pf0){min-height:52px;padding:0 34px;margin-inline-start:auto;background:#111111!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;border:1px solid #111111!important;border-radius:4px!important;font-size:12px!important;letter-spacing:.2em!important;text-transform:uppercase}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-nav .btn-noir:not(#pf0){min-height:52px;padding:0 34px;margin-inline-start:auto;background:#3F2617!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;border:1px solid #3F2617!important;border-radius:4px!important;font-size:12px!important;letter-spacing:.2em!important;text-transform:uppercase}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-nav .btn-noir:disabled{opacity:.35;cursor:default}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-nav .btn-noir:not(#pf0):lang(he){letter-spacing:0!important;font-size:15px!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-retour{grid-column:1;display:inline-flex;align-items:center;gap:8px;min-height:28px;padding:0;border:0;background:none;color:#111111;font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-retour span{width:7px;height:7px;border-left:1px solid #111111;border-bottom:1px solid #111111;transform:rotate(45deg)}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-retour span{width:7px;height:7px;border-left:1px solid #3F2617;border-bottom:1px solid #3F2617;transform:rotate(45deg)}
 html[dir=rtl] .pf-retour span{transform:rotate(-135deg)!important}
 @media (prefers-reduced-motion:no-preference){html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-form[data-dir] .pf-etape:not([hidden]){animation:pf-in .38s ease-out}html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-form[data-dir=back]{--pf-dx:-18px}html[dir=rtl] .pf-form[data-dir=fwd]{--pf-dx:-18px}html[dir=rtl] .pf-form[data-dir=back]{--pf-dx:18px}}
 @keyframes pf-in{from{opacity:0;transform:translateX(var(--pf-dx,18px))}}
@@ -1013,23 +1013,23 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl img{grid-row:1 / span 2;width:52px;height:52px;object-fit:cover;border-radius:2px;display:block}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl b{align-self:end;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;font-weight:400!important;letter-spacing:.06em;text-transform:uppercase;line-height:1.2;color:#111111}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl small{align-self:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px;line-height:1.25;color:#5B3A29;margin-top:3px}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl i{position:absolute;top:50%;margin-top:-10px;inset-inline-end:12px;width:20px;height:20px;border:1px solid #CFCFCF;box-sizing:border-box;background:#FFFFFF!important;opacity:1!important;border-radius:50%;background:#111111;opacity:0;transition:opacity .15s}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl i{position:absolute;top:50%;margin-top:-10px;inset-inline-end:12px;width:20px;height:20px;border:1px solid #CFCFCF;box-sizing:border-box;background:#FFFFFF!important;opacity:1!important;border-radius:50%;background:#3F2617;opacity:0;transition:opacity .15s}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:has(input:checked) i::after{content:"";position:absolute;left:6px;top:3px;width:4px;height:8px;border-right:1.5px solid #FFFFFF;border-bottom:1.5px solid #FFFFFF;transform:rotate(45deg)}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:has(input:checked){border:2px solid #111111;padding:5px 39px 5px 5px}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:has(input:checked){border:2px solid #3F2617;padding:5px 39px 5px 5px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl{--x:0}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:has(input:checked) i{background:#111111!important;border-color:#111111}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:has(input:focus-visible){outline:2px solid #111111;outline-offset:2px}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:has(input:checked) i{background:#3F2617!important;border-color:#3F2617}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:has(input:focus-visible){outline:2px solid #3F2617;outline-offset:2px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl b:lang(he){letter-spacing:0}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tls{display:grid;grid-template-columns:1fr;gap:8px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-mcs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-mc{position:relative;display:grid;justify-items:center;align-content:center;gap:8px;height:112px;padding:8px;box-sizing:border-box;border:1px solid #CFCFCF;border-radius:4px;background:#FFFFFF;text-align:center;font-size:13.5px;line-height:1.25;cursor:pointer}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-mc input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-mc img{width:48px;height:48px;display:block}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-mc:has(input:checked){border:2px solid #111111;padding:7px;background:#F4F4F2}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-mc:has(input:focus-visible){outline:2px solid #111111;outline-offset:2px}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-mc:has(input:checked){border:2px solid #3F2617;padding:7px;background:#F4F4F2}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-mc:has(input:focus-visible){outline:2px solid #3F2617;outline-offset:2px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pastilles{grid-template-columns:repeat(3,1fr)!important;gap:8px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas{min-height:44px;padding:6px 6px;font-size:13px;letter-spacing:.02em}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas.on{background:#111111!important;border-color:#111111!important;color:#FFFFFF!important}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas.on{background:#3F2617!important;border-color:#3F2617!important;color:#FFFFFF!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas.on span{color:#FFFFFF!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-perso{margin:0;font-size:17px;line-height:1.45;color:#111111}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-notes{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
@@ -1087,10 +1087,10 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-nivs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-niv{position:relative;display:flex;align-items:center;justify-content:center;min-height:38px;padding:4px 6px;box-sizing:border-box;border:1px solid #CFCFCF;border-radius:4px;background:#FFFFFF;font-size:12.5px;line-height:1.15;text-align:center;cursor:pointer}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-niv input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-niv:has(input:checked){background:#111111;border-color:#111111;color:#FFFFFF}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-niv:has(input:focus-visible){outline:2px solid #111111;outline-offset:2px}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-niv:has(input:checked){background:#3F2617;border-color:#3F2617;color:#FFFFFF}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-niv:has(input:focus-visible){outline:2px solid #3F2617;outline-offset:2px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-ess{margin:10px 0 0}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-ess-b{min-height:40px;padding:0 16px;border:1px solid #111111;border-radius:4px;background:#FFFFFF;color:#111111;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-ess-b{min-height:40px;padding:0 16px;border:1px solid #3F2617;border-radius:4px;background:#FFFFFF;color:#111111;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-ess-b:lang(he){letter-spacing:0}
 /* 03/11 : page /merci/ en charte LV */
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) main>section.pf-merci:not(#pf0){padding:56px 24px 72px!important;background:#FFFFFF}
@@ -1101,7 +1101,7 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) main .pf-merci h1{margin:14px 0 0!important;font-size:clamp(24px,4vw,38px)!important;font-weight:300!important;letter-spacing:.08em!important;line-height:1.2!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) main .pf-merci h1:lang(he){letter-spacing:0!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-merci-t{margin:16px auto 0;max-width:30em;font-size:16px;line-height:1.55;color:#111111}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-merci-b:not(#pf0){display:inline-flex;align-items:center;gap:10px;margin-top:30px;min-height:52px;padding:0 28px;background:#111111!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;border:1px solid #111111!important;border-radius:4px!important;font-size:12px!important;letter-spacing:.18em!important;text-transform:uppercase}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-merci-b:not(#pf0){display:inline-flex;align-items:center;gap:10px;margin-top:30px;min-height:52px;padding:0 28px;background:#3F2617!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;border:1px solid #3F2617!important;border-radius:4px!important;font-size:12px!important;letter-spacing:.18em!important;text-transform:uppercase}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-merci-b svg{width:18px;height:18px;fill:currentColor}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-merci-r{margin-top:26px;font-size:13px}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-merci-r a{color:#111111!important;text-decoration:underline;text-underline-offset:3px}
@@ -1168,14 +1168,14 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-niv,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl{position:relative;overflow:hidden;border:1px solid #CFCFCF;border-radius:4px;background:#FFFFFF;color:#111111;transition:background-color .16s cubic-bezier(.23,1,.32,1),border-color .16s cubic-bezier(.23,1,.32,1),color .16s cubic-bezier(.23,1,.32,1),transform .16s cubic-bezier(.23,1,.32,1)}
 /* lv.css colle « label>span{color:#5E5E5E!important} » avec 8 :not(#lv) : c'est ce gris qui rendait le choix coche illisible sur le noir (le :is() de cette regle contient #formContact : 9 identifiants). Prefixe renforce : 9 :not(#lv). */
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):not(#lv8):not(#lv9) .pf-c span,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):not(#lv8):not(#lv9) .pf-pas span,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):not(#lv8):not(#lv9) .pf-niv span{color:#111111!important}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c:hover,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas:hover,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-niv:hover,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:hover{border-color:#111111}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c:has(input:checked),html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas.on,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-niv:has(input:checked),html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:has(input:checked){background:#111111;border-color:#111111;color:#A88F5E}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c:hover,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas:hover,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-niv:hover,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:hover{border-color:#3F2617}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c:has(input:checked),html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas.on,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-niv:has(input:checked),html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:has(input:checked){background:#3F2617;border-color:#3F2617;color:#A88F5E}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):not(#lv8):not(#lv9) .pf-c:has(input:checked) span,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):not(#lv8):not(#lv9) .pf-niv:has(input:checked) span,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):not(#lv8):not(#lv9) .pf-c:has(input:checked) b,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):not(#lv8):not(#lv9) .pf-c:has(input:checked) small,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):not(#lv8):not(#lv9) .pf-pas.on span{color:#A88F5E!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):not(#lv8):not(#lv9) .pf-bn small span{color:inherit!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):not(#lv8):not(#lv9) .pf-tl b{color:#111111!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):not(#lv8):not(#lv9) .pf-tl:has(input:checked) b,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7):not(#lv8):not(#lv9) .pf-tl:has(input:checked) small{color:#A88F5E!important}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:has(input:checked) i{background:#A88F5E!important;border-color:#A88F5E!important}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:has(input:checked) i::after{border-color:transparent #111111 #111111 transparent}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl:has(input:checked) i::after{border-color:transparent #3F2617 #3F2617 transparent}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-c::before,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-pas::before,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-niv::before,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tl::before{content:"";position:absolute;top:0;bottom:0;left:0;right:0;z-index:1;pointer-events:none;opacity:0;transform:translateX(-110%);background:linear-gradient(105deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.5) 50%,rgba(255,255,255,0) 72%)}
 @media (prefers-reduced-motion:no-preference){
   html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-flash::before{animation:pf-brille .7s cubic-bezier(.4,0,.2,1) 1}
@@ -1191,11 +1191,11 @@ html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-seg:hover{color:#111111}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-seg:has(input:checked){color:#111111;font-weight:400}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-seg:has(input:checked)::after{opacity:1;transform:scaleX(1)}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-seg:has(input:focus-visible){outline:2px solid #111111;outline-offset:-2px}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-seg:has(input:focus-visible){outline:2px solid #3F2617;outline-offset:-2px}
 /* (c) champs : filet bas seul */
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-champ :is(input,select,textarea){border:0;border-bottom:1px solid #CFCFCF;border-radius:0;background-color:transparent;padding:6px 0 8px;min-height:44px;box-shadow:none;font-family:inherit;-webkit-appearance:none;appearance:none;transition:border-color .16s ease-out,box-shadow .16s ease-out}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-champ textarea{min-height:52px;height:52px;resize:none}
-html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-champ :is(input,select,textarea):focus{border-bottom-color:#111111;box-shadow:0 1px 0 0 #111111;outline:none}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-champ :is(input,select,textarea):focus{border-bottom-color:#3F2617;box-shadow:0 1px 0 0 #111111;outline:none}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-champ input[type=date]{display:block;text-align:start}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-champ input[type=date]::-webkit-date-and-time-value{text-align:start}
 html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-tel select{padding:6px 22px 8px 0;background-position:right 2px center}
@@ -1643,7 +1643,7 @@ body .dk-suite>li>a::after{content:"";position:absolute;inset:0}
 .kwp-pied{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:16px;border-top:1px solid #E2DCCF}
 .kwp-dispo{margin-bottom:18px!important}  /* pieds des deux cartes alignés en bas (Moshé 19/10 « c pas droit ») */
 .kwp-pied img{width:46px;height:46px}
-.kwp-bandeau{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;margin-top:28px;padding:22px 24px;border-radius:12px;background:#141416;color:#C9D2D4}
+.kwp-bandeau{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;margin-top:28px;padding:22px 24px;border-radius:12px;background:#3F2617;color:#C9D2D4}
 .kwp-bandeau span{font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase}
 .kwp-bandeau img{width:100%;max-width:420px;height:auto}
 .kwp-seul-bandeau .kwp-bandeau{margin-top:0}
@@ -1661,7 +1661,7 @@ body .dk-suite>li>a::after{content:"";position:absolute;inset:0}
 @media (min-width:1000px){.kwp-cartes.kwp-cinq{grid-template-columns:repeat(6,minmax(0,1fr))}.kwp-cartes.kwp-cinq>.kwp-carte{grid-column:span 2}.kwp-cartes.kwp-cinq>.kwp-carte:nth-child(4){grid-column:2/span 2}.kwp-cartes.kwp-cinq>.kwp-carte:nth-child(5){grid-column:4/span 2}}
 @media (min-width:700px){.kwp-mini-v.kwp-cinq>.kwp-v:last-child{grid-column:1/-1;justify-self:center;width:100%;max-width:420px}}
 /* pages hiver et Alpes (19/10) : noir #141416, or #C9A961, or lumière #E3BE80, givre #C9D2D4, clair #FAF7F0 */
-body.kwp-hiver{background:#141416}
+body.kwp-hiver{background:#3F2617}
 .kwp-hero-wp{display:flex;flex-direction:column;align-items:flex-start;gap:2px;direction:ltr;margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid rgba(201,169,97,.45)}
 .kwp-hero-wp img{width:100%;max-width:360px;height:auto;display:block;margin-inline-start:-8px}
 @media (min-width:900px){.kwp-hero-wp img{max-width:520px}}
@@ -1679,7 +1679,7 @@ body.kwp-hiver{background:#141416}
 .kwp-hiver .dk-g-tete{color:#E3BE80}
 .kwp-hiver main>:not(.lead-final,.lead-hero3) .pill{color:#FAF7F0;border-color:rgba(201,169,97,.55)}
 .kwp-lieu{padding-inline-end:96px}
-.kwp-hiver .ss.beige{background:#141416;border-block:1px solid rgba(201,169,97,.3)}
+.kwp-hiver .ss.beige{background:#3F2617;border-block:1px solid rgba(201,169,97,.3)}
 .kwp-hiver :is(.dk-cartes>li,.beige .dk-cartes>li,.dk-note p,.beige.dk-note p,.dk-suite>li,.chips li,.minyan-corps,.shabbat){background:rgba(250,247,240,.05);color:#C9D2D4;border:1px solid rgba(201,169,97,.28)!important}
 .kwp-hiver .dk-cartes>li>b,.kwp-hiver .conseils b{color:#FAF7F0}
 .kwp-hiver .conseils ul,.kwp-hiver .conseils li,.kwp-hiver .faq details{border-color:rgba(201,169,97,.28)}
@@ -1749,7 +1749,7 @@ main>.ss:last-child:not(.lead-final){padding-bottom:72px}
 /* fondu entre la charte Mishpacha et la charte hiver (19/10) : le script data-kwp-vt l'annule hors changement de charte */
 @view-transition{navigation:auto}
 /* l'ancienne page s'efface sur le fond de la charte d'arrivée (noir en entrant, vert en revenant), puis la nouvelle apparaît */
-html[data-vt=hiver]::view-transition{background:#141416}
+html[data-vt=hiver]::view-transition{background:#3F2617}
 html[data-vt=mishpacha]::view-transition{background:#2D5132}
 ::view-transition-old(root){animation:kwp-vt-sort .3s cubic-bezier(.4,0,1,1) both}
 ::view-transition-new(root){animation:kwp-vt-entre .35s cubic-bezier(0,0,.2,1) .25s both}
@@ -2174,7 +2174,7 @@ body:has(.ac-hero) .ticket-zone{margin-top:24px}
 /* Accueil « rêve » (25/10) : bande de 4 visuels sous le chercheur */
 body:has(.ac-hero) .ss.reve{margin-top:0;padding:14px 0 0;background:var(--creme,#FAF6F0)}
 .reve-grille{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.reve-grille figure{margin:0;position:relative;aspect-ratio:4/5;overflow:hidden;background:#1C1B1F}
+.reve-grille figure{margin:0;position:relative;aspect-ratio:4/5;overflow:hidden;background:#3F2617}
 .reve-grille img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .reve-grille figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;color:#FFFAED;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;background:linear-gradient(180deg,rgba(20,19,22,0),rgba(20,19,22,.72))}
 @media (min-width:900px){.reve-grille{grid-template-columns:repeat(4,1fr);gap:14px}.reve-grille figure{aspect-ratio:3/4}.reve-grille figcaption{font-size:13px;padding:44px 18px 16px}}
