@@ -52,6 +52,12 @@ BLOC = """
 {P} main>section.kwp-accueil .kwp-carte{{border:1px solid rgba(194,168,116,.55) !important;padding:0 0 22px !important;background:rgba(255,255,255,.035) !important}}
 {P} main>section.kwp-accueil .kwp-carte .kwp-corps{{padding:18px 18px 0 !important}}
 {P} main>section.kwp-accueil .kwp-carte .kwp-photo{{margin:0 !important}}
+/* demarcations (Moshe 18/12 : « toujours le meme probleme ») : filet dore entre deux blocs de meme fond */
+{P} header.mt-tete{{box-shadow:0 1px 0 rgba(194,168,116,.5) !important}}
+{P} footer.pied{{border-top:1px solid rgba(194,168,116,.55) !important}}
+{P} footer.pied .logo-pied{{margin-top:36px !important;padding-top:36px !important;border-top:1px solid rgba(194,168,116,.55) !important}}
+{P} footer.pied .legal{{margin-top:0 !important}}
+{P} main>.mr-filet{{border-top:1px solid rgba(168,143,94,.5) !important}}
 /* ===/MAR-1812=== */
 """.replace("{P}", P).replace("{C}", CHOCO).replace("{{", "{").replace("}}", "}")
 
@@ -77,6 +83,25 @@ def main():
         a = io.open(f, encoding="utf-8").read()
         b = re.sub(r'style="[^"]*"', lambda m: css(m.group(0)), a)
         b = re.sub(r'(<meta name="theme-color" content=")#(?:111111|111|000000|141416)(")', r"\g<1>" + CHOCO + r"\2", b, flags=re.I)
+        if a != b:
+            io.open(f, "w", encoding="utf-8", newline="").write(b)
+            h += 1
+    # filet entre deux sections voisines de meme fond : pose par js/entete.js (classe mr-filet), version du script relevee
+    JS = """
+/* MAR-1812 : deux sections voisines de meme fond recoivent un filet dore (classe mr-filet, style dans lv.css) */
+(function(){function fond(e){while(e&&e!==document.documentElement){var c=getComputedStyle(e).backgroundColor;if(c&&c!=='rgba(0, 0, 0, 0)'&&c!=='transparent')return c;e=e.parentElement}return 'rgb(255, 255, 255)'}
+function poser(){var s=document.querySelectorAll('main>section,main>div.ticket-zone'),p=null;for(var i=0;i<s.length;i++){var e=s[i];if(!e.offsetHeight||/(^| )(hero|ac-hero|bn-hero)( |$)/.test(e.className)){p=null;continue}var f=fond(e);if(p===f&&!e.querySelector(':scope>img:first-child,:scope>picture:first-child,:scope>video:first-child'))e.classList.add('mr-filet');p=f}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',poser);else poser()})();
+/* /MAR-1812 */
+"""
+    p = "js/entete.js"
+    a = io.open(p, encoding="utf-8").read()
+    b = re.sub(r"\n?/\* MAR-1812 :.*?/\* /MAR-1812 \*/\n?", "\n", a, flags=re.S).rstrip("\n") + "\n" + JS
+    if a != b:
+        io.open(p, "w", encoding="utf-8", newline="").write(b)
+    for f in glob.glob("**/*.html", recursive=True):
+        a = io.open(f, encoding="utf-8").read()
+        b = a.replace("js/entete.js?v=1611", "js/entete.js?v=1812")
         if a != b:
             io.open(f, "w", encoding="utf-8", newline="").write(b)
             h += 1
