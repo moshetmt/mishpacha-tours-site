@@ -83,8 +83,26 @@ section.kwp-accueil .mr-rail-barre i{{background:#FFFFFF}}
 {P} main .ac-portes .hub-carte h3{{font-size:13px !important}}
 {P} main .ac-portes .hub-carte p{{font-size:12px !important}}
 }}
+/* marron sur marron (Moshe 18/12, variante 4) : en-tete blanc a logo chocolat des qu'il est plein, cartes de chalets blanches sur la section chocolat */
+{Q1} header.mt-tete,{Q2} header.mt-tete{{background:#FFFFFF !important;box-shadow:0 1px 0 rgba(168,143,94,.7) !important}}
+{Q1} header.mt-tete :is(.mt-mot,summary .mt-code),{Q2} header.mt-tete :is(.mt-mot,summary .mt-code){{color:{C} !important;-webkit-text-fill-color:{C} !important}}
+{Q1} header.mt-tete .mt-picto,{Q2} header.mt-tete .mt-picto{{filter:none !important}}
+{Q1} header.mt-tete .mt-burger span,{Q2} header.mt-tete .mt-burger span{{background:{C} !important}}
+{P} main>section.kwp-accueil .kwp-carte,{P} main>section.kwp-accueil .kwp-carte :is(.kwp-corps,.kwp-pied){{background:#FFFFFF !important;border-color:#FFFFFF !important}}
+{P} main>section.kwp-accueil .kwp-carte :is(h3,h3 a,b,strong,.kwp-prix,.kwp-pied a){{color:{C} !important;-webkit-text-fill-color:{C} !important}}
+{P} main>section.kwp-accueil .kwp-carte :is(li,li span,.kwp-chiffres,.kwp-chiffres span){{color:#4A3A30 !important;-webkit-text-fill-color:#4A3A30 !important}}
+{P} main>section.kwp-accueil .kwp-carte :is(.kwp-lieu,.kwp-dispo){{color:#7A6440 !important;-webkit-text-fill-color:#7A6440 !important}}
+{P} main>section.kwp-accueil .kwp-carte .kwp-chiffres svg{{stroke:#7A6440 !important}}
+{P} main>section.kwp-accueil .kwp-carte a{{text-decoration-color:#A88F5E !important;border-color:#A88F5E !important}}
+/* au telephone : la photo d'abord, seulement le nom et le lieu dessous, toute la carte mene a la fiche (Moshe 18/12 : « plus de photos que de texte ») */
+@media (max-width:700px){{
+{P} main>section.kwp-accueil .kwp-carte :is(.kwp-chiffres,.kwp-lieu,.kwp-dispo,.kwp-prix,.kwp-pied){{display:none !important}}
+{P} main>section.kwp-accueil .kwp-carte{{position:relative !important;padding-bottom:14px !important}}
+{P} main>section.kwp-accueil .kwp-carte h3{{margin:0 !important}}
+{P} main>section.kwp-accueil .kwp-carte h3 a::after{{content:"" !important;position:absolute !important;inset:0 !important}}
+}}
 /* ===/MAR-1812=== */
-""".replace("{P}", P).replace("{C}", CHOCO).replace("{{", "{").replace("}}", "}")
+""".replace("{Q1}", P.replace("html body.lv", "html body.lv.lv-plein:not(.menu-ouvert)", 1)).replace("{Q2}", P.replace("html body.lv", "html body.lv:not(.lv-transp):not(.menu-ouvert)", 1)).replace("{P}", P).replace("{C}", CHOCO).replace("{{", "{").replace("}}", "}")
 
 
 def bloc(t):
