@@ -58,6 +58,9 @@ BLOC = """
 {P} footer.pied .logo-pied{{margin-top:36px !important;padding-top:36px !important;border-top:1px solid rgba(194,168,116,.55) !important}}
 {P} footer.pied .legal{{margin-top:0 !important}}
 {P} main>.mr-filet{{border-top:1px solid rgba(168,143,94,.5) !important}}
+/* bouton pose sur la photo de banniere : contour blanc, fond transparent (Moshe 18/12 : « ce bouton en marron, j'aime pas ») */
+{P} .hero-texte a.btn-hero{{background:transparent !important;background-color:transparent !important;border:1px solid #FFFFFF !important;color:#FFFFFF !important;-webkit-text-fill-color:#FFFFFF !important;box-shadow:none !important}}
+{P} .hero-texte a.btn-hero:is(:hover,:focus-visible){{background:#FFFFFF !important;color:{C} !important;-webkit-text-fill-color:{C} !important}}
 /* ===/MAR-1812=== */
 """.replace("{P}", P).replace("{C}", CHOCO).replace("{{", "{").replace("}}", "}")
 
