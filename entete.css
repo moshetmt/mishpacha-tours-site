@@ -12,7 +12,7 @@
 
 /* ---------- socle : hauteur, fond, grille ---------- */
 .mt-tete{
-  --mt-h:64px; --mt-px:16px; --mt-gap:8px; --mt-bg:#3F2617; --mt-fg:#ffffff; --mt-doux:#cfcac1;
+  --mt-h:64px; --mt-px:16px; --mt-gap:8px; --mt-bg:#2E1A10; --mt-fg:#ffffff; --mt-doux:#cfcac1;
   --mt-ph:40px;                                   /* hauteur du pictogramme (>= 60 % de la hauteur de l'en-tete) */
   --wph:44px;                                     /* echelle du lockup Winter Prestige */
   --mt-ease:cubic-bezier(.23,1,.32,1);
@@ -105,7 +105,7 @@ html[dir="rtl"] .mt-lien::after{transform-origin:right center}
   grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 20px;text-transform:none;letter-spacing:0;color:#fff;cursor:default}
 .mt-ch:not([data-ferme]):is(:hover,:focus-within) .mt-ch-menu{display:grid}
 .mt-ch-v{display:flex;align-items:center;gap:14px;padding:8px;border-radius:4px}
-.mt-ch-v img{width:88px;height:58px;object-fit:cover;border-radius:2px;flex:none;background:#3F2617}
+.mt-ch-v img{width:88px;height:58px;object-fit:cover;border-radius:2px;flex:none;background:#2E1A10}
 .mt-ch-v span{display:block;min-width:0;font:300 12.5px/1.4 Jost,Futura,"Century Gothic",Heebo,system-ui,sans-serif;color:var(--mt-doux)}
 .mt-ch-v .mt-ch-nom{display:block;margin-bottom:3px;font:300 11.5px/1.35 Jost,Futura,"Century Gothic",Heebo,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff}
 .mt-ch-tous{grid-column:1/-1;justify-self:start;margin-top:8px;padding:14px 8px;font:400 11px/1.2 Jost,Futura,"Century Gothic",Heebo,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;border-top:1px solid rgba(255,255,255,.16);align-self:stretch;width:100%}
@@ -182,7 +182,7 @@ html[dir="rtl"] .mt-tete[data-habillage="mt"] .mt-corps>.mt-cta::after{content:"
 
 /* ---------- panneau du burger (une seule source par langue, fond noir, blanc sur noir) ---------- */
 .mt-panneau{position:fixed;inset-inline:0;bottom:0;top:var(--mt-bas);z-index:62;display:flex;flex-direction:column;gap:20px;overflow:auto;overscroll-behavior:contain;
-  padding:8px max(24px,calc((100vw - 640px) / 2)) 40px;background:#3F2617;color:#fff;font:400 15px/1.4 Jost,Futura,"Century Gothic",Heebo,system-ui,sans-serif}
+  padding:8px max(24px,calc((100vw - 640px) / 2)) 40px;background:#2E1A10;color:#fff;font:400 15px/1.4 Jost,Futura,"Century Gothic",Heebo,system-ui,sans-serif}
 .mt-panneau>*{flex:none}
 .mt-panneau[hidden]{display:none}
 .mt-panneau nav a{display:block;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:22px;font-weight:300;line-height:1.25;letter-spacing:.1em;text-transform:uppercase}

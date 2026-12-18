@@ -7,8 +7,8 @@ Le texte noir sur fond blanc ne change pas. Les voiles rgba posés sur les photo
 """
 import re, glob, io, sys
 
-CHOCO = "#3F2617"
-NOIRS = ["#111111", "#111", "#000000", "#000", "#141416", "#1c1b1f", "#222222", "#222",
+CHOCO = "#2E1A10"
+NOIRS = ["#3f2617", "#111111", "#111", "#000000", "#000", "#141416", "#1c1b1f", "#222222", "#222",
          "#141518", "#24272c", "#1b1d21", "#131416", "#1d2024", "#0b0c0e", "#0f0f0f"]
 PROPS = r"(?:background(?:-color)?|border(?:-(?:top|bottom|left|right|inline-start|inline-end|block-start|block-end))?(?:-color)?|outline(?:-color)?)"
 DECL = re.compile(r"(?<![\w-])(" + PROPS + r")(\s*:\s*)([^;{}]*)", re.I)
