@@ -43,6 +43,15 @@ BLOC = """
 {P} main>section.kwp-accueil .kwp-tous{{margin:24px 0 0 !important;padding:0 !important}}
 {P} main>section.kwp-accueil :is(.kwp-cartes,.kwp-rail){{padding-bottom:0 !important;margin-bottom:0 !important}}
 {P} main>section.kwp-accueil .kwp-carte{{padding-bottom:0 !important;margin-bottom:0 !important}}
+/* touches dorees, facon dorure a chaud sur cuir (Moshe 18/12 : « trop plain, surtout les mascottes ») */
+{P} main>section.etapes img[src$=".svg"]{{filter:invert(1) brightness(.575) sepia(1) saturate(1.5) !important}}
+{P} main>section.etapes :is(.lv-eyebrow,li>b,h2 em,h2 i,h2 i em),{P} main>section.kwp-accueil :is(.lv-eyebrow,h2 em,.kwp-lieu,.kwp-dispo){{color:#C2A874 !important;-webkit-text-fill-color:#C2A874 !important}}
+{P} main>section.etapes ol>li{{border-color:rgba(194,168,116,.45) !important}}
+{P} main>section.etapes .wrap{{border-top:1px solid rgba(194,168,116,.55) !important;border-bottom:1px solid rgba(194,168,116,.55) !important;padding-top:40px !important;padding-bottom:40px !important}}
+/* cartes des chalets : cadre dore fin, pour voir ou chaque carte commence (Moshe 18/12 : « on ne voit pas la demarcation ») */
+{P} main>section.kwp-accueil .kwp-carte{{border:1px solid rgba(194,168,116,.55) !important;padding:0 0 22px !important;background:rgba(255,255,255,.035) !important}}
+{P} main>section.kwp-accueil .kwp-carte .kwp-corps{{padding:18px 18px 0 !important}}
+{P} main>section.kwp-accueil .kwp-carte .kwp-photo{{margin:0 !important}}
 /* ===/MAR-1812=== */
 """.replace("{P}", P).replace("{C}", CHOCO).replace("{{", "{").replace("}}", "}")
 
