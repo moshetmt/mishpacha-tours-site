@@ -106,6 +106,16 @@ section.kwp-accueil .mr-rail-barre i{{background:#FFFFFF}}
 {P} main>section.kwp-accueil .kwp-carte h3 a .mr-virg{{display:none !important}}
 {P} main>section.kwp-accueil .kwp-carte h3 a .mr-lieu{{order:-1 !important;font-size:15px !important;line-height:1.2 !important;font-weight:500 !important;letter-spacing:.06em !important;color:{C} !important;-webkit-text-fill-color:{C} !important}}
 {P} main>section.kwp-accueil .kwp-carte h3 a .mr-nom{{font-size:10.5px !important;line-height:1.35 !important;font-weight:400 !important;letter-spacing:.14em !important;color:#7A6440 !important;-webkit-text-fill-color:#7A6440 !important}}
+/* cartes de chalets de l'accueil (Moshe 18/12) : tampon retire, texte centre dans la zone blanche, petite fleche qui dit « ca s'ouvre » */
+{P} main>section.kwp-accueil .kwp-carte .kwp-seau{{display:none !important}}
+@media (max-width:700px){{
+{P} main>section.kwp-accueil .kwp-carte{{display:flex !important;flex-direction:column !important;padding-bottom:0 !important}}
+{P} main>section.kwp-accueil .kwp-carte .kwp-corps{{flex:1 1 auto !important;display:flex !important;flex-direction:row !important;min-height:0 !important;text-align:start !important;align-items:center !important;justify-content:space-between !important;gap:10px !important;padding:16px 12px !important}}
+{P} main>section.kwp-accueil .kwp-carte .kwp-corps::after{{content:"" !important;flex:0 0 auto !important;width:7px !important;height:7px !important;margin-inline-end:4px !important;border-top:1.5px solid #A88F5E !important;border-right:1.5px solid #A88F5E !important;transform:rotate(45deg) !important}}
+{P} main>section.kwp-accueil .kwp-carte .kwp-casher{{display:none !important}}
+{P} main>section.kwp-accueil .kwp-carte .kwp-photo img{{aspect-ratio:4/5 !important;height:auto !important;width:100% !important;object-fit:cover !important}}
+{P} main>section.kwp-accueil .kwp-carte .kwp-corps:dir(rtl)::after{{transform:rotate(-135deg) !important}}
+}}
 /* ===/MAR-1812=== */
 """.replace("{Q1}", P.replace("html body.lv", "html body.lv.lv-plein:not(.menu-ouvert)", 1)).replace("{Q2}", P.replace("html body.lv", "html body.lv:not(.lv-transp):not(.menu-ouvert)", 1)).replace("{P}", P).replace("{C}", CHOCO).replace("{{", "{").replace("}}", "}")
 
