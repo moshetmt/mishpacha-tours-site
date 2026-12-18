@@ -1568,4 +1568,10 @@ html body.lv:not(#mr1):not(#mr2):not(#mr3):not(#mr4):not(#mr5):not(#mr6):not(#mr
 /* bouton pose sur la photo de banniere : contour blanc, fond transparent (Moshe 18/12 : « ce bouton en marron, j'aime pas ») */
 html body.lv:not(#mr1):not(#mr2):not(#mr3):not(#mr4):not(#mr5):not(#mr6):not(#mr7):not(#mr8):not(#mr9):not(#mr10):not(#mr11):not(#mr12):not(#mr13):not(#mr14):not(#mr15):not(#mr16):not(#mr17):not(#mr18) .hero-texte a.btn-hero{background:transparent !important;background-color:transparent !important;border:1px solid #FFFFFF !important;color:#FFFFFF !important;-webkit-text-fill-color:#FFFFFF !important;box-shadow:none !important}
 html body.lv:not(#mr1):not(#mr2):not(#mr3):not(#mr4):not(#mr5):not(#mr6):not(#mr7):not(#mr8):not(#mr9):not(#mr10):not(#mr11):not(#mr12):not(#mr13):not(#mr14):not(#mr15):not(#mr16):not(#mr17):not(#mr18) .hero-texte a.btn-hero:is(:hover,:focus-visible){background:#FFFFFF !important;color:#2E1A10 !important;-webkit-text-fill-color:#2E1A10 !important}
+/* ligne de progression sous une rangee a faire glisser (posee par js/entete.js) */
+.mr-rail-barre{height:1px;margin:20px 24px 0;background:rgba(168,143,94,.35)}
+.mr-rail-barre i{display:block;height:3px;margin-top:-1px;background:#A88F5E;transition:margin .12s linear}
+section.kwp-accueil .mr-rail-barre{background:rgba(255,255,255,.28)}
+section.kwp-accueil .mr-rail-barre i{background:#FFFFFF}
+@media (min-width:900px){.mr-rail-barre{max-width:420px;margin-inline:auto}}
 /* ===/MAR-1812=== */

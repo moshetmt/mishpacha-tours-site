@@ -116,4 +116,12 @@
 (function(){function fond(e){while(e&&e!==document.documentElement){var c=getComputedStyle(e).backgroundColor;if(c&&c!=='rgba(0, 0, 0, 0)'&&c!=='transparent')return c;e=e.parentElement}return 'rgb(255, 255, 255)'}
 function poser(){var s=document.querySelectorAll('main>section,main>div.ticket-zone'),p=null;for(var i=0;i<s.length;i++){var e=s[i];if(!e.offsetHeight||/(^| )(hero|ac-hero|bn-hero)( |$)/.test(e.className)){p=null;continue}var f=fond(e);if(p===f&&!e.querySelector(':scope>img:first-child,:scope>picture:first-child,:scope>video:first-child'))e.classList.add('mr-filet');p=f}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',poser);else poser()})();
+/* MAR-1812 rangees a faire glisser : ligne de progression sous la rangee et petit va-et-vient a la premiere apparition */
+(function(){function init(){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+[].forEach.call(document.querySelectorAll('main .reve-grille,main .kwp-rail,main .ac-portes'),function(r){if(r.scrollWidth<=r.clientWidth+20||r.dataset.mrRail)return;r.dataset.mrRail='1';
+var b=document.createElement('div'),i=document.createElement('i');b.className='mr-rail-barre';b.setAttribute('aria-hidden','true');b.appendChild(i);r.insertAdjacentElement('afterend',b);
+var touche=false;function maj(){var m=r.scrollWidth-r.clientWidth,w=Math.max(12,r.clientWidth/r.scrollWidth*100),p=m>0?Math.min(1,Math.abs(r.scrollLeft)/m):0;i.style.width=w+'%';i.style.marginInlineStart=(p*(100-w))+'%'}
+r.addEventListener('scroll',maj,{passive:true});['touchstart','pointerdown','wheel'].forEach(function(e){r.addEventListener(e,function(){touche=true},{passive:true})});window.addEventListener('resize',maj);maj();
+if(rm||!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(x){if(!x[0].isIntersecting)return;io.disconnect();setTimeout(function(){if(touche||Math.abs(r.scrollLeft)>2)return;var s=getComputedStyle(r).direction==='rtl'?-1:1;r.style.setProperty('scroll-snap-type','none','important');r.scrollBy({left:64*s,behavior:'smooth'});setTimeout(function(){if(!touche)r.scrollTo({left:0,behavior:'smooth'});setTimeout(function(){r.style.removeProperty('scroll-snap-type')},700)},750)},450)},{threshold:.55});io.observe(r)})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();
 /* /MAR-1812 */
