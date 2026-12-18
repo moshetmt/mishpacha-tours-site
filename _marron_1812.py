@@ -39,6 +39,7 @@ BLOC = """
 {P} main>section.kwp-accueil .kwp-chiffres svg{{stroke:#C2A874 !important}}
 {P} main>section.kwp-accueil a{{text-decoration-color:#C2A874 !important;border-color:#C2A874 !important}}
 {P} main>section.kwp-accueil{{padding-top:48px !important;padding-bottom:44px !important}}
+{P} main>section.kwp-accueil{{box-shadow:0 0 0 100vmax {C} !important;clip-path:inset(0 -100vmax) !important}}
 {P} main>section.kwp-accueil .kwp-tous{{margin:24px 0 0 !important;padding:0 !important}}
 {P} main>section.kwp-accueil :is(.kwp-cartes,.kwp-rail){{padding-bottom:0 !important;margin-bottom:0 !important}}
 {P} main>section.kwp-accueil .kwp-carte{{padding-bottom:0 !important;margin-bottom:0 !important}}
