@@ -68,14 +68,20 @@ section.kwp-accueil .mr-rail-barre{{background:rgba(255,255,255,.28)}}
 section.kwp-accueil .mr-rail-barre i{{background:#FFFFFF}}
 .mr-rail-barre:last-child{{margin-bottom:40px}}
 @media (min-width:900px){{.mr-rail-barre{{max-width:420px;margin-inline:auto}}}}
-/* cartes des rangees reduites au telephone (Moshe 18/12 : « trop grosses, au moins 40 % ») : deux cartes entamees a l'ecran */
+/* cartes des rangees rapetissees au telephone, proportions gardees (Moshe 18/12 : « trop grosses, au moins 40 % », « pas plus etroites, rapetissees ») : photo au meme format, textes et marges reduits ensemble */
 @media (max-width:700px){{
-{P} main .reve-grille>*,{P} main .ac-portes>*{{flex:0 0 56% !important}}
-{P} main .kwp-rail>.kwp-carte{{flex:0 0 62% !important}}
-{P} main .kwp-rail .kwp-photo img{{aspect-ratio:4/3 !important;height:auto !important;object-fit:cover !important}}
-{P} main .kwp-rail .kwp-photo svg{{width:46px !important;height:46px !important}}
-{P} main>section.kwp-accueil .kwp-carte .kwp-corps{{padding:14px 14px 0 !important}}
-{P} main>section.kwp-accueil .kwp-carte{{padding-bottom:16px !important}}
+{P} main .reve-grille>*,{P} main .ac-portes>*,{P} main .kwp-rail>.kwp-carte{{flex:0 0 54% !important}}
+{P} main .kwp-rail .kwp-photo svg{{width:40px !important;height:40px !important}}
+{P} main>section.kwp-accueil .kwp-carte .kwp-corps{{padding:12px 12px 0 !important}}
+{P} main>section.kwp-accueil .kwp-carte{{padding-bottom:14px !important}}
+{P} main .kwp-rail .kwp-carte h3,{P} main .kwp-rail .kwp-carte h3 a{{font-size:13px !important;line-height:1.3 !important}}
+{P} main .kwp-rail .kwp-chiffres,{P} main .kwp-rail .kwp-chiffres :is(li,span,b){{font-size:11px !important}}
+{P} main .kwp-rail .kwp-lieu{{font-size:8.5px !important}}
+{P} main .kwp-rail .kwp-prix{{font-size:12px !important}}
+{P} main .kwp-rail .kwp-pied a{{font-size:10.5px !important;padding:8px 0 !important}}
+{P} main .reve-grille figcaption{{font-size:12.5px !important}}
+{P} main .ac-portes .hub-carte h3{{font-size:13px !important}}
+{P} main .ac-portes .hub-carte p{{font-size:12px !important}}
 }}
 /* ===/MAR-1812=== */
 """.replace("{P}", P).replace("{C}", CHOCO).replace("{{", "{").replace("}}", "}")
