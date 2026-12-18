@@ -150,11 +150,11 @@ def main():
     JS = """
 /* MAR-1812 : deux sections voisines de meme fond recoivent un filet dore (classe mr-filet, style dans lv.css) */
 (function(){function fond(e){while(e&&e!==document.documentElement){var c=getComputedStyle(e).backgroundColor;if(c&&c!=='rgba(0, 0, 0, 0)'&&c!=='transparent')return c;e=e.parentElement}return 'rgb(255, 255, 255)'}
-function poser(){var s=document.querySelectorAll('main>section,main>div.ticket-zone'),p=null;for(var i=0;i<s.length;i++){var e=s[i];if(!e.offsetHeight||/(^| )(hero|ac-hero|bn-hero)( |$)/.test(e.className)){p=null;continue}var f=fond(e);if(p===f&&!e.querySelector(':scope>img:first-child,:scope>picture:first-child,:scope>video:first-child'))e.classList.add('mr-filet');p=f}}
+function poser(){var s=document.querySelectorAll('main>section,main>div.ticket-zone,main>div.clair,main>div.ss'),p=null;for(var i=0;i<s.length;i++){var e=s[i];if(!e.offsetHeight||/(^| )(hero|ac-hero|bn-hero)( |$)/.test(e.className)){p=null;continue}var f=fond(e);if(p===f&&!e.querySelector(':scope>img:first-child,:scope>picture:first-child,:scope>video:first-child'))e.classList.add('mr-filet');p=f}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',poser);else poser()})();
 /* MAR-1812 rangees a faire glisser : ligne de progression sous la rangee sans aucun mouvement automatique (Moshe 18/12 : « je deteste cette animation ») */
 (function(){function init(){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-[].forEach.call(document.querySelectorAll('main .reve-grille,main .kwp-rail,main .ac-portes'),function(r){if(r.scrollWidth<=r.clientWidth+20||r.dataset.mrRail)return;r.dataset.mrRail='1';
+[].forEach.call(document.querySelectorAll('main .reve-grille,main .kwp-rail,main .ac-portes,main .lc-autres,main .of-grille,main .lieux-galerie,main .rail.autres'),function(r){if(r.scrollWidth<=r.clientWidth+20||r.dataset.mrRail)return;r.dataset.mrRail='1';
 var b=document.createElement('div'),i=document.createElement('i');b.className='mr-rail-barre';b.setAttribute('aria-hidden','true');b.appendChild(i);r.insertAdjacentElement('afterend',b);
 var touche=false;function maj(){var m=r.scrollWidth-r.clientWidth,w=Math.max(12,r.clientWidth/r.scrollWidth*100),p=m>0?Math.min(1,Math.abs(r.scrollLeft)/m):0;i.style.width=w+'%';i.style.marginInlineStart=(p*(100-w))+'%'}
 r.addEventListener('scroll',maj,{passive:true});['touchstart','pointerdown','wheel'].forEach(function(e){r.addEventListener(e,function(){touche=true},{passive:true})});window.addEventListener('resize',maj);maj();
@@ -173,7 +173,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         io.open(p, "w", encoding="utf-8", newline="").write(b)
     for f in glob.glob("**/*.html", recursive=True):
         a = io.open(f, encoding="utf-8").read()
-        b = re.sub(r"js/entete\.js\?v=[\w.]+", "js/entete.js?v=1812e", a)
+        b = re.sub(r"js/entete\.js\?v=[\w.]+", "js/entete.js?v=1812f", a)
         if a != b:
             io.open(f, "w", encoding="utf-8", newline="").write(b)
             h += 1

@@ -104,12 +104,28 @@ CSS = f"""
 }}
 /* en-tete blanc sur ordinateur : les liens du menu passent en chocolat (ils restaient blancs sur blanc) */
 {H1} header.mt-tete .mt-nav .mt-lien,{H2} header.mt-tete .mt-nav .mt-lien{{color:{C} !important;-webkit-text-fill-color:{C} !important}}
+/* audit du 18/12 : en-tete blanc, tout ce qui restait blanc passe en chocolat (bouton, nom sous Winter Prestige, anneau de focus) */
+{H1} header.mt-tete .mt-corps>.mt-cta,{H2} header.mt-tete .mt-corps>.mt-cta{{color:{C} !important;-webkit-text-fill-color:{C} !important;border-color:{C} !important;background:transparent !important}}
+{H1} header.mt-tete .mt-corps>.mt-cta:hover,{H2} header.mt-tete .mt-corps>.mt-cta:hover{{background:{C} !important;color:#FFFFFF !important;-webkit-text-fill-color:#FFFFFF !important}}
+{H1} header.mt-tete .mt-wp-pw-m,{H2} header.mt-tete .mt-wp-pw-m{{color:{C} !important;-webkit-text-fill-color:{C} !important}}
+{H1} header.mt-tete .mt-wp-pw,{H2} header.mt-tete .mt-wp-pw{{color:#7A6440 !important;-webkit-text-fill-color:#7A6440 !important}}
+{H1} header.mt-tete :focus-visible,{H2} header.mt-tete :focus-visible{{outline-color:{C} !important}}
+/* audit : texte sombre ou dore reste sur fond chocolat */
+{Q} section.etapes p a{{color:#FFFFFF !important;-webkit-text-fill-color:#FFFFFF !important;text-decoration-color:rgba(255,255,255,.6) !important}}
+{Q} .l3-cm-noir .l3-cm-k{{color:#FFFFFF !important;-webkit-text-fill-color:#FFFFFF !important}}
 /* ===/ACC-1812=== */
 """
 
 
 def main():
     n = 0
+    import glob
+    kd = re.compile(r'<img src="/img/chalet/min/wp-table-fete-(?:336|672)\.webp"([^>]*?)>')
+    for f in glob.glob("**/index.html", recursive=True):
+        a = io.open(f, encoding="utf-8", newline="").read()
+        b = kd.sub(lambda x: '<img src="/img/chalet/w/wp-salon-1-640.webp"' + re.sub(r' (srcset|sizes)="[^"]*"', "", x.group(1)).replace("Set table", "Living room") + ">", a)
+        if b != a:
+            io.open(f, "w", encoding="utf-8", newline="").write(b); n += 1
     for l in T:
         f = (l.strip("/") + "/" if l else "") + "index.html"
         a = io.open(f, encoding="utf-8", newline="").read()
