@@ -36,26 +36,26 @@ BLOC = """
 {P} main>section.etapes li>b{{color:rgba(255,255,255,.84) !important;-webkit-text-fill-color:rgba(255,255,255,.84) !important}}
 {P} main>section.etapes img[src$=".svg"]{{filter:invert(1) !important}}
 {P} main>section.kwp-accueil :is(.kwp-carte,.kwp-corps,.kwp-pied,.kwp-cartes){{background:transparent !important;background-color:transparent !important;border-color:rgba(255,255,255,.18) !important}}
-{P} main>section.kwp-accueil .kwp-chiffres svg{{stroke:#EDE3D0 !important}}
-{P} main>section.kwp-accueil a{{text-decoration-color:#EDE3D0 !important;border-color:#EDE3D0 !important}}
+{P} main>section.kwp-accueil .kwp-chiffres svg{{stroke:#FFFFFF !important}}
+{P} main>section.kwp-accueil a{{text-decoration-color:#FFFFFF !important;border-color:#FFFFFF !important}}
 {P} main>section.kwp-accueil{{padding-top:48px !important;padding-bottom:44px !important}}
 {P} main>section.kwp-accueil{{box-shadow:0 0 0 100vmax {C} !important;clip-path:inset(0 -100vmax) !important}}
 {P} main>section.kwp-accueil .kwp-tous{{margin:24px 0 0 !important;padding:0 !important}}
 {P} main>section.kwp-accueil :is(.kwp-cartes,.kwp-rail){{padding-bottom:0 !important;margin-bottom:0 !important}}
 {P} main>section.kwp-accueil .kwp-carte{{padding-bottom:0 !important;margin-bottom:0 !important}}
-/* sur le chocolat : ivoire #EDE3D0, l'or reste sur le blanc (choix 2 de Moshe du 18/12, apres l'essai en or) */
-{P} main>section.etapes img[src$=".svg"]{{filter:invert(1) brightness(.72) sepia(1) saturate(.5) !important}}
-{P} main>section.etapes :is(.lv-eyebrow,li>b,h2 em,h2 i,h2 i em),{P} main>section.kwp-accueil :is(.lv-eyebrow,h2 em,.kwp-lieu,.kwp-dispo){{color:#EDE3D0 !important;-webkit-text-fill-color:#EDE3D0 !important}}
-{P} main>section.etapes ol>li{{border-color:rgba(237,227,208,.32) !important}}
-{P} main>section.etapes .wrap{{border-top:1px solid rgba(237,227,208,.32) !important;border-bottom:1px solid rgba(237,227,208,.32) !important;padding-top:40px !important;padding-bottom:40px !important}}
+/* sur le chocolat : blanc pur (l'ivoire tirait sur le jaune, Moshe 18/12), l'or reste sur le blanc (choix 2 de Moshe du 18/12, apres l'essai en or) */
+{P} main>section.etapes img[src$=".svg"]{{filter:invert(1) !important}}
+{P} main>section.etapes :is(.lv-eyebrow,li>b,h2 em,h2 i,h2 i em),{P} main>section.kwp-accueil :is(.lv-eyebrow,h2 em,.kwp-lieu,.kwp-dispo){{color:#FFFFFF !important;-webkit-text-fill-color:#FFFFFF !important}}
+{P} main>section.etapes ol>li{{border-color:rgba(255,255,255,.3) !important}}
+{P} main>section.etapes .wrap{{border-top:1px solid rgba(255,255,255,.3) !important;border-bottom:1px solid rgba(255,255,255,.3) !important;padding-top:40px !important;padding-bottom:40px !important}}
 /* cartes des chalets : cadre dore fin, pour voir ou chaque carte commence (Moshe 18/12 : « on ne voit pas la demarcation ») */
-{P} main>section.kwp-accueil .kwp-carte{{border:1px solid rgba(237,227,208,.32) !important;padding:0 0 22px !important;background:rgba(255,255,255,.035) !important}}
+{P} main>section.kwp-accueil .kwp-carte{{border:1px solid rgba(255,255,255,.3) !important;padding:0 0 22px !important;background:rgba(255,255,255,.035) !important}}
 {P} main>section.kwp-accueil .kwp-carte .kwp-corps{{padding:18px 18px 0 !important}}
 {P} main>section.kwp-accueil .kwp-carte .kwp-photo{{margin:0 !important}}
 /* demarcations (Moshe 18/12 : « toujours le meme probleme ») : filet dore entre deux blocs de meme fond */
 {P} header.mt-tete{{box-shadow:0 1px 0 rgba(194,168,116,.5) !important}}
 {P} footer.pied{{border-top:1px solid rgba(194,168,116,.55) !important}}
-{P} footer.pied .logo-pied{{margin-top:36px !important;padding-top:36px !important;border-top:1px solid rgba(237,227,208,.32) !important}}
+{P} footer.pied .logo-pied{{margin-top:36px !important;padding-top:36px !important;border-top:1px solid rgba(255,255,255,.3) !important}}
 {P} footer.pied .legal{{margin-top:0 !important}}
 {P} main>.mr-filet{{border-top:1px solid rgba(168,143,94,.5) !important}}
 /* bouton pose sur la photo de banniere : contour blanc, fond transparent (Moshe 18/12 : « ce bouton en marron, j'aime pas ») */
@@ -65,9 +65,18 @@ BLOC = """
 .mr-rail-barre{{height:1px;margin:20px 24px 0;background:rgba(168,143,94,.35)}}
 .mr-rail-barre i{{display:block;height:3px;margin-top:-1px;background:#A88F5E;transition:margin .12s linear}}
 section.kwp-accueil .mr-rail-barre{{background:rgba(255,255,255,.28)}}
-section.kwp-accueil .mr-rail-barre i{{background:#EDE3D0}}
+section.kwp-accueil .mr-rail-barre i{{background:#FFFFFF}}
 .mr-rail-barre:last-child{{margin-bottom:40px}}
 @media (min-width:900px){{.mr-rail-barre{{max-width:420px;margin-inline:auto}}}}
+/* cartes des rangees reduites au telephone (Moshe 18/12 : « trop grosses, au moins 40 % ») : deux cartes entamees a l'ecran */
+@media (max-width:700px){{
+{P} main .reve-grille>*,{P} main .ac-portes>*{{flex:0 0 56% !important}}
+{P} main .kwp-rail>.kwp-carte{{flex:0 0 62% !important}}
+{P} main .kwp-rail .kwp-photo img{{aspect-ratio:4/3 !important;height:auto !important;object-fit:cover !important}}
+{P} main .kwp-rail .kwp-photo svg{{width:46px !important;height:46px !important}}
+{P} main>section.kwp-accueil .kwp-carte .kwp-corps{{padding:14px 14px 0 !important}}
+{P} main>section.kwp-accueil .kwp-carte{{padding-bottom:16px !important}}
+}}
 /* ===/MAR-1812=== */
 """.replace("{P}", P).replace("{C}", CHOCO).replace("{{", "{").replace("}}", "}")
 
@@ -104,13 +113,15 @@ def main():
 (function(){function fond(e){while(e&&e!==document.documentElement){var c=getComputedStyle(e).backgroundColor;if(c&&c!=='rgba(0, 0, 0, 0)'&&c!=='transparent')return c;e=e.parentElement}return 'rgb(255, 255, 255)'}
 function poser(){var s=document.querySelectorAll('main>section,main>div.ticket-zone'),p=null;for(var i=0;i<s.length;i++){var e=s[i];if(!e.offsetHeight||/(^| )(hero|ac-hero|bn-hero)( |$)/.test(e.className)){p=null;continue}var f=fond(e);if(p===f&&!e.querySelector(':scope>img:first-child,:scope>picture:first-child,:scope>video:first-child'))e.classList.add('mr-filet');p=f}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',poser);else poser()})();
-/* MAR-1812 rangees a faire glisser : ligne de progression sous la rangee et petit va-et-vient a la premiere apparition */
+/* MAR-1812 rangees a faire glisser : ligne de progression sous la rangee et defilement lent tant que le visiteur n'a pas touche la rangee (Moshe 18/12) */
 (function(){function init(){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 [].forEach.call(document.querySelectorAll('main .reve-grille,main .kwp-rail,main .ac-portes'),function(r){if(r.scrollWidth<=r.clientWidth+20||r.dataset.mrRail)return;r.dataset.mrRail='1';
 var b=document.createElement('div'),i=document.createElement('i');b.className='mr-rail-barre';b.setAttribute('aria-hidden','true');b.appendChild(i);r.insertAdjacentElement('afterend',b);
 var touche=false;function maj(){var m=r.scrollWidth-r.clientWidth,w=Math.max(12,r.clientWidth/r.scrollWidth*100),p=m>0?Math.min(1,Math.abs(r.scrollLeft)/m):0;i.style.width=w+'%';i.style.marginInlineStart=(p*(100-w))+'%'}
 r.addEventListener('scroll',maj,{passive:true});['touchstart','pointerdown','wheel'].forEach(function(e){r.addEventListener(e,function(){touche=true},{passive:true})});window.addEventListener('resize',maj);maj();
-if(rm||!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(x){if(!x[0].isIntersecting)return;io.disconnect();setTimeout(function(){if(touche||Math.abs(r.scrollLeft)>2)return;var s=getComputedStyle(r).direction==='rtl'?-1:1;r.style.setProperty('scroll-snap-type','none','important');r.scrollBy({left:64*s,behavior:'smooth'});setTimeout(function(){if(!touche)r.scrollTo({left:0,behavior:'smooth'});setTimeout(function(){r.style.removeProperty('scroll-snap-type')},700)},750)},450)},{threshold:.55});io.observe(r)})}
+if(rm||!('IntersectionObserver' in window))return;var vu=false,pos=0,sens=1,dir=getComputedStyle(r).direction==='rtl'?-1:1,lance=false;
+function pas(){if(touche){r.style.removeProperty('scroll-snap-type');r.style.removeProperty('scroll-behavior');return}if(vu){var m=r.scrollWidth-r.clientWidth;pos+=.4*sens;if(pos>=m){pos=m;sens=-1}else if(pos<=0){pos=0;sens=1}r.scrollLeft=pos*dir}requestAnimationFrame(pas)}
+new IntersectionObserver(function(x){vu=x[0].isIntersecting;if(vu&&!lance){lance=true;r.style.setProperty('scroll-snap-type','none','important');r.style.setProperty('scroll-behavior','auto','important');pos=Math.abs(r.scrollLeft);requestAnimationFrame(pas)}},{threshold:.4}).observe(r)})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();
 /* /MAR-1812 */
 """
@@ -121,7 +132,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         io.open(p, "w", encoding="utf-8", newline="").write(b)
     for f in glob.glob("**/*.html", recursive=True):
         a = io.open(f, encoding="utf-8").read()
-        b = re.sub(r"js/entete\.js\?v=[\w.]+", "js/entete.js?v=1812c", a)
+        b = re.sub(r"js/entete\.js\?v=[\w.]+", "js/entete.js?v=1812d", a)
         if a != b:
             io.open(f, "w", encoding="utf-8", newline="").write(b)
             h += 1
