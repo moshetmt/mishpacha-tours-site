@@ -114,7 +114,7 @@
 
 /* MAR-1812 : deux sections voisines de meme fond recoivent un filet dore (classe mr-filet, style dans lv.css) */
 (function(){function fond(e){while(e&&e!==document.documentElement){var c=getComputedStyle(e).backgroundColor;if(c&&c!=='rgba(0, 0, 0, 0)'&&c!=='transparent')return c;e=e.parentElement}return 'rgb(255, 255, 255)'}
-function poser(){var s=document.querySelectorAll('main>section,main>div.ticket-zone,main>div.clair,main>div.ss'),p=null;for(var i=0;i<s.length;i++){var e=s[i];if(!e.offsetHeight||/(^| )(hero|ac-hero|bn-hero)( |$)/.test(e.className)){p=null;continue}var f=fond(e);if(p===f&&!e.querySelector(':scope>img:first-child,:scope>picture:first-child,:scope>video:first-child'))e.classList.add('mr-filet');p=f}}
+function poser(){var s=document.querySelectorAll('main>section,main>div.ticket-zone,main>div.clair,main>div.ss,main.lc>div.lc-haut,main.lc>div.lc-bas,main.lc>div.lc-fleches'),p=null;for(var i=0;i<s.length;i++){var e=s[i];if(!e.offsetHeight||/(^| )(hero|ac-hero|bn-hero)( |$)/.test(e.className)){p=null;continue}var f=fond(e);if(p===f&&!e.querySelector(':scope>img:first-child,:scope>picture:first-child,:scope>video:first-child'))e.classList.add('mr-filet');p=f}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',poser);else poser()})();
 /* MAR-1812 rangees a faire glisser : ligne de progression sous la rangee sans aucun mouvement automatique (Moshe 18/12 : « je deteste cette animation ») */
 (function(){function init(){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;

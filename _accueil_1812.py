@@ -113,6 +113,8 @@ CSS = f"""
 /* audit : texte sombre ou dore reste sur fond chocolat */
 {Q} section.etapes p a{{color:#FFFFFF !important;-webkit-text-fill-color:#FFFFFF !important;text-decoration-color:rgba(255,255,255,.6) !important}}
 {Q} .l3-cm-noir .l3-cm-k{{color:#FFFFFF !important;-webkit-text-fill-color:#FFFFFF !important}}
+/* fiches chalet (Moshe 18/12 : « oui super separe ») : le filet du bloc « a lire aussi » court sur toute la largeur comme les autres */
+{Q} main.lc>.lc-fleches.mr-filet{{border-top:1px solid transparent !important;border-image:linear-gradient(rgba(168,143,94,.5),rgba(168,143,94,.5)) 1/1px 0 0 0/0 100vw !important}}
 /* ===/ACC-1812=== */
 """
 
