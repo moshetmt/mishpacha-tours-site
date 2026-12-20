@@ -8,7 +8,7 @@ Source: https://mishpachatours.com/es/kosher-services-french-alps/ (HTML version
 
 Una semana kosher en la montaña no tiene por qué significar una maleta de comida desde Lyon y un Shabat en soledad.
 
-[Preparar mi viaje](https://mishpachatours.com/es/plan-your-trip/?i=a)[O escríbanos por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABServicios%20kosher%20en%20los%20Alpes%C2%BB.%20Quisi%C3%A9ramos%20servicios%20kosher%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Servicios%20%28chal%C3%A9%20con%20chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20minyan%29%3A)
+[Preparar mi viaje](https://mishpachatours.com/es/plan-your-trip/?i=a)[O escríbanos por WhatsApp](https://wa.me/33980492626?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABServicios%20kosher%20en%20los%20Alpes%C2%BB.%20Quisi%C3%A9ramos%20servicios%20kosher%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Servicios%20%28chal%C3%A9%20con%20chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20minyan%29%3A)
 
 Esquíe de día. Vuelva a la mesa servida, un minyan y el Shabat listo.
 
@@ -29,7 +29,7 @@ Mishpacha Tours la organiza en las estaciones de Isère, Saboya y los Altos Alpe
 - **Un minyan y un Sefer Torá.** Cuando varias familias coinciden en la misma estación, el equipo las reúne para un minyan y lleva un Sefer Torá, en invierno y en verano. Dé sus fechas con antelación: cuantas más familias conozcan, más fácil será el minyan.
 - **Una estancia a medida.** Chalé, chef, Shabat, traslados a las pistas: el equipo organiza toda la semana para una familia o para unas pocas.
 
-[Comidas en la estación: Beth Habad de Grenoble Alpes por WhatsApp](https://wa.me/33781823193?text=Hello%2C%20we%20are%20in%20the%20Alps%20and%20would%20like%20kosher%20meals%20delivered.%20Resort%3A%20/%20Dates%3A%20/%20Number%20of%20people%3A)
+[Comidas en la estación: Beth Habad de Grenoble Alpes por WhatsApp](https://wa.me/33980492626?text=Hello%2C%20we%20are%20in%20the%20Alps%20and%20would%20like%20kosher%20meals%20delivered.%20Resort%3A%20/%20Dates%3A%20/%20Number%20of%20people%3A)
 
 Estrictamente kosher: las comidas se preparan bajo la supervisión del Beth Habad de Grenoble Alpes, rav Yehia Lahiany. Los detalles se entregan por escrito con el presupuesto.
 
@@ -60,7 +60,7 @@ Por chalé y por semana. Precios de partida: el precio para sus fechas llega por
 
 Niños hasta 5 años: alrededor de un 30 % menos. La entrega se paga por viaje; cuando varios grupos están en la misma estación la misma semana, la comparten. Pedido a más tardar el miércoles por la noche, pago completo al hacer el pedido. Plata o kumkum a la venta para Shabat. Supervisión: Beth Habad de Grenoble Alpes, rav Yehia Lahiany.
 
-[Pedir las comidas por WhatsApp](https://wa.me/33781823193?text=Hola%2C%20estaremos%20en%20los%20Alpes%20y%20querr%C3%ADamos%20comidas%20kosher%20a%20domicilio.%20Estaci%C3%B3n%3A%20/%20Fechas%3A%20/%20N%C3%BAmero%20de%20personas%3A)
+[Pedir las comidas por WhatsApp](https://wa.me/33980492626?text=Hola%2C%20estaremos%20en%20los%20Alpes%20y%20querr%C3%ADamos%20comidas%20kosher%20a%20domicilio.%20Estaci%C3%B3n%3A%20/%20Fechas%3A%20/%20N%C3%BAmero%20de%20personas%3A)
 
 ## Cómo *funciona*
 
@@ -85,7 +85,7 @@ Niños hasta 5 años: alrededor de un 30 % menos. La entrega se paga por viaje; 
 
    La mayoría de las familias vuelan a Lyon. Nuestra [visita Escala](https://mishpachatours.com/es/tours/stopover/) de 3 horas con la Gran Sinagoga encaja entre el vuelo y el trayecto hacia la montaña.
 
-[Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABServicios%20kosher%20en%20los%20Alpes%C2%BB.%20Quisi%C3%A9ramos%20servicios%20kosher%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Servicios%20%28chal%C3%A9%20con%20chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20minyan%29%3A)[Pedir presupuesto](#book)
+[Escribir por WhatsApp](https://wa.me/33980492626?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABServicios%20kosher%20en%20los%20Alpes%C2%BB.%20Quisi%C3%A9ramos%20servicios%20kosher%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Servicios%20%28chal%C3%A9%20con%20chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20minyan%29%3A)[Pedir presupuesto](#book)
 
 ## Qué estación, *qué lado*
 
@@ -104,7 +104,7 @@ Marcadores a nivel de localidad, no direcciones postales, salvo Grenoble.
 
 Oraciones de Shabat y de entre semana con el Beth Habad de los Alpes: indíqueles sus fechas.
 
-[Minián: escribir al Beth Habad por WhatsApp](https://wa.me/33781823193?text=Hola%2C%20nos%20gustar%C3%ADa%20participar%20en%20un%20mini%C3%A1n%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Minián: escribir al Beth Habad por WhatsApp](https://wa.me/33980492626?text=Hola%2C%20nos%20gustar%C3%ADa%20participar%20en%20un%20mini%C3%A1n%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ## Servicios kosher en los Alpes: *preguntas*
 

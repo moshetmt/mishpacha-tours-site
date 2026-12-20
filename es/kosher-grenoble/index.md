@@ -8,7 +8,7 @@ Source: https://mishpachatours.com/es/kosher-grenoble/ (HTML version). Every pag
 
 Grenoble se encuentra a 214 m, entre los macizos de la Chartreuse, el Vercors y Belledonne.
 
-[Preparar mi viaje](https://mishpachatours.com/es/plan-your-trip/?i=a&lieu=Grenoble)[O escríbanos por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABKosher%20en%20Grenoble%C2%BB.%20Vamos%20a%20los%20Alpes.%20Estaci%C3%B3n%3A%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Necesitamos%20%28chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20minyan%29%3A)
+[Preparar mi viaje](https://mishpachatours.com/es/plan-your-trip/?i=a&lieu=Grenoble)[O escríbanos por WhatsApp](https://wa.me/33980492626?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABKosher%20en%20Grenoble%C2%BB.%20Vamos%20a%20los%20Alpes.%20Estaci%C3%B3n%3A%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Necesitamos%20%28chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20minyan%29%3A)
 
 Esquíe en Grenoble de día. Vuelva a la mesa servida, un minyan y el Shabat listo.
 
@@ -89,7 +89,7 @@ Horarios calculados para las coordenadas de Grenoble.
 
    El precio depende de las fechas, el número de personas y el menú. Recibe un presupuesto por escrito antes de comprometerse.
 
-[Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABKosher%20en%20Grenoble%C2%BB.%20Vamos%20a%20los%20Alpes.%20Estaci%C3%B3n%3A%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Necesitamos%20%28chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20minyan%29%3A)[Pedir presupuesto](#book)
+[Escribir por WhatsApp](https://wa.me/33980492626?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABKosher%20en%20Grenoble%C2%BB.%20Vamos%20a%20los%20Alpes.%20Estaci%C3%B3n%3A%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Necesitamos%20%28chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20minyan%29%3A)[Pedir presupuesto](#book)
 
 ## Cómo llegar *a Grenoble*
 
@@ -108,13 +108,13 @@ Marcador en la oficina de turismo, en el centro de la ciudad.
 
 Oraciones de Shabat y de entre semana con el Beth Habad de los Alpes: indíqueles sus fechas.
 
-[Minián: escribir al Beth Habad por WhatsApp](https://wa.me/33781823193?text=Hola%2C%20nos%20gustar%C3%ADa%20participar%20en%20un%20mini%C3%A1n%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20Grenoble%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Minián: escribir al Beth Habad por WhatsApp](https://wa.me/33980492626?text=Hola%2C%20nos%20gustar%C3%ADa%20participar%20en%20un%20mini%C3%A1n%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20Grenoble%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ### Comidas kosher a domicilio
 
 Comidas kosher entregadas en su alojamiento en la estación, encargadas al Beth Habad de los Alpes. Indíqueles sus fechas y el número de personas.
 
-[Comidas kosher a domicilio: escribir al Beth Habad por WhatsApp](https://wa.me/33781823193?text=Hola%2C%20estamos%20en%20los%20Alpes%20y%20nos%20gustar%C3%ADa%20que%20nos%20entregaran%20comidas%20kosher.%20Estaci%C3%B3n%3A%20Grenoble%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Comidas kosher a domicilio: escribir al Beth Habad por WhatsApp](https://wa.me/33980492626?text=Hola%2C%20estamos%20en%20los%20Alpes%20y%20nos%20gustar%C3%ADa%20que%20nos%20entregaran%20comidas%20kosher.%20Estaci%C3%B3n%3A%20Grenoble%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ## Kosher en Grenoble: *preguntas*
 

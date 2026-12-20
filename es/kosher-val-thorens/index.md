@@ -8,7 +8,7 @@ Source: https://mishpachatours.com/es/kosher-val-thorens/ (HTML version). Every 
 
 Val Thorens se encuentra a 2.300 m en Les 3 Vallées, la estación de esquí más alta de Europa.
 
-[Preparar mi viaje](https://mishpachatours.com/es/plan-your-trip/?i=a&lieu=Val%20Thorens)[O escríbanos por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABChalet%20kosher%20en%20Val%20Thorens%C2%BB.%20Vamos%20a%20Val%20Thorens.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Necesitamos%20%28chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20mini%C3%A1n%29%3A)
+[Preparar mi viaje](https://mishpachatours.com/es/plan-your-trip/?i=a&lieu=Val%20Thorens)[O escríbanos por WhatsApp](https://wa.me/33980492626?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABChalet%20kosher%20en%20Val%20Thorens%C2%BB.%20Vamos%20a%20Val%20Thorens.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Necesitamos%20%28chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20mini%C3%A1n%29%3A)
 
 Esquíe en Val Thorens de día. Vuelva a la mesa servida, un minyan y el Shabat listo.
 
@@ -108,7 +108,7 @@ Horarios calculados para las coordenadas de Val Thorens.
 
    El precio depende de las fechas, el número de personas y el menú. Recibe un presupuesto por escrito antes de comprometerse.
 
-[Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABChalet%20kosher%20en%20Val%20Thorens%C2%BB.%20Vamos%20a%20Val%20Thorens.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Necesitamos%20%28chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20mini%C3%A1n%29%3A)[Pedir presupuesto](#book)
+[Escribir por WhatsApp](https://wa.me/33980492626?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABChalet%20kosher%20en%20Val%20Thorens%C2%BB.%20Vamos%20a%20Val%20Thorens.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Necesitamos%20%28chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20mini%C3%A1n%29%3A)[Pedir presupuesto](#book)
 
 ## Cómo llegar *a Val Thorens*
 
@@ -125,13 +125,13 @@ Maison de Val Thorens, la oficina de turismo, en el centro de la estación.
 
 Oraciones de Shabat y de entre semana con el Beth Habad de los Alpes: indíqueles sus fechas.
 
-[Minián: escribir al Beth Habad por WhatsApp](https://wa.me/33781823193?text=Hola%2C%20nos%20gustar%C3%ADa%20participar%20en%20un%20mini%C3%A1n%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20Val%20Thorens%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Minián: escribir al Beth Habad por WhatsApp](https://wa.me/33980492626?text=Hola%2C%20nos%20gustar%C3%ADa%20participar%20en%20un%20mini%C3%A1n%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20Val%20Thorens%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ### Comidas kosher a domicilio
 
 Comidas kosher entregadas en su alojamiento en la estación, encargadas al Beth Habad de los Alpes. Indíqueles sus fechas y el número de personas.
 
-[Comidas kosher a domicilio: escribir al Beth Habad por WhatsApp](https://wa.me/33781823193?text=Hola%2C%20estamos%20en%20los%20Alpes%20y%20nos%20gustar%C3%ADa%20que%20nos%20entregaran%20comidas%20kosher.%20Estaci%C3%B3n%3A%20Val%20Thorens%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Comidas kosher a domicilio: escribir al Beth Habad por WhatsApp](https://wa.me/33980492626?text=Hola%2C%20estamos%20en%20los%20Alpes%20y%20nos%20gustar%C3%ADa%20que%20nos%20entregaran%20comidas%20kosher.%20Estaci%C3%B3n%3A%20Val%20Thorens%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ## Kosher en Val Thorens: *preguntas*
 

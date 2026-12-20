@@ -8,7 +8,7 @@ Source: https://mishpachatours.com/kosher-services-french-alps/ (HTML version). 
 
 A kosher week in the mountains does not have to mean a suitcase of food from Lyon and a Shabbat alone.
 
-[Plan my trip](https://mishpachatours.com/plan-your-trip/?i=a)[Or message us on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CPrivate%20Kosher%20Chef%E2%80%9D.%20We%20would%20like%20kosher%20services%20in%20the%20Alps.%20Resort%3A%20%2F%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Services%20%28chalet%20with%20chef%2C%20delivered%20meals%2C%20Shabbat%2C%20holiday%2C%20minyan%29%3A)
+[Plan my trip](https://mishpachatours.com/plan-your-trip/?i=a)[Or message us on WhatsApp](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CPrivate%20Kosher%20Chef%E2%80%9D.%20We%20would%20like%20kosher%20services%20in%20the%20Alps.%20Resort%3A%20%2F%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Services%20%28chalet%20with%20chef%2C%20delivered%20meals%2C%20Shabbat%2C%20holiday%2C%20minyan%29%3A)
 
 Ski by day. Come back to a set table, a minyan, and Shabbat ready.
 
@@ -29,7 +29,7 @@ Mishpacha Tours organises it in the resorts of Isère, Savoie and the Hautes-Alp
 - **A minyan and a Sefer Torah.** When several families are in the same resort, the team groups them for a minyan and brings a Sefer Torah, in winter and in summer. Give your dates early: the more families they know about, the easier the minyan.
 - **A tailor-made short stay.** Chalet, chef, Shabbat, transfers to the slopes: the team puts the whole week together for one family or a few.
 
-[Meals in the resort: Beth Habad de Grenoble Alpes on WhatsApp](https://wa.me/33781823193?text=Hello%2C%20we%20are%20in%20the%20Alps%20and%20would%20like%20kosher%20meals%20delivered.%20Resort%3A%20/%20Dates%3A%20/%20Number%20of%20people%3A)
+[Meals in the resort: Beth Habad de Grenoble Alpes on WhatsApp](https://wa.me/33980492626?text=Hello%2C%20we%20are%20in%20the%20Alps%20and%20would%20like%20kosher%20meals%20delivered.%20Resort%3A%20/%20Dates%3A%20/%20Number%20of%20people%3A)
 
 Strictly kosher: the meals are prepared under the supervision of the Beth Habad de Grenoble Alpes, Rav Yehia Lahiany. The details come in writing with your quote.
 
@@ -60,7 +60,7 @@ Per chalet, per week. Starting prices: the price for your dates comes in writing
 
 Children up to 5: about 30% less. Delivery is charged per trip; when several groups stay in the same resort the same week, they share it. Order by Wednesday evening, pay in full when you order. A plata or a kumkum can be bought for Shabbat. Kosher supervision: Beth Habad de Grenoble Alpes, Rav Yehia Lahiany.
 
-[Order meals on WhatsApp](https://wa.me/33781823193?text=Hello%2C%20we%20are%20in%20the%20Alps%20and%20would%20like%20kosher%20meals%20delivered.%20Resort%3A%20/%20Dates%3A%20/%20Number%20of%20people%3A)
+[Order meals on WhatsApp](https://wa.me/33980492626?text=Hello%2C%20we%20are%20in%20the%20Alps%20and%20would%20like%20kosher%20meals%20delivered.%20Resort%3A%20/%20Dates%3A%20/%20Number%20of%20people%3A)
 
 ## How it *works*
 
@@ -85,7 +85,7 @@ Children up to 5: about 30% less. Delivery is charged per trip; when several gro
 
    Most families fly into Lyon. Our 3 hour [Stopover](https://mishpachatours.com/tours/stopover/) with the Grande Synagogue fits between the flight and the drive up.
 
-[Ask on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CPrivate%20Kosher%20Chef%E2%80%9D.%20We%20would%20like%20kosher%20services%20in%20the%20Alps.%20Resort%3A%20%2F%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Services%20%28chalet%20with%20chef%2C%20delivered%20meals%2C%20Shabbat%2C%20holiday%2C%20minyan%29%3A)[Get a quote](#book)
+[Ask on WhatsApp](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CPrivate%20Kosher%20Chef%E2%80%9D.%20We%20would%20like%20kosher%20services%20in%20the%20Alps.%20Resort%3A%20%2F%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Services%20%28chalet%20with%20chef%2C%20delivered%20meals%2C%20Shabbat%2C%20holiday%2C%20minyan%29%3A)[Get a quote](#book)
 
 ## Which resort, *which side*
 
@@ -104,7 +104,7 @@ Town-level pins, not street addresses, except Grenoble.
 
 Shabbat and weekday prayers with the Beth Habad of the Alps: tell them your dates.
 
-[Minyan: WhatsApp the Beth Habad](https://wa.me/33781823193?text=Hello%2C%20we%20would%20like%20to%20join%20a%20minyan%20in%20the%20Alps.%20Resort%3A%20%20%2F%20Dates%3A%20%2F%20Number%20of%20people%3A)
+[Minyan: WhatsApp the Beth Habad](https://wa.me/33980492626?text=Hello%2C%20we%20would%20like%20to%20join%20a%20minyan%20in%20the%20Alps.%20Resort%3A%20%20%2F%20Dates%3A%20%2F%20Number%20of%20people%3A)
 
 ## Kosher services in the Alps: *questions*
 

@@ -8,7 +8,7 @@ Source: https://mishpachatours.com/es/kosher-cortina/ (HTML version). Every page
 
 Cortina d'Ampezzo se encuentra a unos 1.224 m en los Dolomitas, y acogió los Juegos Olímpicos de Invierno en 1956 y en febrero de 2026.
 
-[Preparar mi viaje](https://mishpachatours.com/es/plan-your-trip/?i=a&lieu=Cortina%20d%27Ampezzo)[O escríbanos por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABKosher%20en%20Cortina%C2%BB.%20Viajamos%20a%20Cortina%20d%27Ampezzo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Necesitamos%20%28chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20mini%C3%A1n%29%3A)
+[Preparar mi viaje](https://mishpachatours.com/es/plan-your-trip/?i=a&lieu=Cortina%20d%27Ampezzo)[O escríbanos por WhatsApp](https://wa.me/33980492626?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABKosher%20en%20Cortina%C2%BB.%20Viajamos%20a%20Cortina%20d%27Ampezzo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Necesitamos%20%28chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20mini%C3%A1n%29%3A)
 
 Esquíe en Cortina d'Ampezzo de día. Vuelva a la mesa servida, un minyan y el Shabat listo.
 
@@ -64,7 +64,7 @@ La supervisión rara vez se indica: compruébelo antes de reservar.
 
    El precio depende de las fechas, del número de personas y del menú. Recibe un presupuesto por escrito antes de comprometerse a nada.
 
-[Escribir por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABKosher%20en%20Cortina%C2%BB.%20Viajamos%20a%20Cortina%20d%27Ampezzo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Necesitamos%20%28chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20mini%C3%A1n%29%3A)[Pedir presupuesto](#book)
+[Escribir por WhatsApp](https://wa.me/33980492626?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABKosher%20en%20Cortina%C2%BB.%20Viajamos%20a%20Cortina%20d%27Ampezzo.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A%20%2F%20Necesitamos%20%28chef%2C%20comidas%20entregadas%2C%20Shabat%2C%20fiesta%2C%20mini%C3%A1n%29%3A)[Pedir presupuesto](#book)
 
 ## Cómo llegar *a Cortina*
 
@@ -93,13 +93,13 @@ Horarios calculados para las coordenadas de Cortina d'Ampezzo.
 
 Oraciones de Shabat y de entre semana con el Beth Habad de los Alpes: indíqueles sus fechas.
 
-[Minián: escribir al Beth Habad por WhatsApp](https://wa.me/33781823193?text=Hola%2C%20nos%20gustar%C3%ADa%20participar%20en%20un%20mini%C3%A1n%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20Cortina%20d%27Ampezzo%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Minián: escribir al Beth Habad por WhatsApp](https://wa.me/33980492626?text=Hola%2C%20nos%20gustar%C3%ADa%20participar%20en%20un%20mini%C3%A1n%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20Cortina%20d%27Ampezzo%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ### Comidas kosher a domicilio
 
 Comidas kosher entregadas en su alojamiento en la estación, encargadas al Beth Habad de los Alpes. Indíqueles sus fechas y el número de personas.
 
-[Comidas kosher a domicilio: escribir al Beth Habad por WhatsApp](https://wa.me/33781823193?text=Hola%2C%20estamos%20en%20los%20Alpes%20y%20nos%20gustar%C3%ADa%20que%20nos%20entregaran%20comidas%20kosher.%20Estaci%C3%B3n%3A%20Cortina%20d%27Ampezzo%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Comidas kosher a domicilio: escribir al Beth Habad por WhatsApp](https://wa.me/33980492626?text=Hola%2C%20estamos%20en%20los%20Alpes%20y%20nos%20gustar%C3%ADa%20que%20nos%20entregaran%20comidas%20kosher.%20Estaci%C3%B3n%3A%20Cortina%20d%27Ampezzo%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ## Kosher en Cortina: *preguntas*
 

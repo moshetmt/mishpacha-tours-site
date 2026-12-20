@@ -8,7 +8,7 @@ Source: https://mishpachatours.com/fr/kosher-ski-holidays-french-alps/ (HTML ver
 
 Une semaine de ski casher en France se prépare.
 
-[Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/?i=a&voyage=Ski%20holiday%20with%20a%20chalet)[Ou écrivez-nous sur WhatsApp](https://wa.me/33767711259?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Ski%20casher%20dans%20%C2%BB.%20Nous%20partons%20skier%20dans%20les%20Alpes%20et%20souhaitons%20la%20visite%20Escale%20%C3%A0%20Lyon.%20Station%20%3A%20%2F%20Heure%20d%27arriv%C3%A9e%20%3A%20%2F%20Heure%20de%20d%C3%A9part%20pour%20la%20suite%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
+[Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/?i=a&voyage=Ski%20holiday%20with%20a%20chalet)[Ou écrivez-nous sur WhatsApp](https://wa.me/33980492626?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Ski%20casher%20dans%20%C2%BB.%20Nous%20partons%20skier%20dans%20les%20Alpes%20et%20souhaitons%20la%20visite%20Escale%20%C3%A0%20Lyon.%20Station%20%3A%20%2F%20Heure%20d%27arriv%C3%A9e%20%3A%20%2F%20Heure%20de%20d%C3%A9part%20pour%20la%20suite%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 Skiez le jour. Retrouvez le soir une table dressée, un minyan et Chabbat prêt.
 
@@ -259,7 +259,7 @@ Des chefs privés annoncent une cuisine « glatt casher » à Megève, Chamonix 
 
    Votre chauffeur vous conduit à la station. Nous ne guidons jamais le Shabbat ni les jours de fête juive.
 
-[Écrire sur WhatsApp](https://wa.me/33767711259?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Ski%20casher%20dans%20%C2%BB.%20Nous%20partons%20skier%20dans%20les%20Alpes%20et%20souhaitons%20la%20visite%20Escale%20%C3%A0%20Lyon.%20Station%20%3A%20%2F%20Heure%20d%27arriv%C3%A9e%20%3A%20%2F%20Heure%20de%20d%C3%A9part%20pour%20la%20suite%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)[Demander un devis](#book)
+[Écrire sur WhatsApp](https://wa.me/33980492626?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Ski%20casher%20dans%20%C2%BB.%20Nous%20partons%20skier%20dans%20les%20Alpes%20et%20souhaitons%20la%20visite%20Escale%20%C3%A0%20Lyon.%20Station%20%3A%20%2F%20Heure%20d%27arriv%C3%A9e%20%3A%20%2F%20Heure%20de%20d%C3%A9part%20pour%20la%20suite%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)[Demander un devis](#book)
 
 ## La sécurité, *pensée dès le départ*
 
@@ -280,13 +280,13 @@ Repères à l’échelle de la ville, pas d’adresses postales, sauf pour Greno
 
 Prières de Shabbat et de semaine avec le Beth Habad des Alpes : indiquez-leur vos dates.
 
-[Minyan : écrire au Beth Habad sur WhatsApp](https://wa.me/33781823193?text=Bonjour%2C%20nous%20aimerions%20participer%20%C3%A0%20un%20minyan%20dans%20les%20Alpes.%20Station%20%3A%20%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
+[Minyan : écrire au Beth Habad sur WhatsApp](https://wa.me/33980492626?text=Bonjour%2C%20nous%20aimerions%20participer%20%C3%A0%20un%20minyan%20dans%20les%20Alpes.%20Station%20%3A%20%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 ### Repas casher livrés
 
 Des repas casher livrés à votre hébergement en station, commandés auprès du Beth Habad des Alpes. Indiquez-leur vos dates et le nombre de personnes.
 
-[Repas casher livrés : écrire au Beth Habad sur WhatsApp](https://wa.me/33781823193?text=Bonjour%2C%20nous%20sommes%20dans%20les%20Alpes%20et%20aimerions%20des%20repas%20casher%20livr%C3%A9s.%20Station%20%3A%20%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
+[Repas casher livrés : écrire au Beth Habad sur WhatsApp](https://wa.me/33980492626?text=Bonjour%2C%20nous%20sommes%20dans%20les%20Alpes%20et%20aimerions%20des%20repas%20casher%20livr%C3%A9s.%20Station%20%3A%20%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 ## Ski casher : *questions*
 

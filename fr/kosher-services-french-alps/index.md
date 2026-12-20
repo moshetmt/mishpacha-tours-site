@@ -8,7 +8,7 @@ Source: https://mishpachatours.com/fr/kosher-services-french-alps/ (HTML version
 
 Une semaine casher à la montagne n’oblige ni à emporter une valise de nourriture depuis Lyon, ni à passer Shabbat seul.
 
-[Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/?i=a)[Ou écrivez-nous sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Services%20casher%20%C2%BB.%20Nous%20souhaitons%20des%20services%20casher%20dans%20les%20Alpes.%20Station%20%3A%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Services%20%28chalet%20avec%20chef%2C%20repas%20livr%C3%A9s%2C%20Shabbat%2C%20f%C3%AAte%2C%20minyan%29%20%3A)
+[Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/?i=a)[Ou écrivez-nous sur WhatsApp](https://wa.me/33980492626?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Services%20casher%20%C2%BB.%20Nous%20souhaitons%20des%20services%20casher%20dans%20les%20Alpes.%20Station%20%3A%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Services%20%28chalet%20avec%20chef%2C%20repas%20livr%C3%A9s%2C%20Shabbat%2C%20f%C3%AAte%2C%20minyan%29%20%3A)
 
 Skiez le jour. Retrouvez le soir une table dressée, un minyan et Chabbat prêt.
 
@@ -29,7 +29,7 @@ Mishpacha Tours l’organise dans les stations de l’Isère, de la Savoie et de
 - **Un minyan et un Sefer Torah.** Quand plusieurs familles sont dans la même station, l’équipe les réunit pour un minyan et apporte un Sefer Torah, l’hiver comme l’été. Donnez vos dates tôt : plus l’équipe connaît de familles, plus le minyan est facile.
 - **Un court séjour sur mesure.** Chalet, chef, Shabbat, transferts vers les pistes : l’équipe organise toute la semaine pour une famille ou pour quelques-unes.
 
-[Repas en station : le Beth Habad de Grenoble Alpes sur WhatsApp](https://wa.me/33781823193?text=Hello%2C%20we%20are%20in%20the%20Alps%20and%20would%20like%20kosher%20meals%20delivered.%20Resort%3A%20/%20Dates%3A%20/%20Number%20of%20people%3A)
+[Repas en station : le Beth Habad de Grenoble Alpes sur WhatsApp](https://wa.me/33980492626?text=Hello%2C%20we%20are%20in%20the%20Alps%20and%20would%20like%20kosher%20meals%20delivered.%20Resort%3A%20/%20Dates%3A%20/%20Number%20of%20people%3A)
 
 Strictement casher : les repas sont préparés sous la surveillance du Beth Habad de Grenoble Alpes, rav Yehia Lahiany. Le détail vous est remis par écrit avec le devis.
 
@@ -60,7 +60,7 @@ Par chalet et par semaine. Prix de départ : le prix pour vos dates vous est rem
 
 Enfants jusqu’à 5 ans : environ 30 % de moins. La livraison se paie par passage ; quand plusieurs groupes séjournent dans la même station la même semaine, ils la partagent. Commande au plus tard le mercredi soir, paiement complet à la commande. Plata ou koumkoum en vente pour le Chabbat. Surveillance : Beth Habad de Grenoble Alpes, rav Yehia Lahiany.
 
-[Commander les repas sur WhatsApp](https://wa.me/33781823193?text=Bonjour%2C%20nous%20serons%20dans%20les%20Alpes%20et%20voudrions%20des%20repas%20casher%20livr%C3%A9s.%20Station%20%3A%20/%20Dates%20%3A%20/%20Nombre%20de%20personnes%20%3A)
+[Commander les repas sur WhatsApp](https://wa.me/33980492626?text=Bonjour%2C%20nous%20serons%20dans%20les%20Alpes%20et%20voudrions%20des%20repas%20casher%20livr%C3%A9s.%20Station%20%3A%20/%20Dates%20%3A%20/%20Nombre%20de%20personnes%20%3A)
 
 ## Comment ça *se passe*
 
@@ -85,7 +85,7 @@ Enfants jusqu’à 5 ans : environ 30 % de moins. La livraison se paie par pas
 
    La plupart des familles arrivent par Lyon. Notre [Escale à Lyon](https://mishpachatours.com/fr/tours/stopover/) de 3 heures avec la Grande Synagogue tient entre le vol et la route.
 
-[Écrire sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Services%20casher%20%C2%BB.%20Nous%20souhaitons%20des%20services%20casher%20dans%20les%20Alpes.%20Station%20%3A%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Services%20%28chalet%20avec%20chef%2C%20repas%20livr%C3%A9s%2C%20Shabbat%2C%20f%C3%AAte%2C%20minyan%29%20%3A)[Demander un devis](#book)
+[Écrire sur WhatsApp](https://wa.me/33980492626?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Services%20casher%20%C2%BB.%20Nous%20souhaitons%20des%20services%20casher%20dans%20les%20Alpes.%20Station%20%3A%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Services%20%28chalet%20avec%20chef%2C%20repas%20livr%C3%A9s%2C%20Shabbat%2C%20f%C3%AAte%2C%20minyan%29%20%3A)[Demander un devis](#book)
 
 ## Quelle station, *quel côté*
 
@@ -104,7 +104,7 @@ Repères à l’échelle de la ville, pas d’adresses postales, sauf pour Greno
 
 Prières de Shabbat et de semaine avec le Beth Habad des Alpes : indiquez-leur vos dates.
 
-[Minyan : écrire au Beth Habad sur WhatsApp](https://wa.me/33781823193?text=Bonjour%2C%20nous%20aimerions%20participer%20%C3%A0%20un%20minyan%20dans%20les%20Alpes.%20Station%20%3A%20%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
+[Minyan : écrire au Beth Habad sur WhatsApp](https://wa.me/33980492626?text=Bonjour%2C%20nous%20aimerions%20participer%20%C3%A0%20un%20minyan%20dans%20les%20Alpes.%20Station%20%3A%20%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 ## Services casher dans les Alpes : *questions*
 
