@@ -8,7 +8,7 @@ Source: https://mishpachatours.com/es/kosher-ski-holidays-french-alps/ (HTML ver
 
 Una semana de esquí kosher en Francia exige planificación.
 
-[Preparar mi viaje](https://mishpachatours.com/es/plan-your-trip/?i=a&voyage=Ski%20holiday%20with%20a%20chalet)[O escríbanos por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABVacaciones%20de%20esqu%C3%AD%20kosher%20en%20los%20Alpes%C2%BB.%20Vamos%20a%20esquiar%20en%20los%20Alpes%20y%20quisi%C3%A9ramos%20la%20visita%20Escala%20en%20Lyon.%20Estaci%C3%B3n%3A%20%2F%20Hora%20de%20llegada%3A%20%2F%20Hora%20de%20salida%20posterior%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Preparar mi viaje](https://mishpachatours.com/es/plan-your-trip/?i=a&voyage=Ski%20holiday%20with%20a%20chalet)[O escríbanos por WhatsApp](https://wa.me/33980492626?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABVacaciones%20de%20esqu%C3%AD%20kosher%20en%20los%20Alpes%C2%BB.%20Vamos%20a%20esquiar%20en%20los%20Alpes%20y%20quisi%C3%A9ramos%20la%20visita%20Escala%20en%20Lyon.%20Estaci%C3%B3n%3A%20%2F%20Hora%20de%20llegada%3A%20%2F%20Hora%20de%20salida%20posterior%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 Esquíe de día. Vuelva a la mesa servida, un minyan y el Shabat listo.
 
@@ -259,7 +259,7 @@ Chefs privados anuncian cocina «glatt kosher» en Megève, Chamonix y Courcheve
 
    Su conductor le lleva a la estación. Nunca guiamos en Shabat ni en las fiestas judías.
 
-[Escribir por WhatsApp](https://wa.me/33767711259?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABVacaciones%20de%20esqu%C3%AD%20kosher%20en%20los%20Alpes%C2%BB.%20Vamos%20a%20esquiar%20en%20los%20Alpes%20y%20quisi%C3%A9ramos%20la%20visita%20Escala%20en%20Lyon.%20Estaci%C3%B3n%3A%20%2F%20Hora%20de%20llegada%3A%20%2F%20Hora%20de%20salida%20posterior%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)[Pedir presupuesto](#book)
+[Escribir por WhatsApp](https://wa.me/33980492626?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABVacaciones%20de%20esqu%C3%AD%20kosher%20en%20los%20Alpes%C2%BB.%20Vamos%20a%20esquiar%20en%20los%20Alpes%20y%20quisi%C3%A9ramos%20la%20visita%20Escala%20en%20Lyon.%20Estaci%C3%B3n%3A%20%2F%20Hora%20de%20llegada%3A%20%2F%20Hora%20de%20salida%20posterior%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)[Pedir presupuesto](#book)
 
 ## Seguridad, *por diseño*
 
@@ -280,13 +280,13 @@ Marcadores a nivel de localidad, no direcciones postales, salvo Grenoble.
 
 Oraciones de Shabat y de entre semana con el Beth Habad de los Alpes: indíqueles sus fechas.
 
-[Minián: escribir al Beth Habad por WhatsApp](https://wa.me/33781823193?text=Hola%2C%20nos%20gustar%C3%ADa%20participar%20en%20un%20mini%C3%A1n%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Minián: escribir al Beth Habad por WhatsApp](https://wa.me/33980492626?text=Hola%2C%20nos%20gustar%C3%ADa%20participar%20en%20un%20mini%C3%A1n%20en%20los%20Alpes.%20Estaci%C3%B3n%3A%20%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ### Comidas kosher a domicilio
 
 Comidas kosher entregadas en su alojamiento en la estación, encargadas al Beth Habad de los Alpes. Indíqueles sus fechas y el número de personas.
 
-[Comidas kosher a domicilio: escribir al Beth Habad por WhatsApp](https://wa.me/33781823193?text=Hola%2C%20estamos%20en%20los%20Alpes%20y%20nos%20gustar%C3%ADa%20que%20nos%20entregaran%20comidas%20kosher.%20Estaci%C3%B3n%3A%20%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[Comidas kosher a domicilio: escribir al Beth Habad por WhatsApp](https://wa.me/33980492626?text=Hola%2C%20estamos%20en%20los%20Alpes%20y%20nos%20gustar%C3%ADa%20que%20nos%20entregaran%20comidas%20kosher.%20Estaci%C3%B3n%3A%20%20%2F%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ## Esquí kosher: *preguntas*
 

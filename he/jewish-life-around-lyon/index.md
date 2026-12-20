@@ -11,7 +11,7 @@ Source: https://mishpachatours.com/he/jewish-life-around-lyon/ (HTML version). E
 - 9 ערים
 - 3 אתרי סקי
 
-[כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CJewish%20life%20around%20Lyon%E2%80%9D.%20We%20are%20travelling%20to%20the%20Alps%20through%20Lyon%20and%20would%20like%20to%20ask%20about%20the%20Stopover%20tour.%20Arrival%20time%3A%20%2F%20Onward%20departure%20time%3A%20%2F%20Number%20of%20people%3A)[בקשו הצעת מחיר](#book)
+[כתבו לנו בוואטסאפ](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CJewish%20life%20around%20Lyon%E2%80%9D.%20We%20are%20travelling%20to%20the%20Alps%20through%20Lyon%20and%20would%20like%20to%20ask%20about%20the%20Stopover%20tour.%20Arrival%20time%3A%20%2F%20Onward%20departure%20time%3A%20%2F%20Number%20of%20people%3A)[בקשו הצעת מחיר](#book)
 
 ## האזור *על המפה*
 
@@ -66,7 +66,7 @@ Source: https://mishpachatours.com/he/jewish-life-around-lyon/ (HTML version). E
 
 ## בדרך לאלפים דרך ליון?
 
-[שאלו על עצירת הביניים](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CJewish%20life%20around%20Lyon%E2%80%9D.%20We%20are%20travelling%20to%20the%20Alps%20through%20Lyon%20and%20would%20like%20to%20ask%20about%20the%20Stopover%20tour.%20Arrival%20time%3A%20%2F%20Onward%20departure%20time%3A%20%2F%20Number%20of%20people%3A)
+[שאלו על עצירת הביניים](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CJewish%20life%20around%20Lyon%E2%80%9D.%20We%20are%20travelling%20to%20the%20Alps%20through%20Lyon%20and%20would%20like%20to%20ask%20about%20the%20Stopover%20tour.%20Arrival%20time%3A%20%2F%20Onward%20departure%20time%3A%20%2F%20Number%20of%20people%3A)
 
 מענה באותו יום, לעולם לא בשבת.
 
@@ -74,7 +74,7 @@ Source: https://mishpachatours.com/he/jewish-life-around-lyon/ (HTML version). E
 
 [לתכנן את הטיול](https://mishpachatours.com/he/plan-your-trip/)
 
-[או כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CJewish%20life%20around%20Lyon%E2%80%9D.%20I%20would%20like%20to%20book%20a%20private%20Jewish%20tour%20of%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
+[או כתבו לנו בוואטסאפ](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CJewish%20life%20around%20Lyon%E2%80%9D.%20I%20would%20like%20to%20book%20a%20private%20Jewish%20tour%20of%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
 ---
 Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

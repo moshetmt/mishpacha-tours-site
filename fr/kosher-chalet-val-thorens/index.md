@@ -8,7 +8,7 @@ Source: https://mishpachatours.com/fr/kosher-chalet-val-thorens/ (HTML version).
 
 Un chalet privé en bois au-dessus de Val Thorens, dans Les 3 Vallées, plein sud.
 
-[Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/?i=a&lieu=Val%20Thorens&voyage=Ski%20holiday%20with%20a%20chalet)[Ou écrivez-nous sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Chalet%20casher%20Belle%20%C3%89toile%2C%20Val%20Thorens%20%C2%BB.%20Nous%20souhaitons%20ce%20chalet%20casher.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
+[Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/?i=a&lieu=Val%20Thorens&voyage=Ski%20holiday%20with%20a%20chalet)[Ou écrivez-nous sur WhatsApp](https://wa.me/33980492626?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Chalet%20casher%20Belle%20%C3%89toile%2C%20Val%20Thorens%20%C2%BB.%20Nous%20souhaitons%20ce%20chalet%20casher.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 Skiez le jour. Retrouvez le soir une table dressée, un minyan et Chabbat prêt.
 
@@ -59,7 +59,7 @@ Pour Pessah, nous préparons aussi le chalet : [Pessah dans les Alpes, chalet pr
 
    Une seule proposition chiffrée sur WhatsApp pour tout le séjour, avant tout engagement.
 
-[Écrire sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Chalet%20casher%20Belle%20%C3%89toile%2C%20Val%20Thorens%20%C2%BB.%20Nous%20souhaitons%20ce%20chalet%20casher.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)[Demander un devis](#book)
+[Écrire sur WhatsApp](https://wa.me/33980492626?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Chalet%20casher%20Belle%20%C3%89toile%2C%20Val%20Thorens%20%C2%BB.%20Nous%20souhaitons%20ce%20chalet%20casher.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)[Demander un devis](#book)
 
 ## Comment *venir*
 
@@ -82,13 +82,13 @@ Horaires calculés aux coordonnées de Val Thorens.
 
 Prières de Shabbat et de semaine avec le Beth Habad des Alpes : indiquez-leur vos dates.
 
-[Minyan : écrire au Beth Habad sur WhatsApp](https://wa.me/33781823193?text=Bonjour%2C%20nous%20aimerions%20participer%20%C3%A0%20un%20minyan%20dans%20les%20Alpes.%20Station%20%3A%20Val%20Thorens%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
+[Minyan : écrire au Beth Habad sur WhatsApp](https://wa.me/33980492626?text=Bonjour%2C%20nous%20aimerions%20participer%20%C3%A0%20un%20minyan%20dans%20les%20Alpes.%20Station%20%3A%20Val%20Thorens%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 ### Repas casher livrés
 
 Des repas casher livrés à votre hébergement en station, commandés auprès du Beth Habad des Alpes. Indiquez-leur vos dates et le nombre de personnes.
 
-[Repas casher livrés : écrire au Beth Habad sur WhatsApp](https://wa.me/33781823193?text=Bonjour%2C%20nous%20sommes%20dans%20les%20Alpes%20et%20aimerions%20des%20repas%20casher%20livr%C3%A9s.%20Station%20%3A%20Val%20Thorens%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
+[Repas casher livrés : écrire au Beth Habad sur WhatsApp](https://wa.me/33980492626?text=Bonjour%2C%20nous%20sommes%20dans%20les%20Alpes%20et%20aimerions%20des%20repas%20casher%20livr%C3%A9s.%20Station%20%3A%20Val%20Thorens%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 ## Le Chalet Belle Étoile : *questions*
 

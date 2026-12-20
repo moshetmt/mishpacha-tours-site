@@ -8,7 +8,7 @@ Source: https://mishpachatours.com/kosher-chalet-val-thorens/ (HTML version). Ev
 
 A private wooden chalet above Val Thorens, in the 3 Valleys, facing south.
 
-[Plan my trip](https://mishpachatours.com/plan-your-trip/?i=a&lieu=Val%20Thorens&voyage=Ski%20holiday%20with%20a%20chalet)[Or message us on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKosher%20Chalet%20Belle%20%C3%89toile%2C%20Val%20Thorens%E2%80%9D.%20We%20would%20like%20the%20kosher%20chalet%20in%20Val%20Thorens.%20Dates%3A%20%2F%20Number%20of%20guests%3A)
+[Plan my trip](https://mishpachatours.com/plan-your-trip/?i=a&lieu=Val%20Thorens&voyage=Ski%20holiday%20with%20a%20chalet)[Or message us on WhatsApp](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKosher%20Chalet%20Belle%20%C3%89toile%2C%20Val%20Thorens%E2%80%9D.%20We%20would%20like%20the%20kosher%20chalet%20in%20Val%20Thorens.%20Dates%3A%20%2F%20Number%20of%20guests%3A)
 
 Ski by day. Come back to a set table, a minyan, and Shabbat ready.
 
@@ -59,7 +59,7 @@ For Pesach, we prepare the chalet too: [Pesach in the Alps, private chalet and k
 
    One priced proposal on WhatsApp for the whole stay, before you commit to anything.
 
-[Ask on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKosher%20Chalet%20Belle%20%C3%89toile%2C%20Val%20Thorens%E2%80%9D.%20We%20would%20like%20the%20kosher%20chalet%20in%20Val%20Thorens.%20Dates%3A%20%2F%20Number%20of%20guests%3A)[Get a quote](#book)
+[Ask on WhatsApp](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKosher%20Chalet%20Belle%20%C3%89toile%2C%20Val%20Thorens%E2%80%9D.%20We%20would%20like%20the%20kosher%20chalet%20in%20Val%20Thorens.%20Dates%3A%20%2F%20Number%20of%20guests%3A)[Get a quote](#book)
 
 ## Getting *there*
 
@@ -82,13 +82,13 @@ Times calculated for the coordinates of Val Thorens.
 
 Shabbat and weekday prayers with the Beth Habad of the Alps: tell them your dates.
 
-[Minyan: WhatsApp the Beth Habad](https://wa.me/33781823193?text=Hello%2C%20we%20would%20like%20to%20join%20a%20minyan%20in%20the%20Alps.%20Resort%3A%20Val%20Thorens%20%2F%20Dates%3A%20%2F%20Number%20of%20people%3A)
+[Minyan: WhatsApp the Beth Habad](https://wa.me/33980492626?text=Hello%2C%20we%20would%20like%20to%20join%20a%20minyan%20in%20the%20Alps.%20Resort%3A%20Val%20Thorens%20%2F%20Dates%3A%20%2F%20Number%20of%20people%3A)
 
 ### Kosher meals delivered
 
 Kosher meals brought to your accommodation in the resort, ordered through the Beth Habad of the Alps. Give them your dates and the number of people.
 
-[Kosher meals delivered: WhatsApp the Beth Habad](https://wa.me/33781823193?text=Hello%2C%20we%20are%20in%20the%20Alps%20and%20would%20like%20kosher%20meals%20delivered.%20Resort%3A%20Val%20Thorens%20%2F%20Dates%3A%20%2F%20Number%20of%20people%3A)
+[Kosher meals delivered: WhatsApp the Beth Habad](https://wa.me/33980492626?text=Hello%2C%20we%20are%20in%20the%20Alps%20and%20would%20like%20kosher%20meals%20delivered.%20Resort%3A%20Val%20Thorens%20%2F%20Dates%3A%20%2F%20Number%20of%20people%3A)
 
 ## Chalet Belle Étoile: *questions*
 

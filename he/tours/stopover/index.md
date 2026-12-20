@@ -24,7 +24,7 @@ Source: https://mishpachatours.com/he/tours/stopover/ (HTML version). Every page
 
 **390 €**לקבוצה של 1 עד 5 משתתפיםתוספת 35 € לכל משתתף נוסף, מהשישי עד העשירי. מארגני טיולים ומלונות כשרים: מחירי נטו לפי בקשה.
 
-[שאלו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CStopover%20tour%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Stopover%20tour.%20Arrival%20time%3A%20%2F%20Onward%20departure%20time%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
+[שאלו בוואטסאפ](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CStopover%20tour%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Stopover%20tour.%20Arrival%20time%3A%20%2F%20Onward%20departure%20time%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
 מענה באותו יום, לעולם לא בשבת. ביטול ללא עלות עד 24 שעות לפני תחילת הסיור.
 
@@ -124,7 +124,7 @@ Source: https://mishpachatours.com/he/tours/stopover/ (HTML version). Every page
 
 [לתכנן את הטיול](https://mishpachatours.com/he/plan-your-trip/?i=d)
 
-[או כתבו לנו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CStopover%20tour%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Stopover%20tour.%20Arrival%20time%3A%20%2F%20Onward%20departure%20time%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
+[או כתבו לנו בוואטסאפ](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CStopover%20tour%E2%80%9D.%20I%20would%20like%20to%20ask%20about%20the%20Stopover%20tour.%20Arrival%20time%3A%20%2F%20Onward%20departure%20time%3A%20%2F%20Number%20of%20people%3A%20%2F%20Preferred%20language%3A%20English)
 
 ## ליון, הכל מסודר *בהודעה אחת*
 
@@ -134,31 +134,31 @@ Source: https://mishpachatours.com/he/tours/stopover/ (HTML version). Every page
 
 מדריכה יהודית, ההדרכה באנגלית, בצרפתית או בספרדית, כולל הכניסה לבית הכנסת הגדול. מיום ראשון עד יום שישי בצהריים.
 
-[לפרטים](https://mishpachatours.com/he/tours/jewish-lyon/)[הזמינו בוואטסאפ](https://wa.me/33767711259?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CStopover%20tour%E2%80%9D.%20I%20would%20like%20to%20book%20the%20guided%20tour%20of%20Jewish%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A)
+[לפרטים](https://mishpachatours.com/he/tours/jewish-lyon/)[הזמינו בוואטסאפ](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CStopover%20tour%E2%80%9D.%20I%20would%20like%20to%20book%20the%20guided%20tour%20of%20Jewish%20Lyon.%20Dates%3A%20%2F%20Number%20of%20people%3A)
 
 ### שולחן שבת וארוחות כשרות במשלוח בליון
 
 ארוחות שבת, ארוחות במשלוח עד המלון, מניין קרוב.
 
-[לפרטים](https://mishpachatours.com/he/kosher-shabbat-meals-catering-lyon/)[הזמינו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A1%D7%99%D7%95%D7%A8%20%D7%A2%D7%A6%D7%99%D7%A8%D7%AA%20%D7%94%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%A9%D7%95%D7%9C%D7%97%D7%9F%20%D7%A9%D7%91%D7%AA%20%D7%95%D7%90%D7%A8%D7%95%D7%97%D7%95%D7%AA%20%D7%9B%D7%A9%D7%A8%D7%95%D7%AA%20%D7%91%D7%9E%D7%A9%D7%9C%D7%95%D7%97%20%D7%91%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A)
+[לפרטים](https://mishpachatours.com/he/kosher-shabbat-meals-catering-lyon/)[הזמינו בוואטסאפ](https://wa.me/33980492626?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A1%D7%99%D7%95%D7%A8%20%D7%A2%D7%A6%D7%99%D7%A8%D7%AA%20%D7%94%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%A9%D7%95%D7%9C%D7%97%D7%9F%20%D7%A9%D7%91%D7%AA%20%D7%95%D7%90%D7%A8%D7%95%D7%97%D7%95%D7%AA%20%D7%9B%D7%A9%D7%A8%D7%95%D7%AA%20%D7%91%D7%9E%D7%A9%D7%9C%D7%95%D7%97%20%D7%91%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A)
 
 ### שף פרטי כשר בליון ובאלפים
 
 שף בדירה או בצ'אלה שלכם, במטבח שהוכשר במקום.
 
-[לפרטים](https://mishpachatours.com/he/kosher-services-french-alps/)[הזמינו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A1%D7%99%D7%95%D7%A8%20%D7%A2%D7%A6%D7%99%D7%A8%D7%AA%20%D7%94%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%A9%D7%A3%20%D7%A4%D7%A8%D7%98%D7%99%20%D7%9B%D7%A9%D7%A8%20%D7%91%D7%9C%D7%99%D7%95%D7%9F%20%D7%90%D7%95%20%D7%91%D7%90%D7%9C%D7%A4%D7%99%D7%9D.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A)
+[לפרטים](https://mishpachatours.com/he/kosher-services-french-alps/)[הזמינו בוואטסאפ](https://wa.me/33980492626?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A1%D7%99%D7%95%D7%A8%20%D7%A2%D7%A6%D7%99%D7%A8%D7%AA%20%D7%94%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%A9%D7%A3%20%D7%A4%D7%A8%D7%98%D7%99%20%D7%9B%D7%A9%D7%A8%20%D7%91%D7%9C%D7%99%D7%95%D7%9F%20%D7%90%D7%95%20%D7%91%D7%90%D7%9C%D7%A4%D7%99%D7%9D.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A)
 
 ### ואן והסעות פרטיות
 
 נמל התעופה של ליון, ז'נבה, אתרי הסקי באלפים. אף פעם לא בשבת.
 
-[לפרטים](https://mishpachatours.com/he/kosher-van-transfers/)[הזמינו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A1%D7%99%D7%95%D7%A8%20%D7%A2%D7%A6%D7%99%D7%A8%D7%AA%20%D7%94%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%95%D7%90%D7%9F%20%D7%95%D7%94%D7%A1%D7%A2%D7%95%D7%AA%20%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA%20%D7%9C%D7%97%D7%95%D7%A4%D7%A9%D7%94%20%D7%91%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A)
+[לפרטים](https://mishpachatours.com/he/kosher-van-transfers/)[הזמינו בוואטסאפ](https://wa.me/33980492626?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A1%D7%99%D7%95%D7%A8%20%D7%A2%D7%A6%D7%99%D7%A8%D7%AA%20%D7%94%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%96%D7%9E%D7%99%D7%9F%20%D7%95%D7%90%D7%9F%20%D7%95%D7%94%D7%A1%D7%A2%D7%95%D7%AA%20%D7%A4%D7%A8%D7%98%D7%99%D7%95%D7%AA%20%D7%9C%D7%97%D7%95%D7%A4%D7%A9%D7%94%20%D7%91%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A)
 
 ### ליווי פרטי ודיסקרטי, לפי בקשה
 
 נוכחות שקטה לצד הקבוצה שלכם, רק כשמבקשים.
 
-[לפרטים](https://mishpachatours.com/he/is-lyon-safe-for-jewish-visitors/)[הזמינו בוואטסאפ](https://wa.me/33652092301?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A1%D7%99%D7%95%D7%A8%20%D7%A2%D7%A6%D7%99%D7%A8%D7%AA%20%D7%94%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%9C%D7%99%D7%95%D7%95%D7%99%20%D7%A4%D7%A8%D7%98%D7%99%20%D7%95%D7%93%D7%99%D7%A1%D7%A7%D7%A8%D7%98%D7%99%20%D7%91%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A)
+[לפרטים](https://mishpachatours.com/he/is-lyon-safe-for-jewish-visitors/)[הזמינו בוואטסאפ](https://wa.me/33980492626?text=%D7%A9%D7%9C%D7%95%D7%9D%20Mishpacha%20Tours%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%22%D7%A1%D7%99%D7%95%D7%A8%20%D7%A2%D7%A6%D7%99%D7%A8%D7%AA%20%D7%94%D7%91%D7%99%D7%A0%D7%99%D7%99%D7%9D%22.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%9C%D7%99%D7%95%D7%95%D7%99%20%D7%A4%D7%A8%D7%98%D7%99%20%D7%95%D7%93%D7%99%D7%A1%D7%A7%D7%A8%D7%98%D7%99%20%D7%91%D7%9C%D7%99%D7%95%D7%9F.%20%D7%AA%D7%90%D7%A8%D7%99%D7%9B%D7%99%D7%9D%3A%20%2F%20%D7%9E%D7%A1%D7%A4%D7%A8%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%3A)
 
 ---
 Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

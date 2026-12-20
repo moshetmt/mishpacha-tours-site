@@ -21,7 +21,7 @@ Precio a consultar
 5 habitaciones · jacuzzi y hammam
 
 [Solicitar el catálogo](https://mishpachatours.com/es/plan-your-trip/?i=a&catalogue=courchevel-1850)
-[WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABChalet%20Mont%20d%27Or%2C%20kosher%2C%20Courchevel%201850%C2%BB.%20Quisi%C3%A9ramos%20este%20chal%C3%A9%20kosher.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
+[WhatsApp](https://wa.me/33980492626?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%ABChalet%20Mont%20d%27Or%2C%20kosher%2C%20Courchevel%201850%C2%BB.%20Quisi%C3%A9ramos%20este%20chal%C3%A9%20kosher.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 Esquíe de día. Vuelva a la mesa servida, un minyan y el Shabat listo.
 

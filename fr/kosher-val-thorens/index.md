@@ -8,7 +8,7 @@ Source: https://mishpachatours.com/fr/kosher-val-thorens/ (HTML version). Every 
 
 Val Thorens se trouve à 2 300 m, dans Les 3 Vallées, la plus haute station de ski d’Europe.
 
-[Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/?i=a&lieu=Val%20Thorens)[Ou écrivez-nous sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Chalet%20casher%20%C3%A0%20Val%20Thorens%20%C2%BB.%20Nous%20partons%20%C3%A0%20Val%20Thorens.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Il%20nous%20faut%20%28chef%20priv%C3%A9%2C%20repas%20livr%C3%A9s%2C%20Shabbat%2C%20f%C3%AAte%2C%20minyan%29%20%3A)
+[Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/?i=a&lieu=Val%20Thorens)[Ou écrivez-nous sur WhatsApp](https://wa.me/33980492626?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Chalet%20casher%20%C3%A0%20Val%20Thorens%20%C2%BB.%20Nous%20partons%20%C3%A0%20Val%20Thorens.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Il%20nous%20faut%20%28chef%20priv%C3%A9%2C%20repas%20livr%C3%A9s%2C%20Shabbat%2C%20f%C3%AAte%2C%20minyan%29%20%3A)
 
 Skiez à Val Thorens le jour. Retrouvez le soir une table dressée, un minyan et Chabbat prêt.
 
@@ -108,7 +108,7 @@ Horaires calculés aux coordonnées de Val Thorens.
 
    Le prix dépend des dates, du nombre de personnes et du menu. Vous recevez un devis écrit avant de vous engager.
 
-[Écrire sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Chalet%20casher%20%C3%A0%20Val%20Thorens%20%C2%BB.%20Nous%20partons%20%C3%A0%20Val%20Thorens.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Il%20nous%20faut%20%28chef%20priv%C3%A9%2C%20repas%20livr%C3%A9s%2C%20Shabbat%2C%20f%C3%AAte%2C%20minyan%29%20%3A)[Demander un devis](#book)
+[Écrire sur WhatsApp](https://wa.me/33980492626?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Chalet%20casher%20%C3%A0%20Val%20Thorens%20%C2%BB.%20Nous%20partons%20%C3%A0%20Val%20Thorens.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A%20%2F%20Il%20nous%20faut%20%28chef%20priv%C3%A9%2C%20repas%20livr%C3%A9s%2C%20Shabbat%2C%20f%C3%AAte%2C%20minyan%29%20%3A)[Demander un devis](#book)
 
 ## Se rendre à *Val Thorens*
 
@@ -125,13 +125,13 @@ La Maison de Val Thorens, l’office de tourisme, au centre de la station.
 
 Prières de Shabbat et de semaine avec le Beth Habad des Alpes : indiquez-leur vos dates.
 
-[Minyan : écrire au Beth Habad sur WhatsApp](https://wa.me/33781823193?text=Bonjour%2C%20nous%20aimerions%20participer%20%C3%A0%20un%20minyan%20dans%20les%20Alpes.%20Station%20%3A%20Val%20Thorens%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
+[Minyan : écrire au Beth Habad sur WhatsApp](https://wa.me/33980492626?text=Bonjour%2C%20nous%20aimerions%20participer%20%C3%A0%20un%20minyan%20dans%20les%20Alpes.%20Station%20%3A%20Val%20Thorens%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 ### Repas casher livrés
 
 Des repas casher livrés à votre hébergement en station, commandés auprès du Beth Habad des Alpes. Indiquez-leur vos dates et le nombre de personnes.
 
-[Repas casher livrés : écrire au Beth Habad sur WhatsApp](https://wa.me/33781823193?text=Bonjour%2C%20nous%20sommes%20dans%20les%20Alpes%20et%20aimerions%20des%20repas%20casher%20livr%C3%A9s.%20Station%20%3A%20Val%20Thorens%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
+[Repas casher livrés : écrire au Beth Habad sur WhatsApp](https://wa.me/33980492626?text=Bonjour%2C%20nous%20sommes%20dans%20les%20Alpes%20et%20aimerions%20des%20repas%20casher%20livr%C3%A9s.%20Station%20%3A%20Val%20Thorens%20%2F%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 ## Casher à Val Thorens : *vos questions*
 

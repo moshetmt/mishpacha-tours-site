@@ -4,7 +4,7 @@ Source: https://mishpachatours.com/kosher-yeshiva-week-ski-alps/ (HTML version).
 
 # Kosher yeshiva week *in the French Alps*
 
-[Plan my trip](https://mishpachatours.com/plan-your-trip/?i=a)[Or message us on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKosher%20yeshiva%20week%20in%20the%20French%20Alps%E2%80%9D.%20We%20are%20planning%20a%20yeshiva%20week%20ski%20stay%20in%20the%20Alps.%20Dates%3A%20%2F%20Number%20of%20people%3A)
+[Plan my trip](https://mishpachatours.com/plan-your-trip/?i=a)[Or message us on WhatsApp](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKosher%20yeshiva%20week%20in%20the%20French%20Alps%E2%80%9D.%20We%20are%20planning%20a%20yeshiva%20week%20ski%20stay%20in%20the%20Alps.%20Dates%3A%20%2F%20Number%20of%20people%3A)
 
 [Home](https://mishpachatours.com/) / [The Alps, strictly kosher](https://mishpachatours.com/alps/) / Yeshiva week in the Alps
 
@@ -60,7 +60,7 @@ Stays are a minimum of 4 nights, from Sunday to Sunday or from Friday. We do not
 
    Availability, what is included and the price, before you commit to anything.
 
-[Ask on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKosher%20yeshiva%20week%20in%20the%20French%20Alps%E2%80%9D.%20We%20are%20planning%20a%20yeshiva%20week%20ski%20stay%20in%20the%20Alps.%20Dates%3A%20%2F%20Number%20of%20people%3A)[Get a quote](#book)
+[Ask on WhatsApp](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKosher%20yeshiva%20week%20in%20the%20French%20Alps%E2%80%9D.%20We%20are%20planning%20a%20yeshiva%20week%20ski%20stay%20in%20the%20Alps.%20Dates%3A%20%2F%20Number%20of%20people%3A)[Get a quote](#book)
 
 ## Yeshiva week in the Alps: *questions*
 

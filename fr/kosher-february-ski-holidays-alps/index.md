@@ -4,7 +4,7 @@ Source: https://mishpachatours.com/fr/kosher-february-ski-holidays-alps/ (HTML v
 
 # Ski casher en février 2027 *dans les Alpes*
 
-[Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/?i=a)[Ou écrivez-nous sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Ski%20casher%20en%20f%C3%A9vrier%202027%20dans%20les%20Alpes%20%C2%BB.%20Nous%20pr%C3%A9parons%20nos%20vacances%20de%20f%C3%A9vrier%20dans%20les%20Alpes.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
+[Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/?i=a)[Ou écrivez-nous sur WhatsApp](https://wa.me/33980492626?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Ski%20casher%20en%20f%C3%A9vrier%202027%20dans%20les%20Alpes%20%C2%BB.%20Nous%20pr%C3%A9parons%20nos%20vacances%20de%20f%C3%A9vrier%20dans%20les%20Alpes.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 [Accueil](https://mishpachatours.com/fr/) / [Les Alpes, strictement casher](https://mishpachatours.com/fr/alps/) / Vacances de février dans les Alpes
 
@@ -62,7 +62,7 @@ Les séjours font 4 nuits au minimum, du dimanche au dimanche ou à partir du ve
 
    Les disponibilités, le détail de ce qui est compris et le prix, avant tout engagement.
 
-[Demander sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Ski%20casher%20en%20f%C3%A9vrier%202027%20dans%20les%20Alpes%20%C2%BB.%20Nous%20pr%C3%A9parons%20nos%20vacances%20de%20f%C3%A9vrier%20dans%20les%20Alpes.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)[Demander un devis](#book)
+[Demander sur WhatsApp](https://wa.me/33980492626?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Ski%20casher%20en%20f%C3%A9vrier%202027%20dans%20les%20Alpes%20%C2%BB.%20Nous%20pr%C3%A9parons%20nos%20vacances%20de%20f%C3%A9vrier%20dans%20les%20Alpes.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)[Demander un devis](#book)
 
 ## Vacances de février : *vos questions*
 
