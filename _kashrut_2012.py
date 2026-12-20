@@ -111,7 +111,8 @@ def page(l):
 
 CSS = f"""
 /* ===KSH-2012=== Moshé 20/12 : bandeau chocolat de cacherout sous la photo des fiches chalet, et page /kashrut/ */
-{Q} main.lc .cach-bulle,{Q} main.lc .lc-cach{{display:none !important}}
+{Q} .cach-bulle,{Q} .lc-cach,{Q} .cach:not(.ksh-garde){{display:none !important}}
+{Q} :is(div,p):has(>.cach:only-child){{display:none !important}}
 {Q} a.ksh-bande{{display:flex !important;align-items:center;justify-content:center;gap:12px;background:{C} !important;padding:11px 20px !important;text-decoration:none !important;border:0 !important}}
 {Q} a.ksh-bande img{{width:40px !important;height:auto !important;flex:none;filter:brightness(0) invert(1);margin:0 !important;aspect-ratio:auto !important;position:static !important}}
 {Q} a.ksh-bande b{{display:block;font:500 11px/1.35 Jost,sans-serif !important;letter-spacing:.16em;text-transform:uppercase;color:#FFFFFF !important;-webkit-text-fill-color:#FFFFFF !important}}
@@ -149,11 +150,18 @@ html[dir=rtl] body.lv a.ksh-bande::after{{transform:rotate(-135deg)}}
 def main():
     k = 0
     for l in T:
-        for f in glob.glob(os.path.join(ICI, l, "*", "index.html")):
+        for f in glob.glob(os.path.join(ICI, l, "*", "index.html")) + [os.path.join(ICI, l, "index.html")]:
             a = lire(f)
-            if '<main class="lc"' not in a: continue
+            if "cach-bulle" not in a: continue
             b = re.sub(r"<!--KSH-2012-->.*?<!--/KSH-2012-->", "", a, flags=re.S)
-            b, n = re.subn(r'(\s*<div class="lc-produit">)', lambda m: bande(l) + m.group(1), b, count=1)
+            if '<main class="lc"' in b:
+                b, n = re.subn(r'(\s*<div class="lc-produit">)', lambda m: bande(l) + m.group(1), b, count=1)
+            else:
+                # autres pages : le bandeau se pose juste sous la bannière qui portait le sceau rond
+                i = b.find("cach-bulle"); j = b.find("</section>", i); n = 0
+                if i > 0 and j > 0 and "<section" not in b[i:j]:
+                    b = b[:j + 10] + bande(l) + b[j + 10:]; n = 1
+                else: print("NON POSE", f)
             if n and a != b: k += ecrire(f, b)
         k += page(l)
     f = os.path.join(ICI, "lv.css"); a = lire(f)
