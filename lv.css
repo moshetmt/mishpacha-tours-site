@@ -1710,3 +1710,7 @@ html body.lv:not(#ks1):not(#ks2):not(#ks3):not(#ks4):not(#ks5):not(#ks6):not(#ks
 html body.lv:not(#ks1):not(#ks2):not(#ks3):not(#ks4):not(#ks5):not(#ks6):not(#ks7):not(#ks8):not(#ks9):not(#ks10):not(#ks11):not(#ks12):not(#ks13):not(#ks14):not(#ks15):not(#ks16):not(#ks17):not(#ks18):not(#ks19):not(#ks20):not(#ks21):not(#ks22):lang(he) main.ksh-page :is(h1,h2,h1 i,a.ksh-btn){letter-spacing:0 !important}
 @media (min-width:900px){html body.lv:not(#ks1):not(#ks2):not(#ks3):not(#ks4):not(#ks5):not(#ks6):not(#ks7):not(#ks8):not(#ks9):not(#ks10):not(#ks11):not(#ks12):not(#ks13):not(#ks14):not(#ks15):not(#ks16):not(#ks17):not(#ks18):not(#ks19):not(#ks20):not(#ks21):not(#ks22) main.ksh-page h1{font-size:40px !important}html body.lv:not(#ks1):not(#ks2):not(#ks3):not(#ks4):not(#ks5):not(#ks6):not(#ks7):not(#ks8):not(#ks9):not(#ks10):not(#ks11):not(#ks12):not(#ks13):not(#ks14):not(#ks15):not(#ks16):not(#ks17):not(#ks18):not(#ks19):not(#ks20):not(#ks21):not(#ks22) main.ksh-page .ksh-tete{padding-top:40px}}
 /* ===/KSH-2012=== */
+
+/* ===MURS-2012=== respiration entre groupes de phrases des longs paragraphes */
+html body .mm-s{display:block !important;height:.75em;margin:0;padding:0;border:0;background:none}
+/* ===/MURS-2012=== */
