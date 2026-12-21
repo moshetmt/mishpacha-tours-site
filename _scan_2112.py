@@ -107,12 +107,17 @@ CSS = f"""
 {S} main.sc-page .etapes li:last-child{{padding-bottom:0 !important}}
 {S} main.sc-page .etapes li>b{{width:auto !important;font:400 28px/1 Jost,sans-serif !important;text-align:start !important}}
 {S} main.sc-page .etapes li h3{{margin:6px 0 4px !important}}
-{S} main.sc-page>.cta-pratique,{S} main.sc-page>.cta-pratique :is(div,h2,p){{text-align:start !important;margin-inline:0 !important;justify-items:start !important;align-items:flex-start !important}}
+{S} main.sc-page>.cta-pratique>div{{padding-inline:0 !important}}
+{S} main.sc-page>.cta-pratique :is(div,h2,p){{text-align:start !important;margin-inline:0 !important;justify-items:start !important;align-items:flex-start !important}}
 {S} main .sc-t+a.sc-rang{{border-top:1px solid {OR} !important}}
 {S} main a.sc-rang span{{font:400 17px/1.3 Jost,sans-serif !important;color:{C} !important;-webkit-text-fill-color:{C} !important}}
 {S} main a.sc-rang small{{display:block;font:400 14px/1.4 Jost,sans-serif !important;color:#6B5A4E !important;-webkit-text-fill-color:#6B5A4E !important;margin-top:3px}}
 {S} main a.sc-rang::after{{content:"";flex:none;width:8px;height:8px;border-top:1px solid {C};border-right:1px solid {C};transform:rotate(45deg);margin-inline-end:4px}}
 @media (min-width:900px){{
+{S} main.sc-page>:is(section,div):not(.lv-hero-photo):not(.bn-fil):not(.cta-etapes){{padding-top:64px !important;padding-bottom:64px !important;margin-top:0 !important;margin-bottom:0 !important}}
+{S} main.sc-page>.cta-etapes{{margin-block:0 !important;padding-top:40px !important}}
+{S} main.sc-page>.ss.wrap:is(.conseils,.faq){{max-width:1200px !important}}
+{S} main.sc-page>.faq details{{max-width:820px}}
 {S} main .sc-grille{{grid-template-columns:repeat(4,1fr);max-width:none}}
 {S} main .sc-grille>div:nth-child(n+2){{padding-inline-start:16px;border-inline-start:1px solid {OR}}}
 {S} main .sc-trio{{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;align-items:start}}
