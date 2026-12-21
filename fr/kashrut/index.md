@@ -22,4 +22,4 @@ Le service est shomer Chabbat : aucune livraison ni aucun transfert pendant Chab
 
 Le détail de la surveillance vous est remis par écrit avec le devis. Posez-nous toute question sur le casher par WhatsApp.
 
-[Poser une question sur WhatsApp](https://wa.me/33652092301?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20la%20page%20%C2%AB%20Cacherout%20%C2%BB.%20J%E2%80%99ai%20une%20question%20sur%20la%20surveillance.)
+[Poser une question sur WhatsApp](https://wa.me/33980492626?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20la%20page%20%C2%AB%20Cacherout%20%C2%BB.%20J%E2%80%99ai%20une%20question%20sur%20la%20surveillance.)

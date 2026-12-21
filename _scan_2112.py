@@ -55,6 +55,8 @@ CSS = f"""
 {S} main .sc-blocs{{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}}
 {S} main .sc-blocs>div{{border-bottom:0;padding:6px 0 0}}
 }}
+/* bonhomme du logo en chocolat partout où il était noir (Moshé 21/12) ; là où un filtre le passe en blanc, il reste blanc */
+{S} img[src$="/picto-hassid.svg"]{{content:url(/img/picto-hassid-chocolat.svg)}}
 /* ===/SCAN-2112=== */
 """
 
@@ -105,6 +107,8 @@ def maquette():
     return ecrire(f, b), n
 
 def main():
+    s = lire(os.path.join(ICI, "img", "picto-hassid.svg")).replace('fill="currentColor"', 'fill="%s"' % C)
+    io.open(os.path.join(ICI, "img", "picto-hassid-chocolat.svg"), "w", encoding="utf-8", newline="").write(s)
     f = os.path.join(ICI, "lv.css"); a = lire(f)
     c = ecrire(f, re.sub(r"\n/\* ===SCAN-2112===.*?===/SCAN-2112=== \*/\n", "", a, flags=re.S) + CSS)
     k, n = maquette()

@@ -1754,4 +1754,6 @@ html body.lv:not(#sc1):not(#sc2):not(#sc3):not(#sc4):not(#sc5):not(#sc6):not(#sc
 html body.lv:not(#sc1):not(#sc2):not(#sc3):not(#sc4):not(#sc5):not(#sc6):not(#sc7):not(#sc8):not(#sc9):not(#sc10):not(#sc11):not(#sc12):not(#sc13):not(#sc14):not(#sc15):not(#sc16):not(#sc17):not(#sc18):not(#sc19):not(#sc20):not(#sc21):not(#sc22) main .sc-blocs{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
 html body.lv:not(#sc1):not(#sc2):not(#sc3):not(#sc4):not(#sc5):not(#sc6):not(#sc7):not(#sc8):not(#sc9):not(#sc10):not(#sc11):not(#sc12):not(#sc13):not(#sc14):not(#sc15):not(#sc16):not(#sc17):not(#sc18):not(#sc19):not(#sc20):not(#sc21):not(#sc22) main .sc-blocs>div{border-bottom:0;padding:6px 0 0}
 }
+/* bonhomme du logo en chocolat partout où il était noir (Moshé 21/12) ; là où un filtre le passe en blanc, il reste blanc */
+html body.lv:not(#sc1):not(#sc2):not(#sc3):not(#sc4):not(#sc5):not(#sc6):not(#sc7):not(#sc8):not(#sc9):not(#sc10):not(#sc11):not(#sc12):not(#sc13):not(#sc14):not(#sc15):not(#sc16):not(#sc17):not(#sc18):not(#sc19):not(#sc20):not(#sc21):not(#sc22) img[src$="/picto-hassid.svg"]{content:url(/img/picto-hassid-chocolat.svg)}
 /* ===/SCAN-2112=== */

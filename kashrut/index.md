@@ -22,4 +22,4 @@ The service is shomer Shabbat: no delivery and no transfer on Shabbat or on holi
 
 The supervision details come in writing with your quote. Ask us any question about the kosher on WhatsApp.
 
-[Ask on WhatsApp](https://wa.me/33652092301?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKashrut%E2%80%9D.%20I%20have%20a%20question%20about%20the%20kosher%20supervision.)
+[Ask on WhatsApp](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKashrut%E2%80%9D.%20I%20have%20a%20question%20about%20the%20kosher%20supervision.)

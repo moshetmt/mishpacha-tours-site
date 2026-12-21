@@ -22,4 +22,4 @@ El servicio es shomer Shabat: ninguna entrega ni traslado en Shabat ni en las fi
 
 Los detalles de la supervisión se entregan por escrito con el presupuesto. Háganos cualquier pregunta sobre lo kosher por WhatsApp.
 
-[Preguntar por WhatsApp](https://wa.me/33652092301?text=Hola%20Mishpacha%20Tours%2C%20estoy%20leyendo%20%C2%ABKashrut%C2%BB.%20Tengo%20una%20pregunta%20sobre%20la%20supervisi%C3%B3n.)
+[Preguntar por WhatsApp](https://wa.me/33980492626?text=Hola%20Mishpacha%20Tours%2C%20estoy%20leyendo%20%C2%ABKashrut%C2%BB.%20Tengo%20una%20pregunta%20sobre%20la%20supervisi%C3%B3n.)

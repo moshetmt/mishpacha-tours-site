@@ -126,7 +126,7 @@
   function wa(a, href) {
     if (!granted || Date.now() - waT < 1000) return;
     waT = Date.now();
-    if (/33781823193/.test(href || '')) { // Beth Habad (minyan, repas en station) : pas une demande Mishpacha, ni conversion ni whatsapp_click
+    if (/33980492626/.test(href || '')) { // Beth Habad (minyan, repas en station) : pas une demande Mishpacha, ni conversion ni whatsapp_click
       gtag('event', 'beth_habad_click', { page: location.pathname, lang: lang, link_location: emplacement(a), transport_type: 'beacon' });
       return;
     }
