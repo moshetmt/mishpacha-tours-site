@@ -57,38 +57,96 @@ CSS = f"""
 }}
 /* bonhomme du logo en chocolat partout où il était noir (Moshé 21/12) ; là où un filtre le passe en blanc, il reste blanc */
 {S} img[src$="/picto-hassid.svg"]{{content:url(/img/picto-hassid-chocolat.svg)}}
+/* invert() sur le chocolat donne un blanc bleuté : on repasse par le noir avant d'inverser (Moshé 21/12, « bleu ») */
+{S} :is(.mt-picto,.nav .logo .forme,.logo-pied img,.forme-pied,.kwp-pied img)[src$="/picto-hassid.svg"]{{filter:brightness(0) invert(1) !important}}
+{S}:is(.lv-plein,:not(.lv-transp)):not(.menu-ouvert) header.mt-tete .mt-picto{{filter:none !important}}
+{S} .ticket-hassid{{content:url(/img/picto-hassid-chocolat.svg) !important;filter:none !important}}
+/* page à survoler : un seul vide entre deux sections, une forme différente par section */
+@media (max-width:899.98px){{
+{S} main.sc-page>:is(section,div):not(.lv-hero-photo):not(.bn-fil):not(.cta-etapes){{padding-top:36px !important;padding-bottom:36px !important;margin-top:0 !important;margin-bottom:0 !important}}
+{S} main.sc-page>.pratique-hero{{padding-top:22px !important}}
+{S} main.sc-page>.cta-etapes{{margin:0 !important;padding:28px 24px 8px !important}}
+}}
+{S} main.sc-page :is(section,.beige)>:is(h2,.wrap>h2){{margin-top:0 !important}}
+{S} main.sc-page :is(section,.beige)>:last-child,{S} main.sc-page .beige>.wrap>:last-child{{margin-bottom:0 !important}}
+{S} main .sc-grille{{display:grid;grid-template-columns:1fr 1fr;margin:0 0 20px !important;padding:0 !important;border-top:1px solid {OR};max-width:560px}}
+{S} main .sc-grille>div{{display:flex;flex-direction:column;padding:16px 12px 16px 0;border-bottom:1px solid {OR}}}
+{S} main .sc-grille>div:nth-child(even){{padding-inline-start:16px;border-inline-start:1px solid {OR}}}
+{S} main .sc-grille dd{{order:-1;margin:0 0 4px !important;font:400 21px/1.2 Jost,sans-serif !important;color:{C} !important}}
+{S} main .sc-grille dt{{font:400 14px/1.35 Jost,sans-serif !important;color:#6B5A4E !important;-webkit-text-fill-color:#6B5A4E !important;margin:0 !important}}
+{S} main .sc-carte{{background:{C};border-radius:4px;padding:24px 22px;margin:0 0 30px}}
+{S} main .sc-carte :is(h3,p){{color:#FFFFFF !important;-webkit-text-fill-color:#FFFFFF !important;text-align:start !important;margin:0 !important;max-width:none}}
+{S} main .sc-carte h3{{font:500 13px/1.4 Jost,sans-serif !important;letter-spacing:.14em;text-transform:uppercase}}
+{S} main .sc-carte .sc-gros{{font:400 32px/1.15 Jost,sans-serif !important;margin:12px 0 4px !important}}
+{S} main .sc-carte .sc-ligne{{font:400 16px/1.45 Jost,sans-serif !important}}
+{S} main .sc-carte .sc-ligne+.sc-ligne{{margin-top:12px !important;padding-top:12px;border-top:1px solid rgba(255,255,255,.22)}}
+{S} main .sc-villes{{margin:0 0 30px !important;padding:0 !important}}
+{S} main .sc-villes>div{{padding:14px 0;border-bottom:1px solid {OR}}}
+{S} main .sc-villes>div:first-child{{border-top:1px solid {OR}}}
+{S} main .sc-villes dt{{font:400 20px/1.25 Jost,sans-serif !important;color:{C} !important;margin:0 !important}}
+{S} main .sc-villes dd{{font:400 15px/1.45 Jost,sans-serif !important;color:#6B5A4E !important;-webkit-text-fill-color:#6B5A4E !important;margin:2px 0 0 !important}}
+{S} main .sc-duel{{display:grid;grid-template-columns:1fr 1fr;gap:0}}
+{S} main .sc-duel>div{{padding-inline-end:14px}}
+{S} main .sc-duel>div+div{{border-inline-start:1px solid {OR};padding-inline:16px 0}}
+{S} main .sc-duel b{{display:block;font:400 20px/1.25 Jost,sans-serif !important;color:{C} !important;margin:0 0 8px}}
+{S} main .sc-duel span{{display:block;font:400 15px/1.7 Jost,sans-serif !important;color:{C} !important}}
+{S} main .sc-duel span.sc-plus{{margin-top:8px;font-size:14px !important;line-height:1.4 !important;color:#7A6440 !important;-webkit-text-fill-color:#7A6440 !important}}
+{S} main .sc-t{{font:500 13px/1.4 Jost,sans-serif !important;letter-spacing:.14em;text-transform:uppercase;color:{C} !important;-webkit-text-fill-color:{C} !important;margin:0 0 14px !important;text-align:start}}
+{S} main .sc-chapo2{{font:400 16.5px/1.5 Jost,sans-serif !important;color:{C} !important;margin:0 0 20px !important;max-width:34em}}
+{S} main .sc-photos{{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:760px}}
+{S} main .sc-photos figure{{margin:0 !important}}
+{S} main .sc-photos img{{display:block;width:100% !important;height:auto !important;aspect-ratio:4/5;object-fit:cover;border-radius:4px}}
+{S} main .sc-photos figcaption{{font:400 16px/1.3 Jost,sans-serif !important;color:{C} !important;margin:10px 0 0;text-align:start}}
+{S} main .sc-photos small{{display:block;font:400 13.5px/1.4 Jost,sans-serif !important;color:#6B5A4E !important;-webkit-text-fill-color:#6B5A4E !important;margin-top:3px}}
+{S} main .sc-achat{{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:24px 0 32px;padding:18px 0;border-top:1px solid {OR};border-bottom:1px solid {OR};max-width:760px}}
+{S} main .sc-achat p{{margin:0 !important;font:400 14px/1.4 Jost,sans-serif !important;color:#6B5A4E !important;-webkit-text-fill-color:#6B5A4E !important}}
+{S} main .sc-achat p b{{display:block;font:400 30px/1.1 Jost,sans-serif !important;color:{C} !important;-webkit-text-fill-color:{C} !important}}
+{S} main .sc-achat a{{flex:none;display:flex;align-items:center;min-height:48px;padding:0 20px;border-radius:4px;background:{C} !important;color:#FFFFFF !important;-webkit-text-fill-color:#FFFFFF !important;font:500 13px/1.2 Jost,sans-serif !important;letter-spacing:.12em;text-transform:uppercase;text-decoration:none !important;border:0 !important}}
+{S} main a.sc-rang{{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0 !important;height:auto !important;min-height:0 !important;border-bottom:1px solid {OR} !important;text-decoration:none !important;max-width:760px}}
+{S} main.sc-page .etapes li{{grid-template-columns:34px 1fr !important;gap:0 10px !important;padding:0 0 26px !important;align-items:start !important}}
+{S} main.sc-page .etapes li:last-child{{padding-bottom:0 !important}}
+{S} main.sc-page .etapes li>b{{width:auto !important;font:400 28px/1 Jost,sans-serif !important;text-align:start !important}}
+{S} main.sc-page .etapes li h3{{margin:6px 0 4px !important}}
+{S} main.sc-page>.cta-pratique,{S} main.sc-page>.cta-pratique :is(div,h2,p){{text-align:start !important;margin-inline:0 !important;justify-items:start !important;align-items:flex-start !important}}
+{S} main .sc-t+a.sc-rang{{border-top:1px solid {OR} !important}}
+{S} main a.sc-rang span{{font:400 17px/1.3 Jost,sans-serif !important;color:{C} !important;-webkit-text-fill-color:{C} !important}}
+{S} main a.sc-rang small{{display:block;font:400 14px/1.4 Jost,sans-serif !important;color:#6B5A4E !important;-webkit-text-fill-color:#6B5A4E !important;margin-top:3px}}
+{S} main a.sc-rang::after{{content:"";flex:none;width:8px;height:8px;border-top:1px solid {C};border-right:1px solid {C};transform:rotate(45deg);margin-inline-end:4px}}
+@media (min-width:900px){{
+{S} main .sc-grille{{grid-template-columns:repeat(4,1fr);max-width:none}}
+{S} main .sc-grille>div:nth-child(n+2){{padding-inline-start:16px;border-inline-start:1px solid {OR}}}
+{S} main .sc-trio{{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;align-items:start}}
+{S} main .sc-photos img{{aspect-ratio:4/3}}
+}}
 /* ===/SCAN-2112=== */
 """
 
 WA = "/fr/lyon-gateway-to-the-alps-kosher/"
 A = ('<p class="sc-chapo">Lyon-Saint-Exupéry est l’aéroport de Val Thorens, Courchevel, Méribel, l’Alpe d’Huez et Les Deux Alpes.</p>'
-     '<dl class="sc-faits"><div><dt>Vols directs</dt><dd>Tel-Aviv, avec El Al et Transavia</dd></div>'
-     '<div><dt>Durée du vol</dt><dd>4 h 30 à 5 h</dd></div>'
-     '<div><dt>Route vers les stations</dt><dd>2 h à 2 h 40</dd></div>'
-     '<div><dt>Courses casher</dt><dd>À Lyon, pas à l’aéroport</dd></div></dl>'
+     '<dl class="sc-grille"><div><dt>depuis Tel-Aviv</dt><dd>Vols directs</dd></div>'
+     '<div><dt>de vol</dt><dd>4 h 30 à 5 h</dd></div>'
+     '<div><dt>de route vers les stations</dt><dd>2 h à 2 h 40</dd></div>'
+     '<div><dt>à Lyon, pas à l’aéroport</dt><dd>Courses casher</dd></div></dl>'
      '<p class="sc-note">Nous ne vendons ni vols ni transferts : nous guidons à Lyon, et notre équipe casher organise votre semaine en station.</p>')
-B = ('<div class="sc-blocs"><div><h3>Depuis Tel-Aviv</h3><ul class="sc-liste"><li>El Al et Transavia France, sans escale</li>'
-     '<li>Un à deux vols par semaine selon le mois</li><li>El Al : mardi, jeudi et dimanche en saison</li><li>4 h 30 à 5 h de vol</li></ul>'
-     '<p class="sc-note">Les fréquences changent selon la saison : vérifiez les horaires des compagnies pour vos dates.</p></div>'
-     '<div><h3>Depuis les États-Unis et le Royaume-Uni</h3><ul class="sc-liste"><li>New York : aucun vol sans escale, correspondance par Paris, Amsterdam ou Francfort</li>'
-     '<li>Londres : vols sans escale avec plusieurs compagnies</li></ul></div>'
-     '<div><h3>Genève plutôt que Lyon ?</h3><ul class="sc-liste"><li>Genève : plus proche de Megève, de Chamonix et des Portes du Soleil</li>'
-     '<li>Lyon : plus proche de Val Thorens, Courchevel, Méribel, l’Alpe d’Huez et Les Deux Alpes</li>'
-     '<li>Les commerces casher certifiés sont sur la route de Lyon</li></ul></div></div>')
-CC = ('<p class="sc-note">Depuis Lyon-Saint-Exupéry, sans circulation. Un samedi de février ou sous la neige : une heure de plus, voire davantage.</p>'
-      '<ul class="sc-temps"><li><span>Chamonix, Méribel</span><b>2 h</b></li><li><span>Courchevel, Megève, Les Gets, Les Deux Alpes</span><b>2 h 10</b></li>'
+B = ('<div class="sc-trio"><div class="sc-carte"><h3>Depuis Tel-Aviv</h3><p class="sc-gros">Sans escale</p>'
+     '<p class="sc-ligne">El Al et Transavia France</p><p class="sc-ligne">Un à deux vols par semaine selon le mois</p>'
+     '<p class="sc-ligne">El Al : mardi, jeudi et dimanche en saison, à vérifier pour vos dates</p></div>'
+     '<div><h3 class="sc-t">Depuis l’étranger</h3><dl class="sc-villes"><div><dt>New York</dt><dd>Une escale : Paris, Amsterdam ou Francfort</dd></div>'
+     '<div><dt>Londres</dt><dd>Sans escale, plusieurs compagnies</dd></div></dl></div>'
+     '<div><h3 class="sc-t">Genève ou Lyon ?</h3><div class="sc-duel"><div><b>Genève</b><span>Megève</span><span>Chamonix</span><span>Portes du Soleil</span></div>'
+     '<div><b>Lyon</b><span>Val Thorens</span><span>Courchevel</span><span>Méribel</span><span>L’Alpe d’Huez</span><span>Les Deux Alpes</span>'
+     '<span class="sc-plus">et les commerces casher sur la route</span></div></div></div></div>')
+CC = ('<ul class="sc-temps"><li><span>Chamonix, Méribel</span><b>2 h</b></li><li><span>Courchevel, Megève, Les Gets, Les Deux Alpes</span><b>2 h 10</b></li>'
       '<li><span>Morzine, l’Alpe d’Huez</span><b>2 h 20</b></li><li><span>Val Thorens</span><b>2 h 30</b></li><li><span>Tignes, Val d’Isère</span><b>2 h 40</b></li></ul>'
-      '<ul class="sc-liste"><li>Navettes l’hiver depuis l’aéroport : Altibus, Ben’s Bus et d’autres</li><li>Transfert privé : de porte à porte</li></ul>'
-      '<p style="margin:20px 0 0"><a class="sc-lien" href="%s">Navettes et courses casher</a></p>' % WA)
-D = ('<ul class="sc-liste"><li>La plupart des vols de Tel-Aviv atterrissent le matin</li>'
-     '<li>Votre transfert vous dépose dans le Vieux Lyon, vos bagages restent dans le van</li>'
-     '<li>Avec votre guide : la rue Juiverie, puis l’intérieur de la Grande Synagogue du quai Tilsitt, fermée aux visiteurs en dehors des Journées du patrimoine</li>'
-     '<li>Trois heures plus tard, vous repartez vers la station à l’heure prévue</li></ul>'
-     '<p class="sc-prix"><b>390 €</b>par groupe de 1 à 5 personnes, en anglais, en français ou en espagnol</p>'
-     '<p style="margin:0"><a class="sc-lien" href="/fr/tours/stopover/">Voir l’Escale</a></p>'
-     '<div class="sc-suite"><h3>Avant de monter</h3><ul class="sc-liste">'
-     '<li>Épiceries et boucheries casher certifiées à Lyon et à Villeurbanne, presque aucune en station : <a href="%s">courses casher à Lyon</a></li>'
-     '<li>En station, notre équipe casher livre des repas, organise Shabbat et constitue un minyan : <a href="/fr/alps/">les Alpes, strictement casher</a></li></ul></div>' % WA)
+      '<p class="sc-note">Sans circulation. Un samedi de février ou sous la neige : une heure de plus, voire davantage.</p>'
+      '<a class="sc-rang" href="%s"><span>Navettes et transferts<small>Altibus, Ben’s Bus et d’autres l’hiver, ou transfert privé de porte à porte</small></span></a>' % WA)
+D = ('<p class="sc-chapo2">Votre transfert vous dépose dans le Vieux Lyon, vos bagages restent dans le van.</p>'
+     '<div class="sc-photos"><figure><img src="/img/h/c-juiverie-5-640.webp" alt="La rue Juiverie, dans le Vieux Lyon" width="640" height="800" loading="lazy"><figcaption>La rue Juiverie<small>avec votre guide</small></figcaption></figure>'
+     '<figure><img src="/img/h/synagogue-tilsitt-galerie-640.webp" alt="L’intérieur de la Grande Synagogue de Lyon, quai Tilsitt" width="640" height="800" loading="lazy"><figcaption>La Grande Synagogue<small>fermée aux visiteurs hors Journées du patrimoine</small></figcaption></figure></div>'
+     '<div class="sc-achat"><p><b>390 €</b>par groupe de 1 à 5<br>en français, anglais ou espagnol</p><a href="/fr/tours/stopover/">Voir l’Escale</a></div>'
+     '<h3 class="sc-t">Avant de monter</h3>'
+     '<a class="sc-rang" href="%s"><span>Courses casher à Lyon<small>Épiceries et boucheries certifiées, presque aucune en station</small></span></a>'
+     '<a class="sc-rang" href="/fr/alps/"><span>Les Alpes, strictement casher<small>Repas livrés, Shabbat et minyan en station</small></span></a>' % WA)
 
 def bloc(a, nom, motif, neuf):
     m = "<!--SC-%s-->" % nom; f = "<!--/SC-%s-->" % nom
@@ -96,14 +154,18 @@ def bloc(a, nom, motif, neuf):
     return re.subn(motif, lambda x: x.group(1) + m + neuf + f + x.group(2), a, count=1, flags=re.S)
 
 def maquette():
-    f = os.path.join(ICI, "fr", "flights-to-lyon", "index.html"); a = lire(f); b = a; n = []
+    f = os.path.join(ICI, "fr", "flights-to-lyon", "index.html"); a = lire(f); n = []
+    b = re.sub(r'conseils<!--SC-D-->.*?<!--/SC-D-->', 'conseils sc-sec"><h2>Trois heures à Lyon <i>entre l’avion et les pistes</i></h2>', a, count=1, flags=re.S)
+    b = b.replace('conseils dk-recit"><h2>Trois heures', 'conseils sc-sec"><h2>Trois heures').replace('<main>', '<main class="sc-page">', 1)
     for nom, motif, neuf in (
         ("A", r'(<div class="pratique-tete"><div>)<p class="intro-fiche dk-intro">.*?<ul class="chips dk-chips">.*?</ul>(<p class="cta-hero">)', A),
         ("B", r'(<h2>Vols directs <i>vers Lyon</i></h2>)<ul class="dk-cartes">.*?</ul>(</section>)', B),
         ("C", r'(à votre station</i></h2>)<p>Temps de route.*?</ul>\s*<p>Des navettes.*?</p>(</div></div>)', CC),
-        ("D", r'(<section class="ss wrap conseils) dk-recit"><h2>Trois heures à Lyon <i>entre l’avion et les pistes</i></h2>.*?(</section>)',
-         ' sc-sec"><h2>Trois heures à Lyon <i>entre l’avion et les pistes</i></h2>' + D)):
+        ("D", r'(<h2>Trois heures à Lyon <i>entre l’avion et les pistes</i></h2>).*?(</section>)', D)):
         b, k = bloc(b, nom, motif, neuf); n.append(k)
+    # espace insécable avant : ; ? ! € dans le texte visible (jamais de signe seul en début de ligne)
+    i, j = b.index('<main'), b.index('</main>')
+    b = b[:i] + re.sub(r'>[^<]+<', lambda m: re.sub(r' (?=[:;?!€»])', '\u00a0', m.group(0)), b[i:j]) + b[j:]
     return ecrire(f, b), n
 
 def main():
