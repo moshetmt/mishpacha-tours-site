@@ -19,6 +19,8 @@ CSS = f"""
 /* ===SCAN-2112=== Moshé 21/12 : bannière centrée, barre du bas dès l'arrivée, page à survoler (maquette vols) */
 {S} main>section.lv-hero-photo .hero-texte{{text-align:start !important}}
 {S} main>section.lv-hero-photo .hero-texte>:is(.lv-eyebrow,h1,p){{text-align:start !important;margin-inline:0 !important;padding-inline:0 !important}}
+{S} main>section.lv-hero-photo .hero-texte>.lot1-prix{{text-align:start !important;justify-self:start !important;margin-inline:0 !important}}
+{S} main.sc-page .meteo-live :is(p,div){{text-align:start !important}}
 {S} main>section.lv-hero-photo .hero-texte>.lv-eyebrow{{margin:0 0 12px !important}}
 {S} main .sc-sec>h2{{margin-bottom:22px !important}}
 @media (max-width:899.98px){{
@@ -52,6 +54,8 @@ CSS = f"""
 {S} main a.sc-lien::after{{content:"";display:inline-block;width:6px;height:6px;border-top:1px solid {C};border-right:1px solid {C};transform:rotate(45deg);margin-inline-start:10px;vertical-align:1px}}
 {S} main .sc-sec .sc-suite{{margin-top:34px;padding-top:26px;border-top:1px solid {OR}}}
 @media (min-width:900px){{
+{S} main>section.lv-hero-photo .hero-texte>.lot1-prix{{position:static !important;display:block !important;width:auto !important;margin:18px 0 0 !important;padding:0 !important;text-align:start !important;transform:none !important}}
+{S} main>section.lv-hero-photo .hero-texte{{display:block !important;max-width:1200px !important;width:100% !important;margin-inline:auto !important;padding-inline:56px !important;padding-bottom:150px !important}}
 {S} main .sc-blocs{{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}}
 {S} main .sc-blocs>div{{border-bottom:0;padding:6px 0 0}}
 }}
@@ -107,6 +111,29 @@ CSS = f"""
 {S} main.sc-page .etapes li:last-child{{padding-bottom:0 !important}}
 {S} main.sc-page .etapes li>b{{width:auto !important;font:400 28px/1 Jost,sans-serif !important;text-align:start !important}}
 {S} main.sc-page .etapes li h3{{margin:6px 0 4px !important}}
+{S} main.sc-page :is(section,.beige,.beige>.wrap)>h2{{margin-bottom:20px !important;text-align:start !important;margin-inline:0 !important}}
+{S} main.sc-page :is(section,.beige,.beige>.wrap)>h2::after{{display:none !important}}
+{S} main.sc-page :is(.carte-note,.osm-note,.meteo-note,section>p,.wrap>p):not(.cta-hero){{text-align:start !important}}
+{S} main.sc-page :is(.sc-photos,.sc-duel,.sc-liste,.sc-grille,.sc-carte)+:is(a.sc-rang,dl,.sc-lieux,.sc-achat){{margin-top:22px !important}}
+{S} main details.sc-lieu{{border:0 !important;border-bottom:1px solid {OR} !important;border-radius:0 !important;background:none !important;box-shadow:none !important;padding:0 !important;margin:0 !important;max-width:760px}}
+{S} main :not(a)+details.sc-lieu:not(details+details),{S} main .sc-lieux:not(a+.sc-lieux)>details.sc-lieu:first-child{{border-top:1px solid {OR} !important}}
+{S} main a.sc-rang+.sc-lieux{{margin-top:0 !important}}
+{S} main .sc-lieu>summary{{display:flex !important;align-items:center;justify-content:space-between;gap:18px;padding:16px 0 !important;cursor:pointer;list-style:none;color:{C} !important;font:400 16px/1.4 Jost,sans-serif !important}}
+{S} main .sc-lieu>summary::-webkit-details-marker{{display:none}}
+{S} main .sc-lieu>summary::before{{display:none !important}}
+{S} main .sc-lieu>summary::after{{content:"" !important;flex:none;position:static !important;width:9px !important;height:9px !important;margin:0 6px 4px 0 !important;border:0 !important;border-right:1px solid {C} !important;border-bottom:1px solid {C} !important;border-radius:0 !important;background:none !important;transform:rotate(45deg) !important;transition:transform .2s ease}}
+{S} main .sc-lieu[open]>summary::after{{transform:rotate(225deg) !important;margin-bottom:-4px !important}}
+{S} main .sc-lieu>summary b{{display:block;font:400 20px/1.25 Jost,sans-serif !important;color:{C} !important}}
+{S} main .sc-lieu>summary small{{display:block;margin-top:5px;font:400 14px/1.4 Jost,sans-serif !important;color:#7A6440 !important;-webkit-text-fill-color:#7A6440 !important}}
+{S} main .sc-lieu>p{{margin:0 0 12px !important;font:400 15.5px/1.5 Jost,sans-serif !important;color:{C} !important;max-width:36em}}
+{S} main .sc-lieu>p:last-child{{margin-bottom:20px !important}}
+{S} main.sc-page .sc-duel+.sc-note{{margin-top:20px !important}}
+{S} main.sc-page>.cta-pratique .btn-noir :is(img,svg){{filter:brightness(0) invert(1) !important}}
+{S} main.sc-page *+.sc-t{{margin-top:30px !important}}
+{S} main.sc-page h2+.sc-t{{margin-top:0 !important}}
+{S} main.sc-page a.sc-rang+.sc-note,{S} main.sc-page :is(ul,dl)+.sc-note{{margin-top:18px !important}}
+{S} main.sc-page>.cta-pratique>div{{margin-block:0 !important;padding-block:0 !important}}
+{S} main .of-lyon a.of-btn :is(img,svg){{filter:brightness(0) invert(1) !important}}
 {S} main.sc-page>.cta-pratique>div{{padding-inline:0 !important}}
 {S} main.sc-page>.cta-pratique :is(div,h2,p){{text-align:start !important;margin-inline:0 !important;justify-items:start !important;align-items:flex-start !important}}
 {S} main .sc-t+a.sc-rang{{border-top:1px solid {OR} !important}}
@@ -173,11 +200,24 @@ def maquette():
     b = b[:i] + re.sub(r'>[^<]+<', lambda m: re.sub(r' (?=[:;?!€»])', '\u00a0', m.group(0)), b[i:j]) + b[j:]
     return ecrire(f, b), n
 
+def toutes():
+    # toutes les pages passées au modèle : espaces insécables, et plus de retrait dk-note autour des formes sc-
+    n = 0
+    for d, _, fs in os.walk(ICI):
+        if "index.html" not in fs: continue
+        p = os.path.join(d, "index.html"); a = lire(p); i, j = a.find('<main class="sc-page"'), a.find("</main>")
+        if i < 0: continue
+        m = re.sub(r'<(section|div) class="([^"]*) dk-note([^"]*)">((?:(?!<h2|\bdk-note\b).)*?<h2(?:(?!<h2|\bdk-note\b).)*?class="sc-)', r'<\1 class="\2\3">\4', a[i:j], flags=re.S)
+        if "/he/" not in p.replace("\\", "/") and "/fr/" in p.replace("\\", "/"):
+            m = re.sub(r'>[^<]+<', lambda x: re.sub(r' (?=[:;?!€»])', '\u00a0', x.group(0)), m)
+        n += ecrire(p, a[:i] + m + a[j:])
+    return n
+
 def main():
     s = lire(os.path.join(ICI, "img", "picto-hassid.svg")).replace('fill="currentColor"', 'fill="%s"' % C)
     io.open(os.path.join(ICI, "img", "picto-hassid-chocolat.svg"), "w", encoding="utf-8", newline="").write(s)
     f = os.path.join(ICI, "lv.css"); a = lire(f)
     c = ecrire(f, re.sub(r"\n/\* ===SCAN-2112===.*?===/SCAN-2112=== \*/\n", "", a, flags=re.S) + CSS)
     k, n = maquette()
-    print("css", c, "| page maquette", k, "| blocs", n)
+    print("pages sc-page touchées", toutes(), "| css", c, "| page maquette", k, "| blocs", n)
 main()
