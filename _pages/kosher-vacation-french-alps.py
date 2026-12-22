@@ -9,7 +9,7 @@ PAGE = dict(
   chips=["Chalet or apartment, not a hotel", "Chef, meals, Shabbat, minyan", "Val Thorens, Courchevel, Alpe d'Huez, Annecy", "Checked 8 October 2026"],
   illus="flat-ski.png",
   crumb=("../alps/", "The Alps, strictly kosher"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="text", h2="Why a chalet <i>instead of a kosher hotel</i>", html="""<ul>
 <li><b>You pick the resort.</b> Kosher hotels open in two or three resorts for a few weeks. With your own chalet or apartment, you choose Val Thorens, Courchevel, Megève, Alpe d'Huez, Les Deux Alpes or any other resort, on your dates.</li>

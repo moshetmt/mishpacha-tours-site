@@ -10,7 +10,7 @@ PAGE = dict(
   chips=["1,560 m, Weissfluhgipfel 2,844 m", "About 2 h from Zürich airport", "Winter and summer", "Checked 30 October 2026"],
   illus="flat-ski.png",
   crumb=("../alps/", "The Alps, strictly kosher"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="text", h2="What we organise <i>in Davos</i>", html="""<ul>
 <li><b>A chalet or apartment with a private chef.</b> Our kosher team based in the Alps makes the kitchen kosher and the chef cooks on site, every meal of the week. In winter you come back from the Parsenn or the Jakobshorn to a set table; in summer, from the lake or the trails.</li>

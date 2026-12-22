@@ -8,7 +8,7 @@ PAGE = dict(
   chips=["About 1,822 m, Corviglia, Corvatsch, Diavolezza", "About 3 h from Zurich or Milan Malpensa", "Winter and summer", "Checked 16 October 2026"],
   illus="flat-ski.png",
   crumb=("../alps/", "The Alps, strictly kosher"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="text", h2="What we organise <i>in St. Moritz</i>", html="""<ul>
 <li><b>A chalet or apartment with a private chef.</b> Our kosher team based in the Alps makes the kitchen kosher and cooks on site. In winter you come back from Corviglia to a set table; in summer, from the lakeside paths.</li>

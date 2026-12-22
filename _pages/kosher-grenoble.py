@@ -8,7 +8,7 @@ PAGE = dict(
   chips=["214 m, gateway to the Isère resorts", "About 1 h from Lyon airport", "Chef, meals, Shabbat, minyan", "Checked 8 October 2026"],
   illus="flat-ski.png",
   crumb=("../alps/", "The Alps, strictly kosher"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="text", h2="What we organise <i>from Grenoble</i>", html="""<ul>
 <li><b>A chalet or apartment with a private chef.</b> Our kosher team based in the Alps makes the kitchen kosher and cooks on site, in Grenoble or in the resort where you stay. Every meal of the week is taken care of.</li>

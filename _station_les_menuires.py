@@ -337,7 +337,7 @@ def ecrire_md(p):
     text = re.sub(r"\]\((?!https?:|mailto:|tel:|#)([^)\s]*)\)", lambda mm: "](" + __import__("urllib.parse").parse.urljoin(url, mm.group(1)) + ")", text)  # 02/11 : lien relatif résolu depuis la page (../ en FR/ES/HE restait en EN)
     if not re.search(r"^# ", text, re.M): text = f"# {title}\n\n" + text
     out = (f"> {meta(h, 'description')}\n\nSource: {url} (HTML version). Every page of the site, one line each: {BASE}/llms.txt\n\n"
-           f"{text}\n\n---\nMishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.\n")
+           f"{text}\n\n---\nMishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.\n")
     open(os.path.join(os.path.dirname(p), "index.md"), "w", encoding="utf-8").write(out)
 
 

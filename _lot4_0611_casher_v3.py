@@ -65,7 +65,7 @@ for l, pre in LANGS:
         i = s.find('<section class="clair clair-2 ss wrap conseils">'); assert i > 0, p
         j = s.find('<section class="clair ss wrap minyan-bh repas-prix'); assert j > i, p
     ancien = s[i:j]
-    wa = re.search(r"""["'](https://wa\.me/33781823193[^"']*)["']""", ancien) or re.search(r"""["'](https://wa\.me/33652092301[^"']*)["']""", ancien); assert wa, p
+    wa = re.search(r"""["'](https://wa\.me/33781823193[^"']*)["']""", ancien) or re.search(r"""["'](https://wa\.me/33980492626[^"']*)["']""", ancien); assert wa, p
     moms = ""
     for k, h3, txt, liens in t["mom"]:
         li = " · ".join(f'<a href="/{pre}{sl}/">{ltr(l, esc(lab(sl, l)))}</a>' for sl in liens)

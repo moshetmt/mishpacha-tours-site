@@ -8,7 +8,7 @@ PAGE = dict(
   chips=["1,850 m, Tignes-Val d'Isère, about 300 km of pistes", "About 2 h 30 to 3 h from Lyon airport", "Chef, meals, Shabbat, minyan", "Checked 8 October 2026"],
   illus="flat-ski.png",
   crumb=("../alps/", "The Alps, strictly kosher"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="text", h2="What we organise <i>in Val d'Isère</i>", html="""<ul>
 <li><b>A chalet or apartment with a private chef.</b> Our kosher team based in the Alps makes the kitchen kosher and cooks on site. Val d'Isère is a chalet resort: the chef works in the kitchen you rent, and every meal of the week is taken care of.</li>

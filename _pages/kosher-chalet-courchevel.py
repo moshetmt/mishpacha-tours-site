@@ -10,7 +10,7 @@ PAGE = dict(
   chips=["5 en-suite bedrooms, 10 to 14 guests", "Heated pools, hammam", "Private shuttle to the lifts", "On written quote"],
   illus="flat-ski.png",
   crumb=("../kosher-chalets/", "Our kosher chalets"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     # galerie : posée sous la bannière par _kit_wp.py (KIT-WP:galerie), une mosaïque de bas de page serait retirée par _sans_mosaique
     dict(type="text", h2="The chalet, <i>in short</i>", html="""<ul>

@@ -111,4 +111,4 @@ Una presencia discreta junto a su grupo, solo si usted la pide.
 [Reservar por WhatsApp](https://wa.me/33980492626?text=Hola%20Mishpacha%20Tours%2C%20leo%20%C2%AB%C2%BFEs%20seguro%20Lyon%20para%20los%20visitantes%20jud%C3%ADos%3F%C2%BB.%20Quisiera%20una%20escolta%20privada%20discreta%20en%20Lyon.%20Fechas%3A%20%2F%20N%C3%BAmero%20de%20personas%3A)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

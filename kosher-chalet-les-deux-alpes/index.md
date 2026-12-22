@@ -159,4 +159,4 @@ Tell us your dates. We send a priced proposal on WhatsApp the same day.
 - [Stopover tour, 3 hours](https://mishpachatours.com/tours/stopover/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

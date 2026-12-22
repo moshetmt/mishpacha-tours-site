@@ -28,8 +28,8 @@ for lang in ('en', 'fr', 'es', 'he'):
     mi = re.search(r'<p class="intro-fiche[^"]*">(.*?)</p>', bloc, re.S)
     intro = re.sub(r'<[^>]+>', '', mi.group(1)) if mi else INTRO[lang]
     pre = '../' if lang == 'en' else '/'
-    wa = re.search(r'href="(https://wa\.me/33652092301[^"]*)"', s)
-    href = wa.group(1) if wa else 'https://wa.me/33652092301'
+    wa = re.search(r'href="(https://wa\.me/33980492626[^"]*)"', s)
+    href = wa.group(1) if wa else 'https://wa.me/33980492626'
     hero = f'''<section class="pratique-hero"><div class="wrap">{fil}
   <div class="pratique-tete tete-photo"><div><img class="ac-wp" src="{pre}img/logo-winter-prestige.svg" alt="Winter Prestige, powered by Mishpacha Tours" width="260" height="92">{h1}<p class="intro-fiche">{intro}</p><a class="btn-noir large" href="{href}" rel="noopener"><svg><use href="#wa"/></svg>{BTN[lang]}</a></div>
   <img class="photo-hero" src="{pre}img/chalet/wp-ext-bleu.jpg" alt="{ALT[lang]}" width="1800" height="1200" fetchpriority="high"></div>

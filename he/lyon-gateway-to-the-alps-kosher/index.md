@@ -161,4 +161,4 @@ Source: https://mishpachatours.com/he/lyon-gateway-to-the-alps-kosher/ (HTML ver
 [או כתבו לנו בוואטסאפ](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CLyon%2C%20gateway%20to%20the%20Alps%E2%80%9D.%20We%20land%20in%20Lyon%20on%20our%20way%20to%20the%20Alps%20and%20would%20like%20the%20Stopover%20tour.%20Arrival%20time%3A%20%2F%20Onward%20departure%20time%3A%20%2F%20Resort%3A%20%2F%20Number%20of%20people%3A)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

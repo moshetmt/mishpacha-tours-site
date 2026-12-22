@@ -138,4 +138,4 @@ Source: https://mishpachatours.com/he/kosher-avoriaz/ (HTML version). Every page
 - [ליון, שער האלפים](https://mishpachatours.com/he/lyon-gateway-to-the-alps-kosher/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

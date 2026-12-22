@@ -103,4 +103,4 @@ Source: https://mishpachatours.com/he/kosher-pool-chalet-les-deux-alpes/ (HTML v
 [הצ'אלות הכשרות שלנו](https://mishpachatours.com/he/kosher-chalets/)[כשר בלה דז אלפ](https://mishpachatours.com/he/kosher-les-deux-alpes/)[צ'אלה קינג דייוויד, לה דז אלפ](https://mishpachatours.com/he/kosher-chalet-les-deux-alpes/)[שירותים כשרים באלפים](https://mishpachatours.com/he/kosher-services-french-alps/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

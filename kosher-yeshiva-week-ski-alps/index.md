@@ -92,4 +92,4 @@ Tell us your school's dates. We come back to you on WhatsApp with a written quot
 - [The Alps, strictly kosher](https://mishpachatours.com/alps/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

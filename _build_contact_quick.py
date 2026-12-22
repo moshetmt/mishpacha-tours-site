@@ -12,7 +12,7 @@ import re, os, html
 H = open("merci/index.html", encoding="utf-8").read()
 TUNNEL = open("plan-your-trip/index.html", encoding="utf-8").read()
 OPTIONS = re.search(r'<select id="f-indicatif"[^>]*>(.*?)</select>', TUNNEL, re.S).group(1)
-WA = "https://wa.me/33652092301?text=" + "Hello%2C%20we%20are%20planning%20a%20kosher%20holiday."
+WA = "https://wa.me/33980492626?text=" + "Hello%2C%20we%20are%20planning%20a%20kosher%20holiday."
 SVG_WA = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>'
 
 
@@ -98,7 +98,7 @@ f.addEventListener('submit',function(ev){ev.preventDefault();if(sent)return;
   ko=function(){if(fini)return;fini=true;sent=false;b.disabled=false;b.textContent=lab;
    var t='Hello, I am '+pre+'. '+(ouV?ouV+'. ':'')+(nV?nV+' guests.':'');
    err.hidden=false;err.innerHTML='';err.appendChild(document.createTextNode('Your request did not go through. Send it on WhatsApp in one tap: '));
-   var a=document.createElement('a');a.href='https://wa.me/33652092301?text='+encodeURIComponent(t);a.rel='noopener';a.textContent='Send on WhatsApp';err.appendChild(a);dl.push({event:'form_error'})};
+   var a=document.createElement('a');a.href='https://wa.me/33980492626?text='+encodeURIComponent(t);a.rel='noopener';a.textContent='Send on WhatsApp';err.appendChild(a);dl.push({event:'form_error'})};
  setTimeout(ko,20000);
  try{fetch(window.MISHPACHA_ENDPOINT,{method:'POST',body:payload}).then(function(r){return r.json()}).then(function(j){j&&j.ok?ok():ko()})['catch'](ko)}catch(x){ko()}});
 })();</script>'''
@@ -111,7 +111,7 @@ MERCI = f'''<main>
   <p class="court-sous">We answer you on WhatsApp the same day, never on Shabbat or on a Jewish holiday.</p>
   <p class="court-sous">Two minutes now help us prepare a precise priced proposal: dates, chalet, meals, minyan.</p>
   <a class="court-envoyer" id="m-plan" href="/plan-your-trip/">Complete your trip details</a>
-  <a class="court-wa" href="https://wa.me/33652092301?text=Hello%2C%20I%20just%20sent%20a%20request%20on%20the%20website." rel="noopener">{SVG_WA}<span>Write to us on WhatsApp</span></a>
+  <a class="court-wa" href="https://wa.me/33980492626?text=Hello%2C%20I%20just%20sent%20a%20request%20on%20the%20website." rel="noopener">{SVG_WA}<span>Write to us on WhatsApp</span></a>
   <p class="court-note"><a href="/">Back to the home page</a></p>
 </div></section>
 </main>'''

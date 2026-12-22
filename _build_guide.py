@@ -6,7 +6,7 @@ import re, os, html, json, glob, importlib.util, urllib.parse, urllib.request, t
 from _head import head_page, webpage, itemlist, place, ORG, sans_tel
 
 CHECKED = "7 October 2026"
-WA = "https://wa.me/33652092301?text="
+WA = "https://wa.me/33980492626?text="
 def wa(t): return WA + urllib.parse.quote(t)
 def pays(a): return a if re.search(r", (France|Switzerland|Suisse|Italy|Italia|Italie)$", a) else a + ", France"   # 19/10 : stations suisses et italiennes
 def gmaps(a): return "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(pays(a))
@@ -123,7 +123,7 @@ def build(P):
     if "carte-osm" in secs: f = f.replace("</body>", LEAFLET + "\n</body>")
     page = sans_tel(h + body + f)
     if P.get("wa"):  # pages Alpes : WhatsApp de l'operateur + option Alpes dans le formulaire (decision 08/10)
-        page = page.replace("wa.me/33652092301", "wa.me/" + P["wa"]).replace('<option value="Izieu">Izieu</option>', '<option value="Izieu">Izieu</option><option value="Alps - kosher services">Kosher services in the Alps</option>')
+        page = page.replace("wa.me/33980492626", "wa.me/" + P["wa"]).replace('<option value="Izieu">Izieu</option>', '<option value="Izieu">Izieu</option><option value="Alps - kosher services">Kosher services in the Alps</option>')
     os.makedirs(slug, exist_ok=True); open(f"{slug}/index.html", "w", encoding="utf-8").write(page); print("ok", slug)
 
 if __name__ == "__main__":

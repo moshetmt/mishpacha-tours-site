@@ -185,4 +185,4 @@ Lyon airport is about two hours from the resorts. Stop on the way: the only tour
 [Or message us on WhatsApp](https://wa.me/33980492626?text=Hello%20Mishpacha%20Tours%2C%20I%20am%20reading%20%E2%80%9CKosher%20Holidays%20in%20the%20Alps%20and%20Lyon%E2%80%9D.%20We%20are%20planning%20a%20kosher%20holiday.%20Dates%3A%20%2F%20Adults%3A%20%2F%20Children%3A%20%2F%20Resort%3A)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

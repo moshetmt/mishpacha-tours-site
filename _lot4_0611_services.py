@@ -91,7 +91,7 @@ def page(l, pre, slug, t):
     s = sub1(r"<h1>.*?</h1>", f'<h1>{ltr(l, esc(t["h1"]))}<br><i>{ltr(l, esc(t["h1_i"]))}</i></h1>', s)
     voy = U.quote(t["voyage"]); wa = U.quote(t["wa"], safe="")
     s = s.replace("?i=e&amp;voyage=Pesach%20in%20the%20Alps", f"?i=a&amp;voyage={voy}")
-    s = re.sub(r'(href="https://wa\.me/33652092301\?text=)[^"]*"', lambda m: m.group(1) + wa + '"', s)
+    s = re.sub(r'(href="https://wa\.me/33980492626\?text=)[^"]*"', lambda m: m.group(1) + wa + '"', s)
     s = s.replace('<input type="hidden" name="i" value="e">', '<input type="hidden" name="i" value="a">')
     s = s.replace('<input type="hidden" name="voyage" value="Pesach in the Alps">', f'<input type="hidden" name="voyage" value="{esc(t["voyage"])}">')
     # fil d'Ariane et phrase sous la bannière

@@ -314,8 +314,8 @@ def wa_fix(s, olds, l, new_phrase):
         for o, n in olds:
             txt = txt.replace(o, n)
         txt = txt.replace(OLD_PHRASE[l], new_phrase)
-        return "https://wa.me/33652092301?text=" + U.quote(txt, safe="")
-    return re.sub(r'https://wa\.me/33652092301\?text=[^"\']+', one, s)
+        return "https://wa.me/33980492626?text=" + U.quote(txt, safe="")
+    return re.sub(r'https://wa\.me/33980492626\?text=[^"\']+', one, s)
 
 
 def build(slug, l, d, hero):

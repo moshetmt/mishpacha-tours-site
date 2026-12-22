@@ -113,7 +113,7 @@ T = {
 CARTES = {'kosher-les-deux-alpes': ('chalet/wp-allee.jpg', 'chalet/wp-table-fete.jpg', 'chalet/wp-soleil.jpg'),
           'kosher-chalet-les-deux-alpes': ('chalet/wp-allee.jpg', 'chalet/wp-table-fete.jpg', 'chalet/wp-pistes-balcon.jpg')}
 
-JS = '''<script>document.querySelectorAll('.lead-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t='Hello, we are planning: '+f.voyage.value+'.';f.querySelectorAll('label').forEach(function(l){t+=' '+l.querySelector('span').textContent+': '+(l.querySelector('input').value||'/')+' /'});window.open('https://wa.me/33652092301?text='+encodeURIComponent(t),'_blank','noopener')})});</script>'''
+JS = '''<script>document.querySelectorAll('.lead-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t='Hello, we are planning: '+f.voyage.value+'.';f.querySelectorAll('label').forEach(function(l){t+=' '+l.querySelector('span').textContent+': '+(l.querySelector('input').value||'/')+' /'});window.open('https://wa.me/33980492626?text='+encodeURIComponent(t),'_blank','noopener')})});</script>'''
 
 
 def sect(s, debut):
@@ -167,8 +167,8 @@ def traiter(slug, lang):
     h1 = re.search(r'<h1>(.*?)</h1>', ancien, re.S).group(1)
     pi = re.search(r'<p class="intro-fiche[^"]*">(.*?)</p>', ancien, re.S)
     intro = pi.group(1) if pi else ''
-    wa = re.search(r'href="(https://wa\.me/33652092301[^"]*)"', ancien)
-    href = wa.group(1) if wa else 'https://wa.me/33652092301'
+    wa = re.search(r'href="(https://wa\.me/33980492626[^"]*)"', ancien)
+    href = wa.group(1) if wa else 'https://wa.me/33980492626'
     chips = re.findall(r'<li>(?:<svg class="dk[^>]*>.*?</svg>|<img class="dk[^>]*>)*(.*?)</li>', (re.search(r'<ul class="chips[^"]*">(.*?)</ul>', ancien, re.S) or [None, ''])[1], re.S)
     chips = [c for c in chips if not re.search(r'\d{4}\s*$|Checked|Vérifi|Verific|נבדק', c)]
     phrase, reste = premiere_phrase(intro)

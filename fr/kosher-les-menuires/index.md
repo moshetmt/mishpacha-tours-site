@@ -168,4 +168,4 @@ Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le j
 - [L’été dans les Alpes pour les familles juives](https://mishpachatours.com/fr/summer-in-the-alps-jewish-families/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

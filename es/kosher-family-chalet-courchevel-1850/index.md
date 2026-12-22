@@ -102,4 +102,4 @@ Díganos sus fechas. Enviamos una propuesta con precio por WhatsApp el mismo dí
 [Nuestros chalets kosher](https://mishpachatours.com/es/kosher-chalets/)[Kosher en Courchevel](https://mishpachatours.com/es/kosher-courchevel/)[Chalet Mont d'Or, Courchevel 1850](https://mishpachatours.com/es/kosher-chalet-courchevel-1850/)[Servicios kosher en los Alpes](https://mishpachatours.com/es/kosher-services-french-alps/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

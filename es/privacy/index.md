@@ -47,4 +47,4 @@ Cookies solo con su consentimiento. Antes de que pulse «Aceptar», el sitio no 
 - [Créditos fotográficos](https://mishpachatours.com/es/credits/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

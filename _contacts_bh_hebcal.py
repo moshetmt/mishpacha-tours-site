@@ -15,7 +15,7 @@ LANGS = ("fr", "es", "he")
 WA_BH = "33781823193"
 
 # ---------------------------------------------------------------- 1. numeros
-NUM = r"\+33 6 52 09 23 01"
+NUM = r"\+33 9 80 49 26 26"
 OUVRIR = {"en": "Open the chat", "fr": "Ouvrir la conversation", "es": "Abrir el chat", "he": "פתחו שיחה"}
 N3 = r"0[1-9](?: \d\d){4}"  # numeros francais de tiers (restaurants, delegues, Beth Din, memoriaux)
 
