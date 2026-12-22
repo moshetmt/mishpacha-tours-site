@@ -46,7 +46,7 @@ Comidas: por persona y por día. Son precios de partida, según la estación y l
 
 - Entrega cada dos días, cualquier estación de Francia**de 180 a 360 €**
 - Kasherización de la cocina del chalé que alquila**Bajo pedido**
-- Chef privado kosher en su chalé, por día**desde 1.568 €**
+- Chef privado kosher en su chalé, por día**Bajo pedido**
 
 ### Un chalé *para la semana*
 
@@ -134,7 +134,7 @@ Cuanto antes, y antes de las vacaciones escolares. Un chef para una semana se re
 
 ¿Cuánto cuesta?
 
-Las comidas a domicilio parten de 28 € por persona y día para la cena y de 78 € para la pensión completa, más la entrega; las comidas de Shabat cuestan de 30 a 45 €. Un chef privado parte de 1.568 € por día y un chalé de 9.500 € por semana. Recibe un presupuesto por escrito antes de comprometerse.
+Las comidas a domicilio parten de 28 € por persona y día para la cena y de 78 € para la pensión completa, más la entrega; las comidas de Shabat cuestan de 30 a 45 €. Un chef privado tiene precio a consultar y un chalé de 9.500 € por semana. Recibe un presupuesto por escrito antes de comprometerse.
 
 ## Su semana kosher en los Alpes, *organizada*.
 

@@ -46,7 +46,7 @@ Repas : par personne et par jour. Ce sont des prix de départ, selon la station 
 
 - Livraison tous les deux jours, toute station française**180 à 360 €**
 - Cachérisation de la cuisine du chalet que vous louez**Sur demande**
-- Chef privé casher dans votre chalet, par jour**à partir de 1 568 €**
+- Chef privé casher dans votre chalet, par jour**Sur demande**
 
 ### Un chalet *pour la semaine*
 
@@ -134,7 +134,7 @@ Le plus tôt possible, et avant les vacances scolaires. Un chef pour une semaine
 
 Combien cela coûte-t-il ?
 
-Les repas livrés partent de 28 € par personne et par jour pour le soir seul et de 78 € pour la formule complète, plus la livraison ; les repas de Chabbat coûtent de 30 à 45 €. Un chef privé part de 1 568 € par jour, un chalet de 9 500 € la semaine. Vous recevez un devis écrit avant de vous engager.
+Les repas livrés partent de 28 € par personne et par jour pour le soir seul et de 78 € pour la formule complète, plus la livraison ; les repas de Chabbat coûtent de 30 à 45 €. Un chef privé se chiffre sur demande, un chalet de 9 500 € la semaine. Vous recevez un devis écrit avant de vous engager.
 
 ## Votre semaine casher dans les Alpes, *organisée*.
 

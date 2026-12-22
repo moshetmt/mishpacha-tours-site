@@ -59,3 +59,4 @@ Tout ce qui n'est pas ici ne s'écrit pas. Une information manquante devient une
 - ES : « kosher », « Shabat », « kasherizada », « jalot », « séder / sedarim », « Jalav Yisrael ».
 - HE : `כשר`, `שומר שבת`, `צ'אלה` (féminin : `צ'אלה כשרה`), `שף פרטי`, `מניין`, `ספר תורה`, `ארוחות במשלוח`, `חופשת סקי כשרה`, `אתר סקי`, `בוואטסאפ`, `חלב ישראל` ; `כשר למהדרין` (règle du 06/11) ; jamais `ישראל` (pays), `בלעדי`, `היחיד`. Stations : Val Thorens `ואל טורנס`, Les Menuires `לה מנואר`, Courchevel `קורשבל`, Megève `מג'ב`, Alpe d'Huez `אלפ ד'ואז`, Les Deux Alpes `לה דז אלפ`, Grenoble `גרנובל`, Chamonix `שמוני`, Mont Blanc `מון בלאן`, Alpes `האלפים`, Saint-Tropez `סן טרופה`, Annecy `אנסי`. Impératif pluriel sur les boutons (`כתבו לנו`). Chiffres et noms latins en caractères latins.
 - Prix : toujours « à partir de » quand c'est un prix de départ, toujours en €, jamais un prix absent de ce fichier.
+22/12 : Prix du chef retiré, sur demande (décision de Moshé du 21/12).

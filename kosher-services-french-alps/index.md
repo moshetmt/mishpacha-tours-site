@@ -46,7 +46,7 @@ Meals: per person, per day. Starting prices, which depend on the resort and the 
 
 - Delivery every two days, any resort in France**€180 to €360**
 - Kashering the kitchen of the chalet you rent**On request**
-- Private kosher chef in your chalet, per day**from €1,568**
+- Private kosher chef in your chalet, per day**On request**
 
 ### A chalet *for the week*
 
@@ -134,7 +134,7 @@ As early as you can, and before the school holidays. A chef for a week is booked
 
 What does it cost?
 
-Delivered meals start at €28 per person per day for dinner only and €78 for full board, plus delivery; Shabbat meals cost €30 to €45. A private chef starts at €1,568 per day, a chalet at €9,500 per week. You receive a written quote before you commit to anything.
+Delivered meals start at €28 per person per day for dinner only and €78 for full board, plus delivery; Shabbat meals cost €30 to €45. A private chef is priced on request, a chalet at €9,500 per week. You receive a written quote before you commit to anything.
 
 ## Your kosher week in the Alps, *organised*.
 
