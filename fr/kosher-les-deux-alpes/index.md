@@ -184,4 +184,4 @@ Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le j
 - [Lyon est-elle sûre pour les visiteurs juifs ?](https://mishpachatours.com/fr/is-lyon-safe-for-jewish-visitors/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

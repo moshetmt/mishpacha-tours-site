@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Lot 1 du 16/11/2026 (plan : clients/mishpacha-tours/06-reports/2026-11-16-etude-site-plan-reparation.md, lot 1 ligne 10 et lot 3).
 
-A. Message WhatsApp par page. Réécrit le paramètre text= de TOUS les liens https://wa.me/33652092301 (HTML, index.md, gabarit
+A. Message WhatsApp par page. Réécrit le paramètre text= de TOUS les liens https://wa.me/33980492626 (HTML, index.md, gabarit
    JavaScript du « chercheur », replis des formulaires) : le message nomme le site, la page lue (nom tiré du title) et le sujet,
    dans la langue de la page. Les liens vers 33781823193 (Beth Habad de Grenoble) et le numéro ne changent jamais.
    Règle : un lien dont le sujet est plus précis que la page (data-offre, tours de /jewish-lyon-tours/, message propre de la page)
@@ -18,7 +18,7 @@ import io, os, re, sys, glob, html, collections
 from urllib.parse import quote, unquote
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-PH, BH = "33652092301", "33781823193"
+PH, BH = "33980492626", "33781823193"
 WA = "https://wa.me/" + PH
 DRY = "--dry" in sys.argv
 PRIVEES = {"espace", "maquette-chalet-lv"}          # outils privés, hors périmètre

@@ -103,4 +103,4 @@ Source: https://mishpachatours.com/he/kosher-chalet-saint-gervais/ (HTML version
 [הצ'אלות הכשרות שלנו](https://mishpachatours.com/he/kosher-chalets/)[כשר בשמוני](https://mishpachatours.com/he/kosher-chamonix/)[צ'אלה לו בלאן, ליד מג'ב](https://mishpachatours.com/he/kosher-chalet-megeve/)[שירותים כשרים באלפים](https://mishpachatours.com/he/kosher-services-french-alps/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

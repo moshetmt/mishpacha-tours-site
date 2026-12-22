@@ -10,7 +10,7 @@ PAGE = dict(
   chips=["Les Deux Alpes and Courchevel", "Private chef or delivered meals", "Shabbat and minyan in the chalet", "Availability confirmed for your dates"],
   illus="flat-ski.png",
   crumb=("../alps/", "The Alps, strictly kosher"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="beige", h2="What every chalet stay <i>includes</i>", html="""<ul>
 <li><b>A kosher kitchen.</b> Our team koshers the kitchen before you arrive. Everything served is Chalav Yisrael.</li>

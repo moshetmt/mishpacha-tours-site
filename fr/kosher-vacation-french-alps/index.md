@@ -113,4 +113,4 @@ Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le j
 - [Vols vers Lyon et route vers les stations](https://mishpachatours.com/fr/flights-to-lyon/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

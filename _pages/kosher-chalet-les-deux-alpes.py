@@ -8,7 +8,7 @@ PAGE = dict(
   chips=["300 m², 6 bedrooms, 16 beds", "2 minutes from the slopes", "Chef, Shabbat, holidays", "On written quote"],
   illus="flat-ski.png",
   crumb=("../alps/", "The Alps, strictly kosher"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="text", h2="The chalet, <i>in short</i>", html="""<ul>
 <li><b>Surface.</b> 300 m².</li>

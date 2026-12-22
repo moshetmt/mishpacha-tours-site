@@ -13,9 +13,9 @@ BASE = "https://mishpachatours.com"
 # 1. JSON-LD Organization
 OLD_TYPE = '"@type": "TravelAgency", "@id": "https://mishpachatours.com/#organization"'
 NEW_TYPE = '"@type": ["TravelAgency", "Organization"], "@id": "https://mishpachatours.com/#organization"'
-OLD_TEL = '"telephone": "+33652092301",'
-CONTACT = ('"telephone": "+33652092301", "contactPoint": [{"@type": "ContactPoint", "contactType": "customer service", '
-           '"telephone": "+33652092301", "email": "contact@mishpachatours.com", "availableLanguage": ["en", "fr", "he", "es"], '
+OLD_TEL = '"telephone": "+33980492626",'
+CONTACT = ('"telephone": "+33980492626", "contactPoint": [{"@type": "ContactPoint", "contactType": "customer service", '
+           '"telephone": "+33980492626", "email": "contact@mishpachatours.com", "availableLanguage": ["en", "fr", "he", "es"], '
            '"contactOption": "TollFree"}],')
 for p in ["index.html", "fr/index.html", "es/index.html", "he/index.html"]:
     h = open(p, encoding="utf-8").read()
@@ -35,12 +35,12 @@ m = m.replace("<a href=\"./\">Home</a> / Thank you", "<a href=\"./\">Home</a> / 
 m = re.sub(r"<h1>.*?</h1>", "<h1>Page not found, <i>let us point you the right way</i></h1>", m, flags=re.S)
 m = re.sub(r'<p class="intro-fiche">We reply within.*?</p>', '<p class="intro-fiche">This address does not exist or has moved. The home page lists every tour, chalet and guide; the sitemap and llms.txt list every page.</p>', m, flags=re.S)
 m = re.sub(r'<p style="margin-top:40px">.*?</p>', '<p style="margin-top:40px"><a class="btn-noir large" href="./">Back to the home page</a></p>', m, flags=re.S)
-m = m.replace('<a href="./">Back to the tours</a>', '<a href="./sitemap.xml">Sitemap</a> · <a href="./llms.txt">llms.txt</a> · <a href="https://wa.me/33652092301" rel="noopener">WhatsApp</a>')
+m = m.replace('<a href="./">Back to the tours</a>', '<a href="./sitemap.xml">Sitemap</a> · <a href="./llms.txt">llms.txt</a> · <a href="https://wa.me/33980492626" rel="noopener">WhatsApp</a>')
 open("404.html", "w", encoding="utf-8").write(m); print("404.html")
 open("404.md", "w", encoding="utf-8").write(
     "# Page not found (404)\n\nThis address does not exist on mishpachatours.com, or the page has moved.\n\n"
     f"- Home: {BASE}/\n- Every page, one line each: {BASE}/llms.txt\n- Sitemap: {BASE}/sitemap.xml\n"
-    f"- Contact: WhatsApp +33 6 52 09 23 01, contact@mishpachatours.com\n"); print("404.md")
+    f"- Contact: WhatsApp +33 9 80 49 26 26, contact@mishpachatours.com\n"); print("404.md")
 
 # 3. index.md par page
 def meta(h, name):
@@ -60,7 +60,7 @@ for p in sorted(glob.glob("**/index.html", recursive=True)):
     text = re.sub(r"\]\((?!https?:|mailto:|tel:|#)([^)\s]*)\)", lambda mm: "](" + __import__("urllib.parse").parse.urljoin(url, mm.group(1)) + ")", text)  # 02/11 : lien relatif résolu depuis la page (../ en FR/ES/HE restait en EN)
     if not re.search(r"^# ", text, re.M): text = f"# {title}\n\n" + text
     out = (f"> {meta(h, 'description')}\n\nSource: {url} (HTML version). Every page of the site, one line each: {BASE}/llms.txt\n\n"
-           f"{text}\n\n---\nMishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.\n")
+           f"{text}\n\n---\nMishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.\n")
     open(os.path.join(os.path.dirname(p), "index.md"), "w", encoding="utf-8").write(out); n += 1
 print(n, "index.md")
 

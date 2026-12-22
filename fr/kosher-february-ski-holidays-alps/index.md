@@ -94,4 +94,4 @@ Donnez-nous vos dates. Nous revenons vers vous par WhatsApp avec un devis écrit
 - [Les Alpes, strictement casher](https://mishpachatours.com/fr/alps/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

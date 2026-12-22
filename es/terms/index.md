@@ -46,4 +46,4 @@ Se aplica la ley francesa. Cualquier litigio se somete primero a una solución a
 - [Contacto](https://mishpachatours.com/es/contact/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

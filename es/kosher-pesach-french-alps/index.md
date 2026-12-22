@@ -83,4 +83,4 @@ Díganos sus fechas. Le respondemos con la disponibilidad y un presupuesto.
 - [Los Alpes, estrictamente kosher](https://mishpachatours.com/es/alps/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

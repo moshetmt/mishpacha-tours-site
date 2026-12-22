@@ -140,4 +140,4 @@ Une présence discrète auprès de votre groupe, seulement si vous la demandez.
 [Voir le détail](https://mishpachatours.com/fr/is-lyon-safe-for-jewish-visitors/)[Réserver sur WhatsApp](https://wa.me/33980492626?text=Bonjour%20Mishpacha%20Tours%2C%20je%20lis%20%C2%AB%20Maison%20d%E2%80%99Izieu%20%C2%BB.%20Je%20souhaite%20une%20escorte%20priv%C3%A9e%20discr%C3%A8te%20%C3%A0%20Lyon.%20Dates%20%3A%20%2F%20Nombre%20de%20personnes%20%3A)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

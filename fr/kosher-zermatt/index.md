@@ -161,4 +161,4 @@ Donnez-nous vos dates. Nous envoyons une proposition chiffrée sur WhatsApp le j
 - [Casher à Cervinia, de l’autre côté du Cervin](https://mishpachatours.com/fr/kosher-cervinia/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

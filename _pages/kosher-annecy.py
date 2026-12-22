@@ -8,7 +8,7 @@ PAGE = dict(
   chips=["Lake Annecy, about 447 m", "About 45 min from Geneva, about 1 h 15 from Lyon airport", "La Clusaz and Le Grand-Bornand 30 to 40 min away", "Checked 8 October 2026"],
   illus="flat-ski.png",
   crumb=("../alps/", "The Alps, strictly kosher"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="text", h2="What we organise <i>in Annecy</i>", html="""<ul>
 <li><b>A villa, chalet or apartment with a private chef.</b> Our kosher team based in the Alps makes the kitchen kosher and cooks on site. Every meal of the stay is covered, by the lake in summer or after a day on the slopes in winter.</li>

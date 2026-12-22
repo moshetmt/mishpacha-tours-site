@@ -145,9 +145,9 @@ def transforme(src, slug):
     action = form["action"]
     hid = {i["name"]: i.get("value", "") for i in form.select("input[type=hidden]")}
     wa = None
-    for a in hero.select("a[href*='wa.me/33652092301']"):
+    for a in hero.select("a[href*='wa.me/33980492626']"):
         wa = a["href"]; break
-    if not wa: wa = d.select_one(".cta-etapes a[href*='wa.me/33652092301']")["href"]
+    if not wa: wa = d.select_one(".cta-etapes a[href*='wa.me/33980492626']")["href"]
     hb = hero.select_one("a.btn-hero")
     plan = hb["href"] if hb and "plan-your-trip" in hb["href"] else action + ("?" + urlencode(hid) if hid else "")
     plan = plan.replace("&amp;", "&").replace("&", "&amp;")

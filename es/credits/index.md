@@ -99,4 +99,4 @@ Licencias leídas en Wikimedia Commons en el momento de la descarga (agosto y oc
 - [Condiciones de reserva](https://mishpachatours.com/es/terms/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

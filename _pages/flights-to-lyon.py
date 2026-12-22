@@ -9,7 +9,7 @@ PAGE = dict(
   chips=["Direct flights from Tel Aviv: El Al, Transavia", "Val Thorens 2 h 30, Courchevel 2 h 10", "Kosher shops in Lyon, not at the airport", "Checked 8 October 2026"],
   illus="flat-stopover.png",
   crumb=("../alps/", "The Alps, strictly kosher"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="text", h2="Direct flights <i>to Lyon</i>", html="""<ul>
 <li><b>From Tel Aviv.</b> El Al and Transavia France fly non-stop to Lyon; route listings give El Al on Tuesdays, Thursdays and Sundays in season, and one to two flights a week in total depending on the month. Flight time about 4 h 30 to 5 h. Check the airlines' schedules for your dates: frequencies change by season.</li>

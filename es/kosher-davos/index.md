@@ -151,4 +151,4 @@ Díganos sus fechas. Enviamos una propuesta con precio por WhatsApp el mismo dí
 - [Kosher en Gstaad](https://mishpachatours.com/es/kosher-gstaad/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

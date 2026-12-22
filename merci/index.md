@@ -13,4 +13,4 @@ We reply within one business day, and never on Shabbat or on a Jewish holiday. I
 [Back to the tours](https://mishpachatours.com/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

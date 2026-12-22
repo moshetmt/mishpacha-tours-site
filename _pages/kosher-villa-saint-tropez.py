@@ -12,7 +12,7 @@ PAGE = dict(
   chips=["5 bedrooms, 12 guests", "Private sand beach, boat garage", "Heated pool, jacuzzi", "On written quote"],
   illus="flat-stopover.png",
   crumb=("../summer-in-the-alps-jewish-families/", "Summer"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     # galerie : posée sous la bannière par _kit_wp.py (KIT-WP:galerie)
     dict(type="text", h2="The villa, <i>in short</i>", html="""<ul>

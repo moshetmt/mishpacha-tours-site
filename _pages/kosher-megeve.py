@@ -8,7 +8,7 @@ PAGE = dict(
   chips=["About 1,050 m, Évasion Mont-Blanc, 445 km of pistes", "About 2 h 10 from Lyon, about 1 h 15 from Geneva", "Chef, meals, Shabbat, minyan", "Checked 8 October 2026"],
   illus="flat-ski.png",
   crumb=("../alps/", "The Alps, strictly kosher"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="text", h2="What we organise <i>in Megève</i>", html="""<ul>
 <li><b>A chalet or apartment with a private chef.</b> The team makes the kitchen kosher, the chef cooks on site, every meal of the week is covered. You ski, you come back to a set table.</li>

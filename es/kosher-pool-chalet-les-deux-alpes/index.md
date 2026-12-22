@@ -103,4 +103,4 @@ Díganos sus fechas. Enviamos una propuesta con precio por WhatsApp el mismo dí
 [Nuestros chalets kosher](https://mishpachatours.com/es/kosher-chalets/)[Kosher en Les Deux Alpes](https://mishpachatours.com/es/kosher-les-deux-alpes/)[Chalet King David, Les Deux Alpes](https://mishpachatours.com/es/kosher-chalet-les-deux-alpes/)[Servicios kosher en los Alpes](https://mishpachatours.com/es/kosher-services-french-alps/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

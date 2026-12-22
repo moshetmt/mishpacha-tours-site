@@ -93,4 +93,4 @@ Tell us where you start and where you go. We send a quote the same day.
 - [Plan your trip](https://mishpachatours.com/plan-your-trip/?i=c)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

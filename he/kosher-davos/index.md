@@ -151,4 +151,4 @@ Source: https://mishpachatours.com/he/kosher-davos/ (HTML version). Every page o
 - [כשר בגשטאד](https://mishpachatours.com/he/kosher-gstaad/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

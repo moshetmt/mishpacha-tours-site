@@ -157,4 +157,4 @@ Source: https://mishpachatours.com/he/kosher-cervinia/ (HTML version). Every pag
 - [כשר בקורמאיור](https://mishpachatours.com/he/kosher-courmayeur/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

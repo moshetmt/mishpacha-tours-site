@@ -472,7 +472,7 @@ def index_md(p):
     if not re.search(r"^# ", text, re.M):
         text = f"# {title}\n\n" + text
     out = (f"> {desc}\n\nSource: {url} (HTML version). Every page of the site, one line each: {BASE}/llms.txt\n\n"
-           f"{text}\n\n---\nMishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.\n")
+           f"{text}\n\n---\nMishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.\n")
     open(p.parent / "index.md", "w", encoding="utf-8").write(out)
 
 

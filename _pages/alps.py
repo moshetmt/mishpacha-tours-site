@@ -8,7 +8,7 @@ PAGE = dict(
   chips=["Chef, meals, Shabbat, minyan in your resort", "Val Thorens, Courchevel, Megève, Alpe d'Huez, Les Deux Alpes", "Winter and summer", "Checked 8 October 2026"],
   illus="flat-ski.png",
   crumb=("../jewish-lyon-guide/", "Jewish Lyon guide"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="text", h2="Everything kosher, <i>one request</i>", html="""<ul>
 <li><b>A chalet with a private chef.</b> The team makes the kitchen kosher, the chef cooks on site, every meal of the week is taken care of. You ski, you come back to a set table.</li>

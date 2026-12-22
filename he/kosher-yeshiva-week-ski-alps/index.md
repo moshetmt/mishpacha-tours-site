@@ -92,4 +92,4 @@ Source: https://mishpachatours.com/he/kosher-yeshiva-week-ski-alps/ (HTML versio
 - [האלפים, כשרים לחלוטין](https://mishpachatours.com/he/alps/)
 
 ---
-Mishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.
+Mishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.

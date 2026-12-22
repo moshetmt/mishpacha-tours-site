@@ -10,7 +10,7 @@ PAGE = dict(
   chips=["Austria, North America, and beyond", "A private chef who travels with you", "Shabbat, holidays, minyan on request", "Checked 30 October 2026"],
   illus="flat-ski.png",
   crumb=("../alps/", "The Alps, strictly kosher"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="text", h2="What we organise <i>anywhere</i>", html="""<ul>
 <li><b>A private kosher chef who travels with you.</b> Our team based in the Alps sends a chef to your chalet or apartment, makes the kitchen kosher and cooks every meal of the week on site. The kosher shopping travels with the chef or is bought from the nearest Jewish community.</li>

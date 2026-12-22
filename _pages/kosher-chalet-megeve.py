@@ -11,7 +11,7 @@ PAGE = dict(
   chips=["10 twin bedrooms + 2 attic rooms", "Adjoining apartment", "Sauna, jacuzzi, Mont Blanc", "On written quote"],
   illus="flat-ski.png",
   crumb=("../kosher-chalets/", "Our kosher chalets"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     # galerie : posée juste avant le pied par _kit_wp.py (KIT-WP:galerie), jamais sous la bannière (Moshé 19/10)
     dict(type="text", h2="The chalet, <i>in short</i>", html="""<ul>

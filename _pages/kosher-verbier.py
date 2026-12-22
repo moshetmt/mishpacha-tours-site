@@ -10,7 +10,7 @@ PAGE = dict(
   chips=["About 1,500 m, Mont Fort 3,330 m", "About 1 h 50 from Geneva airport, 3 h 40 from Lyon", "Winter and summer", "Checked 30 October 2026"],
   illus="flat-ski.png",
   crumb=("../alps/", "The Alps, strictly kosher"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="text", h2="What we organise <i>in Verbier</i>", html="""<ul>
 <li><b>A chalet or apartment with a private chef.</b> Our kosher team based in the Alps makes the kitchen kosher and the chef cooks on site, every meal of the week. In winter you come back from the 4 Vallées to a set table; in summer, from the bike trails or a concert of the festival.</li>

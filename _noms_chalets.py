@@ -250,7 +250,7 @@ def index_md(p):
     if not re.search(r"^# ", text, re.M): text = f"# {title}\n\n" + text
     dm = re.search(r'<meta name="description" content="([^"]*)"', h)
     out = (f"> {dm.group(1) if dm else ''}\n\nSource: {url} (HTML version). Every page of the site, one line each: {BASE}/llms.txt\n\n"
-           f"{text}\n\n---\nMishpacha Tours · WhatsApp +33 6 52 09 23 01 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.\n")
+           f"{text}\n\n---\nMishpacha Tours · WhatsApp +33 9 80 49 26 26 · contact@mishpachatours.com · never on Shabbat or Jewish holidays.\n")
     pm = os.path.join(os.path.dirname(p), "index.md")
     if not os.path.exists(pm) or rd(pm) != out: open(pm, "w", encoding="utf-8").write(out); return 1
     return 0

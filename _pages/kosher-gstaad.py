@@ -9,7 +9,7 @@ PAGE = dict(
   chips=["About 1,050 m, Glacier 3000 at 3,000 m", "About 2 h from Geneva airport, 3 h 45 from Lyon", "Winter and summer", "Checked 30 October 2026"],
   illus="flat-ski.png",
   crumb=("../alps/", "The Alps, strictly kosher"),
-  wa="33652092301",
+  wa="33980492626",
   sections=[
     dict(type="text", h2="What we organise <i>in Gstaad</i>", html="""<ul>
 <li><b>A chalet or apartment with a private chef.</b> Our kosher team based in the Alps makes the kitchen kosher and the chef cooks on site, every meal of the week. In winter you come back from the Eggli or the Wispile to a set table; in summer, from the trails or a concert of the Menuhin Festival.</li>
