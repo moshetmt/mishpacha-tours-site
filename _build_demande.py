@@ -192,13 +192,13 @@ def tt(s, lang):
 PRIX_N = {"chalet": 9500, "chef": 1568, "soir": 28, "livraison": 180, "shabbat": 115, "shab_min": 30, "shab_max": 45, "lyon": 290}   # shabbat = 45 + 40 + 30 (vendredi, samedi, seouda)
 # vignettes : {a} (et {b}) = montants, remplaces par le JS quand la grille repond ; « lyon » n'est pas dans la grille de Mendel (visites de la guide)
 PRIX_TPL = {
-    "en": {"chalet": "from €{a} / week", "chef": "from €{a} / day", "soir": "from €{a} / person / day", "shabbat": "€{a} to €{b} / person / meal",
+    "en": {"chalet": "from €{a} / week", "chef": "Price on request", "soir": "from €{a} / person / day", "shabbat": "€{a} to €{b} / person / meal",
            "lyon": "€290 / group of 1 to 4", "demande": "On request", "from": "from €{a}"},
-    "fr": {"chalet": "à partir de {a} € / semaine", "chef": "à partir de {a} € / jour", "soir": "à partir de {a} € / pers. / jour", "shabbat": "{a} à {b} € / pers. / repas",
+    "fr": {"chalet": "à partir de {a} € / semaine", "chef": "Prix sur demande", "soir": "à partir de {a} € / pers. / jour", "shabbat": "{a} à {b} € / pers. / repas",
            "lyon": "290 € / groupe de 1 à 4", "demande": "Sur demande", "from": "dès {a} €"},
-    "es": {"chalet": "desde {a} € / semana", "chef": "desde {a} € / día", "soir": "desde {a} € / pers. / día", "shabbat": "{a} a {b} € / pers. / comida",
+    "es": {"chalet": "desde {a} € / semana", "chef": "Precio a consultar", "soir": "desde {a} € / pers. / día", "shabbat": "{a} a {b} € / pers. / comida",
            "lyon": "290 € / grupo de 1 a 4", "demande": "A consultar", "from": "desde {a} €"},
-    "he": {"chalet": 'החל מ־<bdi dir="ltr">{a} €</bdi> / שבוע', "chef": 'החל מ־<bdi dir="ltr">{a} €</bdi> / יום', "soir": 'החל מ־<bdi dir="ltr">{a} €</bdi> / אדם / יום',
+    "he": {"chalet": 'החל מ־<bdi dir="ltr">{a} €</bdi> / שבוע', "chef": "מחיר לפי בקשה", "soir": 'החל מ־<bdi dir="ltr">{a} €</bdi> / אדם / יום',
            "shabbat": '<bdi dir="ltr">{a}–{b} €</bdi> / אדם / ארוחה', "lyon": '<bdi dir="ltr">290 €</bdi> / קבוצה של 1 עד 4', "demande": "לפי בקשה", "from": "החל מ־<bdi dir=\"ltr\">{a} €</bdi>"},
 }
 PRIX_AB = {"chalet": ("chalet", None), "chef": ("chef", None), "soir": ("soir", None), "shabbat": ("shab_min", "shab_max")}

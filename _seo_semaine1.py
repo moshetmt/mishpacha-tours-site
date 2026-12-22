@@ -6,7 +6,7 @@ des pages touchées (python _seo_semaine1.py depuis site-v5/, puis python _agent
    mercredi 21/04/2027 au soir, fête du jeudi 22 au jeudi 29/04/2027, 8 jours en diaspora) ; « Pesach programme » et « Passover
    programme » dans le corps EN. Aucune période de séjour, aucun inclus, aucun Offer, aucun prix de Pessah (NO-GO du comité).
 2. Prix « à partir de » (grille de Mendel des 28-29/10, décision de Moshé du 30/10, basse saison, sans hausse) : bloc des prix de la
-   page services (repas 78 et 28 €, seouda 30 €, livraison 180 à 360 €, cachérisation 680 €, chef 1 568 €/jour, chalets), FAQ prix
+   page services (repas 78 et 28 €, seouda 30 €, livraison 180 à 360 €, cachérisation 680 €, chef sur demande (22/12), chalets), FAQ prix
    des 5 pages chalet, cartes chalet de tout le site, FAQ du hub des chalets. Offers « minPrice » dans le JSON-LD Service des chalets.
 3. Titles FR : /fr/rue-juiverie-lyon/ et /fr/mikveh-lyon/ (graphies « mikvé » et « mikve »).
 4. JSON-LD de l'entité sur /about/ : sameAs vers la fiche Google (déjà sur l'accueil).
@@ -177,10 +177,10 @@ LIGNES = {
         "סעודה שלישית": (B("30 €"), False), "משלוח כל יומיים, לכל אתר סקי בצרפת": (B("180–360 €"), True),
         "הכשרת המטבח בצ'אלה ששכרתם": ("לפי בקשה", True)},
 }
-CHEF = {"": ("Private kosher chef in your chalet, per day", "from €1,568"),
-        "fr": ("Chef privé casher dans votre chalet, par jour", "à partir de 1 568 €"),
-        "es": ("Chef privado kosher en su chalé, por día", "desde 1.568 €"),
-        "he": ("שף פרטי כשר בצ'אלה שלכם, ליום", "החל מ־" + B("1,568 €"))}
+CHEF = {"": ("Private kosher chef in your chalet, per day", "On request"),
+        "fr": ("Chef privé casher dans votre chalet, par jour", "Sur demande"),
+        "es": ("Chef privado kosher en su chalé, por día", "Bajo pedido"),
+        "he": ("שף פרטי כשר בצ'אלה שלכם, ליום", "לפי בקשה")}
 H2 = {"": ("Delivered meals: <i>the prices</i>", "The prices: <i>meals, chef and chalets</i>"),
       "fr": ("Repas livrés : <i>les prix</i>", "Les prix : <i>repas, chef et chalets</i>"),
       "es": ("Comidas a domicilio: <i>los precios</i>", "Los precios: <i>comidas, chef y chalés</i>"),
@@ -218,26 +218,26 @@ def ligne_val(bloc, label, val, sans_tpl, p):
 SERV_FAQ = {
  "": [("from €180 to €350 per delivery", "from €180 to €360 per delivery"),
       ("Delivered meals start at €27 per person per day for dinner only and €75 for full board, plus delivery; Shabbat meals cost €35 to €45. A chalet with a private chef is quoted for your group.",
-       "Delivered meals start at €28 per person per day for dinner only and €78 for full board, plus delivery; Shabbat meals cost €30 to €45. A private chef starts at €1,568 per day, a chalet at €9,500 per week."),
+       "Delivered meals start at €28 per person per day for dinner only and €78 for full board, plus delivery; Shabbat meals cost €30 to €45. A private chef is priced on request, a chalet at €9,500 per week."),
       ("You deal with one contact from start to finish.</p>", "You deal with one contact from start to finish. " + ROLE[""] + "</p>")],
  "fr": [("de 180 à 350 € la livraison", "de 180 à 360 € la livraison"),
         ("Les repas livrés partent de 27 € par personne et par jour pour le soir seul et de 75 € pour la formule complète, plus la livraison ; les repas de Chabbat coûtent de 35 à 45 €. Un chalet avec chef privé se chiffre pour votre groupe.",
-         "Les repas livrés partent de 28 € par personne et par jour pour le soir seul et de 78 € pour la formule complète, plus la livraison ; les repas de Chabbat coûtent de 30 à 45 €. Un chef privé part de 1 568 € par jour, un chalet de 9 500 € la semaine."),
+         "Les repas livrés partent de 28 € par personne et par jour pour le soir seul et de 78 € pour la formule complète, plus la livraison ; les repas de Chabbat coûtent de 30 à 45 €. Un chef privé se chiffre sur demande, un chalet de 9 500 € la semaine."),
         ("Vous traitez avec un seul interlocuteur du début à la fin.</p>", "Vous traitez avec un seul interlocuteur du début à la fin. " + ROLE["fr"] + "</p>")],
  "es": [("de 180 a 350 € por entrega", "de 180 a 360 € por entrega"),
         ("Las comidas a domicilio parten de 27 € por persona y día para la cena y de 75 € para la pensión completa, más la entrega; las comidas de Shabat cuestan de 35 a 45 €. Un chalé con chef privado se presupuesta para su grupo.",
-         "Las comidas a domicilio parten de 28 € por persona y día para la cena y de 78 € para la pensión completa, más la entrega; las comidas de Shabat cuestan de 30 a 45 €. Un chef privado parte de 1.568 € por día y un chalé de 9.500 € por semana."),
+         "Las comidas a domicilio parten de 28 € por persona y día para la cena y de 78 € para la pensión completa, más la entrega; las comidas de Shabat cuestan de 30 a 45 €. Un chef privado tiene precio a consultar y un chalé de 9.500 € por semana."),
         ("Trata con un solo contacto de principio a fin.</p>", "Trata con un solo contacto de principio a fin. " + ROLE["es"] + "</p>")],
  "he": [(B("180–350 €") + " למשלוח", B("180–360 €") + " למשלוח"),
         ("ארוחות במשלוח מתחילות ב־" + B("27 €") + " לאדם ליום לארוחת ערב בלבד וב־" + B("75 €") + " לפנסיון מלא, בתוספת משלוח; ארוחות שבת עולות " + B("35–45 €") + ". צ'אלה עם שף פרטי מתומחרת לפי הקבוצה.",
-         "ארוחות במשלוח מתחילות ב־" + B("28 €") + " לאדם ליום לארוחת ערב בלבד וב־" + B("78 €") + " לפנסיון מלא, בתוספת משלוח; ארוחות שבת עולות " + B("30–45 €") + ". מחיר שף פרטי מתחיל ב־" + B("1,568 €") + " ליום, ומחיר צ'אלה ב־" + B("9,500 €") + " לשבוע."),
+         "ארוחות במשלוח מתחילות ב־" + B("28 €") + " לאדם ליום לארוחת ערב בלבד וב־" + B("78 €") + " לפנסיון מלא, בתוספת משלוח; ארוחות שבת עולות " + B("30–45 €") + ". מחיר שף פרטי לפי בקשה, ומחיר צ'אלה ב־" + B("9,500 €") + " לשבוע."),
         ("אתם מתנהלים מול איש קשר אחד מההתחלה ועד הסוף.", "אתם מתנהלים מול איש קשר אחד מההתחלה ועד הסוף. " + ROLE["he"]),
-        (". שף פרטי מתחיל ב־" + B("1,568 €") + " ליום, וצ'אלה ב־" + B("9,500 €") + " לשבוע.", ". מחיר שף פרטי מתחיל ב־" + B("1,568 €") + " ליום, ומחיר צ'אלה ב־" + B("9,500 €") + " לשבוע.")],
+        (". מחיר שף פרטי לפי בקשה, ומחיר צ'אלה ב־" + B("9,500 €") + " לשבוע.", ". מחיר שף פרטי לפי בקשה, ומחיר צ'אלה ב־" + B("9,500 €") + " לשבוע.")],
 }
 # Montants du chef et du chalet de la FAQ reliés à la grille : la paire part de la phrase finale ci-dessus (même texte), pour que la
 # relance du script la retrouve ; HE a aussi la paire sur le fragment de la 4e ligne.
 def _tpl(l, s):
-    return s.replace(eur(l, 1568), span_tpl(eur_tpl(l, "c_chef_vente"), eur(l, 1568)), 1).replace(eur(l, 9500), span_tpl(eur_tpl(l, "ch5_basse_vente"), eur(l, 9500)), 1)
+    return s.replace(eur(l, 9500), span_tpl(eur_tpl(l, "ch5_basse_vente"), eur(l, 9500)), 1)
 for _l in LANGS:
     SERV_FAQ[_l].append((SERV_FAQ[_l][1][1], _tpl(_l, SERV_FAQ[_l][1][1])))
 SERV_FAQ["he"].append((SERV_FAQ["he"][3][1], _tpl("he", SERV_FAQ["he"][3][1])))
@@ -256,7 +256,7 @@ def services():
         if CHEF[l][0] not in bloc:
             i = bloc.find("</ul></div>", bloc.find('<div class="prix-table">'))
             bloc = bloc[:i] + f"<li><span>{CHEF[l][0]}</span><b>{CHEF[l][1]}</b></li>" + bloc[i:]
-        bloc = ligne_val(bloc, CHEF[l][0], CHEF[l][1], APARTIR[l](eur_tpl(l, "c_chef_vente")), p)
+        bloc = ligne_val(bloc, CHEF[l][0], CHEF[l][1], True, p)
         bloc = re.sub(r'<h3>[^<]*<i>[^<]*</i></h3><p>[^<]*</p><div class="prix-table prix-chalets">.*?</ul></div>', "", bloc, flags=re.S)
         if "prix-chalets" not in bloc:
             lis = "".join(f'<li><span><a href="{pfx(l)}/{slug}/">{NOMS[l][k]}</a></span><b data-prix-tpl=\'{attr(APARTIR[l](eur_tpl(l, CLES[k])))}\'>{APARTIR[l](eur(l, prix))}</b></li>' for slug, k, prix in CHALETS)
