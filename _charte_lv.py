@@ -12,9 +12,8 @@ from pathlib import Path
 ICI = Path(__file__).parent
 PAGES = ["index.html"]  # aperçu du 30/10 : accueil EN seulement (Moshé)
 
-BLOC = ('<!--CHARTE-LV--><link rel="preconnect" href="https://fonts.googleapis.com">'
-        '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-        '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Suez+One&display=swap">'
+BLOC = ('<!--CHARTE-LV--><link rel="preload" href="/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>'
+        '<link rel="preload" href="/fonts/suez-one-latin.woff2" as="font" type="font/woff2" crossorigin>'
         '<link rel="stylesheet" href="/lv.css"><!--/CHARTE-LV-->')
 
 
