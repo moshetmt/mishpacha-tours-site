@@ -1548,3 +1548,38 @@ html body.lv:not(#s1):not(#s2):not(#s3):not(#s4):not(#s5):not(#s6):not(#s7):not(
 }
 /* /REP-1012-8 */
 /* /REP-1012 */
+/* FIN-2412 */
+/* FIN-2412-1 */
+@media (max-width:359.98px){
+  html body.wp-nav:not(#fa1):not(#fa2):not(#fa3):not(#fa4):not(#fa5):not(#fa6):not(#fa7):not(#fa8):not(#fa9):not(#fa10):not(#fa11):not(#fa12):not(#fa13):not(#fa14):not(#fa15):not(#fa16):not(#fa17):not(#fa18) footer.pied .wp-lock{gap:14px !important;max-width:100%}
+  html body.wp-nav:not(#fa1):not(#fa2):not(#fa3):not(#fa4):not(#fa5):not(#fa6):not(#fa7):not(#fa8):not(#fa9):not(#fa10):not(#fa11):not(#fa12):not(#fa13):not(#fa14):not(#fa15):not(#fa16):not(#fa17):not(#fa18) footer.pied .wp-lock .wp-lock-fl{width:72px !important;height:72px !important}
+  html body.wp-nav:not(#fa1):not(#fa2):not(#fa3):not(#fa4):not(#fa5):not(#fa6):not(#fa7):not(#fa8):not(#fa9):not(#fa10):not(#fa11):not(#fa12):not(#fa13):not(#fa14):not(#fa15):not(#fa16):not(#fa17):not(#fa18) footer.pied .wp-lock .wp-lock-mot{width:176px !important}
+}
+/* /FIN-2412-1 */
+/* FIN-2412-2 */
+@media (max-width:899.98px){
+  html body.lv:not(#fa1):not(#fa2):not(#fa3):not(#fa4):not(#fa5):not(#fa6):not(#fa7):not(#fa8):not(#fa9):not(#fa10):not(#fa11):not(#fa12):not(#fa13):not(#fa14):not(#fa15):not(#fa16):not(#fa17):not(#fa18):not(:has(#formDemande)){padding-bottom:0 !important}
+}
+/* /FIN-2412-2 */
+/* FIN-2412-3 */
+@media (max-width:699.98px){
+  html body.lv:not(#zq1):not(#zq2):not(#zq3):not(#zq4):not(#zq5):not(#zq6):not(#zq7):not(#zq8):not(#zq9):not(#zq10):not(#zq11):not(#zq12):not(#zq13):not(#zq14):not(#zq15):not(#zq16):not(#fb1):not(#fb2):not(#fb3):not(#fb4) main>section.kwp-accueil .kwp-cartes.kwp-rail{padding-inline:16px !important;scroll-padding-inline:16px !important}
+}
+/* /FIN-2412-3 */
+/* FIN-2412-5 */
+html.cb-on .mt-panneau{padding-bottom:calc(var(--cb-h,0px) + 24px)}
+/* /FIN-2412-5 */
+/* FIN-2412-6 */
+@media (prefers-reduced-motion:no-preference){
+  html body.lv:not(#fa1):not(#fa2):not(#fa3):not(#fa4):not(#fa5):not(#fa6):not(#fa7):not(#fa8):not(#fa9):not(#fa10):not(#fa11):not(#fa12):not(#fa13):not(#fa14):not(#fa15):not(#fa16):not(#fa17):not(#fa18) :is(a.btn-noir,a.btn-hero,a.lc-btn,.mt-cta,.barre-basse a,.cb button){transition:transform .12s ease,filter .2s}
+  html body.lv:not(#fa1):not(#fa2):not(#fa3):not(#fa4):not(#fa5):not(#fa6):not(#fa7):not(#fa8):not(#fa9):not(#fa10):not(#fa11):not(#fa12):not(#fa13):not(#fa14):not(#fa15):not(#fa16):not(#fa17):not(#fa18) :is(a.btn-noir,a.btn-hero,a.lc-btn,.mt-cta,.barre-basse a,.cb button):active{transform:scale(.97) !important}
+  html body.lv:not(#fa1):not(#fa2):not(#fa3):not(#fa4):not(#fa5):not(#fa6):not(#fa7):not(#fa8):not(#fa9):not(#fa10):not(#fa11):not(#fa12):not(#fa13):not(#fa14):not(#fa15):not(#fa16):not(#fa17):not(#fa18) :is(a.lc-aut,a.lc-fl,a.kwp-v){transition:transform .12s ease}
+  html body.lv:not(#fa1):not(#fa2):not(#fa3):not(#fa4):not(#fa5):not(#fa6):not(#fa7):not(#fa8):not(#fa9):not(#fa10):not(#fa11):not(#fa12):not(#fa13):not(#fa14):not(#fa15):not(#fa16):not(#fa17):not(#fa18) :is(a.lc-aut,a.lc-fl,a.kwp-v):active{transform:scale(.98) !important}
+}
+/* /FIN-2412-6 */
+/* FIN-2412-7 */
+@media (max-width:359.98px){
+  html body.lv:not(#fa1):not(#fa2):not(#fa3):not(#fa4):not(#fa5):not(#fa6):not(#fa7):not(#fa8):not(#fa9):not(#fa10):not(#fa11):not(#fa12):not(#fa13):not(#fa14):not(#fa15):not(#fa16):not(#fa17):not(#fa18)[data-wa-sujet="Politique de confidentialité"] main h1{font-size:31px !important}
+}
+/* /FIN-2412-7 */
+/* /FIN-2412 */
