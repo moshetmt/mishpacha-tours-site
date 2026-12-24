@@ -1583,3 +1583,19 @@ html.cb-on .mt-panneau{padding-bottom:calc(var(--cb-h,0px) + 24px)}
 }
 /* /FIN-2412-7 */
 /* /FIN-2412 */
+
+/* DIRECT-2412 : WhatsApp en choix direct en tete du formulaire (Moshe 24/12) */
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-direct{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;margin:0 0 28px;padding:0 0 20px;border-bottom:1px solid #E6E6E6}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-direct p{margin:0;font-size:15px;line-height:1.45;color:#111111!important;text-align:start}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-direct a{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 18px;box-sizing:border-box;border:1px solid #111111;border-radius:4px;background:#FFFFFF;color:#111111!important;font-size:13px;letter-spacing:.06em;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-direct svg{width:18px;height:18px;fill:currentColor;flex:none}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-direct a:hover,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-direct a:focus-visible,html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-direct a:active{background:#111111;color:#FFFFFF!important}
+html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-form.avance .pf-direct{display:none}
+@media (max-width:699px){
+  html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-direct{gap:12px;margin:0 0 16px;padding:0 0 14px}
+  html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-direct p{font-size:14px}
+  html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-direct a{padding:0 12px;font-size:12px;letter-spacing:.03em}
+}
+@media (max-width:359px){html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-direct{flex-direction:column;align-items:stretch}}
+@media (prefers-reduced-motion:reduce){html body.valora.lv:not(#lv1):not(#lv2):not(#lv3):not(#lv4):not(#lv5):not(#lv6):not(#lv7) .pf-direct a{transition:none}}
+/* /DIRECT-2412 */

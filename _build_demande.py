@@ -189,7 +189,7 @@ def tt(s, lang):
 # js/prix.js lit le JSON public (?prix=1, lignes cochees « Public ») et l'expose (window.MT_PRIX + evenement mt-prix) ; le JS du formulaire
 # en tire les vignettes et l'estimation (fonction grille()). Les valeurs ci-dessous ne servent que de REPLI (grille muette ou ligne non publiee) :
 # ce sont les prix deja publies sur le site au 30/10. Cles lues : ch1..ch11_basse_vente, c_chef_vente, r_soir_vente, r_vendredi/samedi/seouda_vente, l_zoneA_vente.
-PRIX_N = {"chalet": 9500, "chef": 1568, "soir": 28, "livraison": 180, "shabbat": 115, "shab_min": 30, "shab_max": 45, "lyon": 290}   # shabbat = 45 + 40 + 30 (vendredi, samedi, seouda)
+PRIX_N = {"chalet": 9500, "soir": 28, "livraison": 180, "shabbat": 115, "shab_min": 30, "shab_max": 45, "lyon": 290}   # shabbat = 45 + 40 + 30 (vendredi, samedi, seouda)
 # vignettes : {a} (et {b}) = montants, remplaces par le JS quand la grille repond ; « lyon » n'est pas dans la grille de Mendel (visites de la guide)
 PRIX_TPL = {
     "en": {"chalet": "from €{a} / week", "chef": "Price on request", "soir": "from €{a} / person / day", "shabbat": "€{a} to €{b} / person / meal",
@@ -529,21 +529,21 @@ function nshab(nn){var a=dnum(raw('arrivee'));if(a===null)return Math.max(1,Math
 /* 03/11 : prix de la grille de Mendel (js/prix.js expose window.MT_PRIX et l'evenement mt-prix) ; sans grille, C.prix et C.chaletBase (repli) restent.
    Chalet d'une station = semaine basse la moins chere de ses chalets : Deux Alpes ch1 ch2, Courchevel ch3 ch7 ch8, Megeve ch4, Val Thorens ch5, Tignes ch9 a ch11 ;
    Les Menuires estimee comme Val Thorens tant que Mendel n'a pas repondu (Moshe 03/11) ; sans station : le moins cher de tous.
-   Chef c_chef_vente ; repas du soir r_soir_vente ; Chabbat vendredi + samedi + seouda ; livraison l_zoneA_vente (la plus basse : l'estimation reste basse). */
+   Chef : jamais chiffre (Moshe 24/12) ; repas du soir r_soir_vente ; Chabbat vendredi + samedi + seouda ; livraison l_zoneA_vente (la plus basse : l'estimation reste basse). */
 function grille(G){if(!G)return;var g=function(){var l=[].slice.call(arguments).map(function(k){return G[k]}).filter(function(v){return v>0});return l.length?Math.min.apply(null,l):0};
  var b=function(i){return 'ch'+i+'_basse_vente'},st={'Les Deux Alpes':g(b(1),b(2)),'Courchevel':g(b(3),b(7),b(8)),'Megève':g(b(4)),'Val Thorens':g(b(5)),'Tignes':g(b(9),b(10),b(11))};
  st['Les Menuires']=st['Val Thorens'];Object.keys(st).forEach(function(k){if(st[k])C.chaletBase[k]=st[k]});
  var tous=g(b(1),b(2),b(3),b(4),b(5),b(6),b(7),b(8),b(9),b(10),b(11));if(tous)C.prix.chalet=tous;
- if(G.c_chef_vente>0)C.prix.chef=G.c_chef_vente;if(G.r_soir_vente>0)C.prix.soir=G.r_soir_vente;if(G.l_zoneA_vente>0)C.prix.livraison=G.l_zoneA_vente;
+ if(G.r_soir_vente>0)C.prix.soir=G.r_soir_vente;if(G.l_zoneA_vente>0)C.prix.livraison=G.l_zoneA_vente;
  var sh=[G.r_vendredi_vente,G.r_samedi_vente,G.r_seouda_vente];if(sh.every(function(v){return v>0})){C.prix.shabbat=sh[0]+sh[1]+sh[2];C.prix.shab_min=Math.min.apply(null,sh);C.prix.shab_max=Math.max.apply(null,sh)}
- var ab={chalet:['chalet'],chef:['chef'],soir:['soir'],shabbat:['shab_min','shab_max']},sep=C.lang==='fr'?'\u00a0':C.lang==='es'?'.':',';
+ var ab={chalet:['chalet'],soir:['soir'],shabbat:['shab_min','shab_max']},sep=C.lang==='fr'?'\u00a0':C.lang==='es'?'.':',';
  var m=function(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,sep)};
  [].forEach.call(f.querySelectorAll('[data-pf]'),function(el){var k=ab[el.getAttribute('data-pf')];if(!k)return;var t=el.getAttribute('data-pf-tpl').replace('{a}',m(C.prix[k[0]]));if(k[1])t=t.replace('{b}',m(C.prix[k[1]]));el.innerHTML=t});
  [].forEach.call(f.querySelectorAll('[data-px]'),function(el){var v=G[el.getAttribute('data-px')];if(v>0)el.innerHTML=el.getAttribute('data-px-tpl').replace('{a}',m(v))})}
 function chaletBase(){var l=stSel().map(function(x){return C.chaletBase[x]||C.prix.chalet});return l.length?Math.min.apply(null,l):C.prix.chalet}
 /* Estimation indicative « a partir de » (03/11), volontairement basse : elle sert a prevenir, jamais a refuser. Prix = ceux publies sur le site (PRIX_N, CHALET_BASE).
    nuits = depart - arrivee ; sans dates fixes : une semaine (7 nuits, 1 Chabbat). personnes = adultes + enfants (bebes non comptes) ; Chabbat = vendredis du sejour.
-   chalet : prix de depart de la station choisie (la moins chere si plusieurs ; 9 500 sinon) x nuits / 7, au prorata ; chef : 1 568 x nuits ;
+   chalet : prix de depart de la station choisie (la moins chere si plusieurs ; 9 500 sinon) x nuits / 7, au prorata ; chef : sur demande, jamais compte (Moshe 24/12) ;
    si chef : repas livres et repas de Chabbat comptent 0 (regle des devis de Mendel, espace.html : le chef annule les lignes de repas) ;
    sinon repas livres : 28 (diner seul) x personnes x nuits + 180 x arrondi superieur (nuits / 2) livraisons ; Chabbat : (45 + 40 + 30) x personnes x Chabbat ;
    visite de Lyon : 290 par groupe ; services sur demande : 0 (« plus les services sur demande »). Aucune hausse de saison chiffree. */
@@ -551,14 +551,14 @@ function estim(){var nn=nights(),wk=false;if(!(nn>0)){nn=7;wk=true}var s={},dem=
  ctrls.forEach(function(e){if(!e.checked||e.disabled||!e.closest('.pf-tl'))return;var k=e.getAttribute('data-svc');if(k)s[k]=1;else dem=true});
  var P=C.prix,p=pers(),e=0;
  if(s.chalet)e+=chaletBase()*nn/7;
- if(s.chef)e+=P.chef*nn;else{if(s.livre)e+=P.soir*p*nn+P.livraison*Math.ceil(nn/2);if(s.shabbat)e+=P.shabbat*p*nshab(nn)}
+ if(!s.chef){if(s.livre)e+=P.soir*p*nn+P.livraison*Math.ceil(nn/2);if(s.shabbat)e+=P.shabbat*p*nshab(nn)}
  if(s.lyon)e+=P.lyon;
  return {e:Math.floor(e),dem:dem,nn:nn,wk:wk,s:s}}
 /* 05/11 (Moshe) : fourchette proposee, sans options (chalet + repas de Chabbat) et avec tout ce qui est choisi, par adulte et par nuit et au total */
-function calc(s,nn){var P=C.prix,p=pers(),e=0;if(s.chalet)e+=chaletBase()*nn/7;if(s.chef)e+=P.chef*nn;else{if(s.livre)e+=P.soir*p*nn+P.livraison*Math.ceil(nn/2);if(s.shabbat)e+=P.shabbat*p*nshab(nn)}if(s.lyon)e+=P.lyon;return Math.floor(e)}
+function calc(s,nn){var P=C.prix,p=pers(),e=0;if(s.chalet)e+=chaletBase()*nn/7;if(!s.chef){if(s.livre)e+=P.soir*p*nn+P.livraison*Math.ceil(nn/2);if(s.shabbat)e+=P.shabbat*p*nshab(nn)}if(s.lyon)e+=P.lyon;return Math.floor(e)}
 function rng(){var es=estim(),s=es.s,lo=calc({chalet:s.chalet,shabbat:(s.chef||s.livre||s.shabbat)?1:0},es.nn);return {lo:Math.min(lo,es.e),hi:es.e,nn:es.nn,a:Math.max(1,num('adultes')),es:es}}
 function rond(x){return x<1000?Math.floor(x/100)*100:Math.floor(x/500)*500}
-function cmp(b){var R=rng();if(!R.hi)return '';return b<R.lo*.9?'below':b<=R.hi*1.1?'around':'above'}
+function cmp(b){var R=rng();if(!R.hi)return '';if(b<R.lo*.9)return 'below';if(R.es.s.chef)return '';return b<=R.hi*1.1?'around':'above'}
 /* bloc affiche si au moins un des compteurs nommes dans data-for (separes par des espaces) est > 0 */
 function enf(w){return w.getAttribute('data-for').split(' ').some(function(n){var i=f.querySelector('input[name="'+n+'"]');return i&&parseInt(i.value,10)>0})}
 var AV={'Below this':'below','Around this':'around','Above this':'above',"I'd rather discuss it":'discuss'};
@@ -584,7 +584,7 @@ function majBudget(){var el=document.getElementById('dm-perso');if(!el)return;va
    M={qui:R.a===1?C.t.adulte1:C.t.adultesN.replace('{a}',R.a),n:nuits,p:lieu,pp1:eu(Math.max(10,Math.floor(R.lo/an/10)*10)),pp2:eu(Math.max(10,Math.floor(R.hi/an/10)*10)),t1:eu(rond(R.lo)),t2:eu(rond(R.hi))};
   if(!deux){M.pp1=M.pp2;M.t1=M.t2}
   (deux?C.t.rng2:C.t.rng1).split(/(\{\w+\})/).forEach(function(x){var m=/^\{(\w+)\}$/.exec(x);if(m&&M[m[1]]!==undefined){if(/^(pp1|pp2|t1|t2)$/.test(m[1]))bdi(el,M[m[1]]);else el.appendChild(document.createTextNode(M[m[1]]))}else el.appendChild(document.createTextNode(x))});
-  el.appendChild(document.createTextNode(es.dem?C.t.dem:''))}
+  el.appendChild(document.createTextNode(es.s.chef?(C.t.demchef||C.t.dem):es.dem?C.t.dem:''))}
  var rn=document.getElementById('dm-rnote');if(rn){var R2=es.e>0&&es.e<1e5?rng():null;rn.hidden=!(R2&&rond(R2.lo)<rond(R2.hi));rn.textContent=rn.hidden?'':C.t.rnote}
  ul.textContent='';var notes=[];if(occupe())notes.push(C.t.n_occupe);if(stSel().some(function(x){return x==='Courchevel'||x==='Megève'}))notes.push(C.t.n_station);if(g>=10)notes.push(C.t.n_groupe);
  notes.forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li)});
