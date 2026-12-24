@@ -42,7 +42,7 @@ CSS = f"""
 {P} main.cx .cx-btn,{P} main.cx .cx-btn:hover,{P} main.cx .cx-btn:focus,{P} main.cx .cx-btn:active,{P} main.cx .cx-btn:visited{{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:60px;padding:0 16px;box-sizing:border-box;border:0;border-radius:4px;background:#111111!important;color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;font-size:18px;letter-spacing:.03em;text-decoration:none;text-transform:none;opacity:1}}
 {P} main.cx .cx-btn svg{{flex:none;width:32px;height:32px;fill:#FFFFFF!important;color:#FFFFFF!important}}
 {P} main.cx .cx-btn:focus-visible{{outline:2px solid #111111;outline-offset:3px}}
-{P}:has(main.cx) .wa-flottant,{P}:has(main.cx) .pyt-flottant,{P}:has(main.cx) .barre-basse{{display:none!important}}
+{P}:has(main.cx) .wa-flottant,{P}:has(main.cx) .pyt-flottant,{P}:not(#lv8):not(#lv9):not(#lv10):not(#lv11):not(#lv12):not(#lv13):not(#lv14):has(main.cx) .barre-basse{{display:none!important}}
 /* /CONTACT-2412 */
 """
 
