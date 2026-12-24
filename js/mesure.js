@@ -8,6 +8,7 @@
     lead: 'tQXdCJb14KMdEMrr__tE',   // etiquette de l'action « Demande envoyee », forme AbC_dEfGhIjKl (sans l'ID, sans le slash)
     wa: 'bs0kCK-f2KMdEMrr__tE'      // etiquette de l'action « Clic WhatsApp »
   };
+  var CLARITY_ID = 'zy6d6f5suk';  // 24/12 : ID du projet Microsoft Clarity « Mishpacha Tours » (cartes de chaleur). Vide = Clarity ne se charge jamais.
   var EC = true; // conversions ameliorees : telephone/e-mail du formulaire envoyes hachees (SHA-256 par gtag), seulement apres Accept
   /* ===== fin de la zone a remplir ===== */
   var ID = 'G-MJSV60Z8FG', KEY = 'mt-consent', DUREE = 15552000000, LEAD = 'mt-lead'; // 6 mois
@@ -55,10 +56,42 @@
       });
     });
   }
+  /* Microsoft Clarity (24/12) : seulement apres « Accept », apres load puis un moment calme, jamais sur les pages de formulaire
+     (contact, merci, thanks : reponses sur l'alimentation et la pratique religieuse), ni sur /espace/. Les formulaires sont masques. */
+  var CL_HOTES = ['mishpachatours.com', 'www.mishpachatours.com'];
+  var CL_EXCLU = /^\/(?:(?:fr|es|he)\/)?(?:contact|contact-quick|merci|espace)(?:\/|$)/;
+  var clLance = false, clActif = false;
+  function clarityOk() { return !!CLARITY_ID && CL_HOTES.indexOf(location.hostname) > -1 && !CL_EXCLU.test(location.pathname); }
+  function clarityCharger() {
+    if (clActif || !granted || !clarityOk()) return;
+    clActif = true;
+    var w = window;
+    w.clarity = w.clarity || function () { (w.clarity.q = w.clarity.q || []).push(arguments); };
+    w.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' }); // mesure d'audience seulement, pas de stockage publicitaire
+    document.querySelectorAll('form').forEach(function (f) { f.setAttribute('data-clarity-mask', 'True'); });
+    var s = document.createElement('script');
+    s.async = true; s.src = 'https://www.clarity.ms/tag/' + CLARITY_ID;
+    document.head.appendChild(s);
+  }
+  function clarityPlanifier() {
+    if (clLance || !clarityOk()) return;
+    clLance = true;
+    var go = function () {
+      var run = function () { if (granted) clarityCharger(); };
+      if (window.requestIdleCallback) window.requestIdleCallback(run, { timeout: 6000 }); else setTimeout(run, 4000);
+    };
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go, { once: true });
+  }
+  function clarityRetirer() {
+    clLance = false;
+    if (!clActif) return;
+    try { window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' }); window.clarity('consent', false); } catch (e) {}
+    location.reload(); // l'enregistrement s'arrete reellement ; sans cela Clarity continue sans cookie, en mode limite
+  }
   function appliquer(c) {
     gtag('consent', 'update', { ad_storage: c, analytics_storage: c, ad_user_data: c, ad_personalization: c });
     granted = c === 'granted';
-    if (granted) { charger(); leadMerci(); } else { if (loaded) effacerCookies(); try { sessionStorage.removeItem(LEAD); } catch (e) {} }
+    if (granted) { charger(); leadMerci(); clarityPlanifier(); } else { if (loaded) effacerCookies(); try { sessionStorage.removeItem(LEAD); } catch (e) {} clarityRetirer(); }
   }
 
   /* evenements du formulaire : objets {event:...} pousses dans dataLayer, relayes vers gtag.
@@ -126,10 +159,6 @@
   function wa(a, href) {
     if (!granted || Date.now() - waT < 1000) return;
     waT = Date.now();
-    if (/33980492626/.test(href || '')) { // Beth Habad (minyan, repas en station) : pas une demande Mishpacha, ni conversion ni whatsapp_click
-      gtag('event', 'beth_habad_click', { page: location.pathname, lang: lang, link_location: emplacement(a), transport_type: 'beacon' });
-      return;
-    }
     var apres = /\/(merci|contact-quick\/thanks)\/?$/.test(location.pathname); // bouton de la page merci : apres la demande, pas une conversion
     gtag('event', 'whatsapp_click', { page: location.pathname, lang: lang, link_location: apres ? 'merci' : emplacement(a),
       offre: (a && a.getAttribute && a.getAttribute('data-offre')) || undefined, transport_type: 'beacon' });
