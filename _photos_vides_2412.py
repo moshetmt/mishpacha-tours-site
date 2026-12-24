@@ -55,6 +55,7 @@ SEL main>.reve{padding-top:40px!important;padding-bottom:24px!important}
 SEL main>.cta-etapes{padding-top:24px!important;padding-bottom:40px!important;margin:0 auto!important}
 @media (max-width:760px){SEL.wp-nav main>.lead-hero3>img{object-position:72% 50%!important}SEL main>:is(.ss,.ticket-zone){padding-top:28px!important;padding-bottom:28px!important}SEL main>:is(.etapes,.kwp-noir){padding-top:44px!important;padding-bottom:44px!important}}
 @media (min-width:1000px){SEL main .l3-hub .kwp-cartes:has(>.kwp-carte:only-child){grid-template-columns:1fr!important}SEL main .l3-hub .kwp-carte:only-child{display:grid!important;grid-template-columns:3fr 2fr;gap:40px;align-items:center}}
+SEL.wp-nav main>.lead-hero3::before{background-image:linear-gradient(rgba(0,0,0,.78) 0,rgba(0,0,0,.66) 72px,rgba(0,0,0,0) 200px),linear-gradient(rgba(0,0,0,0) 0%,rgba(0,0,0,0) 32%,rgba(0,0,0,.42) 52%,rgba(0,0,0,.68) 72%,rgba(0,0,0,.74) 100%)!important}
 /* /VIDE-2412 */
 '''.replace('SEL', 'html body.lv.v2412' + ''.join(f':not(#v{n})' for n in range(1, 18)))
 
