@@ -62,7 +62,7 @@ Por su privacidad y su seguridad. Sabrá quién es cuando confirmemos su reserva
 
 ¿Son una agencia de viajes?
 
-No. Vendemos únicamente visitas guiadas. No reservamos hoteles, vuelos ni transporte, y le avisamos cuando recomendamos un vehículo o un conductor para que usted mismo lo contrate.
+Hacemos dos cosas. En Lyon, guiamos visitas judías privadas. En los Alpes, su estancia kosher, sus comidas y sus traslados los organiza y factura nuestro equipo kosher en la zona. No reservamos vuelos.
 
 ¿Aceptan grupos de sinagogas o federaciones?
 

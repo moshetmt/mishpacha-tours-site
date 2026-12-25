@@ -27,7 +27,7 @@ PAGE = dict(
     ]),
     dict(type="faq", h2="Questions we get", items=[
       ("Why do you not show your guide's face or name?", "For her privacy and safety. You will know who she is when we confirm your booking, and you will recognise her at the meeting point."),
-      ("Are you a travel agency?", "No. We sell guided tours only. We do not book hotels, flights or transport, and we tell you when we recommend a van or a driver so you can book it yourself."),
+      ("Are you a travel agency?", "We do two things. In Lyon, we guide private Jewish tours. In the Alps, your kosher stay, meals and transfers are organised and invoiced by our kosher team based there. We do not book flights."),
       ("Do you take groups from synagogues or federations?", "Yes, up to ten people per guide. For larger groups, write to us and we organise several guides on the same day."),
       ("Can we tip?", "Tips are never expected and always welcome."),
     ]),

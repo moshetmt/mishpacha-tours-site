@@ -62,7 +62,7 @@ Pour sa vie privée et sa sécurité. Vous saurez qui elle est lorsque nous conf
 
 Êtes-vous une agence de voyages ?
 
-Non. Nous vendons uniquement des visites guidées. Nous ne réservons ni hôtels, ni vols, ni transports, et nous vous signalons quand nous recommandons un minibus ou un chauffeur afin que vous le réserviez vous-même.
+Nous faisons deux choses. À Lyon, nous guidons des visites juives privées. Dans les Alpes, votre séjour casher, vos repas et vos transferts sont organisés et facturés par notre équipe casher sur place. Nous ne réservons pas les vols.
 
 Accueillez-vous des groupes de synagogues ou de fédérations ?
 
