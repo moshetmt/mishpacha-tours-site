@@ -84,6 +84,8 @@ Mishpacha פירושו משפחה. אנו מובילים מטיילים יהוד
 - [המדריך המלא לליון היהודית](https://mishpachatours.com/he/jewish-lyon-guide/)
 - [יצירת קשר](https://mishpachatours.com/he/contact/)
 
+החופשות הכשרות שלנו מופיעות גם באתר [goKosher](https://www.gokosher.com/en/v75983).
+
 ## מוכנים *להזמין* את הסיור?
 
 [לתכנן את הטיול](https://mishpachatours.com/he/plan-your-trip/)

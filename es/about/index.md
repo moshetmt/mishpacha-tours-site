@@ -84,6 +84,8 @@ Respuesta el mismo día, nunca en Shabat.
 - [La guía completa del Lyon judío](https://mishpachatours.com/es/jewish-lyon-guide/)
 - [Contacto](https://mishpachatours.com/es/contact/)
 
+Nuestras estancias kosher también figuran en [goKosher](https://www.gokosher.com/en/v75983).
+
 ## ¿Desea *reservar* su visita?
 
 [Planificar mi viaje](https://mishpachatours.com/es/plan-your-trip/)

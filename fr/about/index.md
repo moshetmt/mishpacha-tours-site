@@ -84,6 +84,8 @@ Réponse dans la journée, jamais le Shabbat.
 - [Le guide juif complet de Lyon](https://mishpachatours.com/fr/jewish-lyon-guide/)
 - [Nous contacter](https://mishpachatours.com/fr/contact/)
 
+Nos séjours casher sont aussi présentés sur [goKosher](https://www.gokosher.com/en/v75983).
+
 ## Prêts à *réserver* votre visite ?
 
 [Personnaliser mon séjour](https://mishpachatours.com/fr/plan-your-trip/)

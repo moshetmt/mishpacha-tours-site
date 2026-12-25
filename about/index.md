@@ -84,6 +84,8 @@ Same-day reply, never on Shabbat.
 - [The complete Jewish Lyon guide](https://mishpachatours.com/jewish-lyon-guide/)
 - [Contact us](https://mishpachatours.com/contact/)
 
+Our kosher stays are also listed on [goKosher](https://www.gokosher.com/en/v75983).
+
 ## Ready to *book* your tour?
 
 [Plan your trip](https://mishpachatours.com/plan-your-trip/)
